@@ -1,6 +1,6 @@
 ### How you can contribute:
 * [Report an issue on our bug tracker](https://github.com/owncloud/core/issues?state=open) 
-* [Translate](wiki/Translate) ownCloud to your language
+* [Translate](https://github.com/owncloud/core/wiki/Translate) ownCloud to your language
 * Help coding (see below) and check opportunities for contribution
 * Develop Apps, if you’re looking for ideas you can check what users reported at the App Opportunities Page.
 * Help out with the website and write documentation (contact tpn in the irc channel)
