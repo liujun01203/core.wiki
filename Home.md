@@ -1,6 +1,6 @@
 Welcome to wiki! - Contributions are appreciated.
 ### Developers
-* [Contributing](wiki/Contributing)
+* [Contributing](https://github.com/owncloud/core/wiki/Contributing)
 
 ### Users
-* [Translate](wiki/Translate)
+* [Translate](https://github.com/owncloud/core/wiki/Translate)
