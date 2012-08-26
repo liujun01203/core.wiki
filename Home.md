@@ -1,6 +1,6 @@
 Welcome to wiki! - Contributions are appreciated.
 ### Developers
-* [Contributing](Contributing)
+* [Contributing](wiki/Contributing)
 
 ### Users
-* [Translate](Translate)
+* [Translate](wiki/Translate)
