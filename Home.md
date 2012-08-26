@@ -1,1 +1,6 @@
-Welcome to the core wiki!
+Welcome to wiki! - Contributions are appreciated.
+### Developers
+* [Contributing](Contributing)
+
+### Users
+* [Translate](Translate)
