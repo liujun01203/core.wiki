@@ -30,6 +30,7 @@ This collects all the new features of ownCloud 4.5. This will be used for the re
 * repeating events caching 
 * completely rewritten export
 * completely rewritten import
+* Drag&Drop import of calendar files
 
 ### LDAP User and Group backend
 * Group memberships are being logged, so Sharing can take care grant/withdraw access to shard files for new/removed members. Requires activated background job.
