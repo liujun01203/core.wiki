@@ -11,6 +11,7 @@ This collects all the new features of ownCloud 4.5. This will be used for the re
 
 ### Minor Features
 * Simplified Settings Page
+* Shared links file previewer
 * Lot´s of Bugfixes
 * Support for replacing files by name in web interface
 * one step further for multi applications directories
