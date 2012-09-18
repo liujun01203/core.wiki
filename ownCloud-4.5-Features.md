@@ -3,7 +3,7 @@ This collects all the new features of ownCloud 4.5. This will be used for the re
 ### Main Features
 * Big File Chunking in Server and Client
 * Faster Syncing with checksums for files and folders
-* Sub Admins –> Changed to ‘Group Admins’
+* Group Admins
 * Mounting of external Storage including new Userinterface – Dropbox, Google Drive
 * Refactored sharing, including improved permissions system
 * Addressbook and contact sharing
