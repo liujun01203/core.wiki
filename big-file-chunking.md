@@ -1,4 +1,4 @@
-The ownCloud custom file chunking algorithm that is used to upload big files via WebDAV. This is implemented in ownCloud 4.5 and higer:
+The ownCloud custom file chunking algorithm that is used to upload big files via WebDAV. This is implemented in ownCloud 4.5 and higher:
 
 - Someone want´s to upload a big file for example big.mpg
 - The client splits the file into several chunks
@@ -14,3 +14,13 @@ The ownCloud custom file chunking algorithm that is used to upload big files via
 - The server moves the file to the final place with the final name when all parts are uploaded
 - Last WebDAV requests ends when final file is in place. (syncron transfer)
 - temp folder is cleaned once a day to remove failed old uploads.
+
+
+
+
+In a second step this can be extended to support paetial updating of files. This is not yet implemented.
+- The client generated a parts list with hashed for the different chunks
+- The server provides an addtional REST API to check the hashes.
+- The client sends the list of chunks and hashes to the server via this new API
+- Server responds with list of which chunks are needed and prepares the upload directory.
+- The client sends only the changed chunks.
