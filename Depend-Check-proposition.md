@@ -1,5 +1,9 @@
 XML File 
+-----------
+-----------
 
+Content
+-----------
 
 ```
 ...
@@ -35,7 +39,8 @@ version should be
 - Range => operator + combination (>=1.0,<1.1)
 
 
-
+Format
+-----------
 
 First proposal (eMerzh):
 
