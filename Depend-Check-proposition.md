@@ -4,19 +4,25 @@ XML File
 ```
 ...
 require
-  OC version
+  owncloud
+      version
   application
       id
       version
-  php version
-  php-module
-  ( via extension_loaded or function exists)
-suggests
-  same
-conflict ?
-  same
+  php 
+      version
+      module ( via extension_loaded or function exists)
+  database
+      type
+      version
+  executable
+      name
+      version
+  operating_system
+      type
+      version
 ...
-```
+
 
 For example
 
