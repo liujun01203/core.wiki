@@ -64,7 +64,7 @@ Second proposal (arkascha):
 <name>My App</name>
   <require>
     <owncloud min="4" max="4.5" />
-    <application id="myapp" min="0.2" />
+    <application id="otherapp" min="0.2" />
     <php type="core" min="5.4" />
     <php type="module" name="ldap" />
     <database name="sqlite" min="3" />
