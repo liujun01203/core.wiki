@@ -67,6 +67,7 @@ Second proposal (arkascha):
     <application id="otherapp" min="0.2" />
     <php type="core" min="5.4" />
     <php type="module" name="ldap" />
+    <php type="setting" name="post_max_size" min="3M" />
     <database name="sqlite" min="3" />
     <executable name="gpg" min="2.0" check="gpg --version" pattern="^gpg \(GnuPG\) (2.0.19)" />
   </require>
@@ -85,6 +86,7 @@ Third proposal (arkascha):
     <php type="core" version="min">5.4</php>
     <php type="module" check="name">ldap</php>
     <php type="module" check="function">json_encode</php>
+    <php type="setting" name="post_max_size" version="min">3M</php>
     <database name="sqlite" version="min">3</database>
     <executable name="gpg" version="min" check="gpg --version" pattern="^gpg \(GnuPG\) (2.0.19)">2.0.2</executable>
   </require>
