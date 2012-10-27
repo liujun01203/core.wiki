@@ -75,6 +75,7 @@ Second proposal (arkascha):
 ```
 
 Third proposal (arkascha):
+The idea is to make a single test for each tag. For each tag the atributes define which test routine to use (from a catalog), so the "how". Against what is to be tested, so the "what" is always the content of the tag, so a version number, a name and so on. 
 ```
 <info>
 <id>myapp</id>
