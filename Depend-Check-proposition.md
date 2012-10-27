@@ -72,3 +72,21 @@ Second proposal (arkascha):
   </require>
 </info>
 ```
+
+Third proposal (arkascha):
+```
+<info>
+<id>myapp</id>
+<name>My App</name>
+  <require>
+    <owncloud version="min">4</owncloud>
+    <owncloud version="max">4.5</owncloud>
+    <application id="otherapp" version="min">0.2</application>
+    <php type="core" version="min">5.4</php>
+    <php type="module" check="name">ldap</php>
+    <php type="module" check="function">json_encode</php>
+    <database name="sqlite" version="min">3</database>
+    <executable name="gpg" version="min" check="gpg --version" pattern="^gpg \(GnuPG\) (2.0.19)">2.0.2</executable>
+  </require>
+</info>
+```
