@@ -12,6 +12,7 @@ require
   php 
       version
       module ( via extension_loaded or function exists)
+      setting + value
   database
       type
       version
