@@ -25,8 +25,19 @@ require
 ...
 ```
 
+Version
+-----------
 
-For example
+version should be
+- Exact ( 1.0.0)
+- Wildcard (1.0.*)
+- List of comma separted version (1.0.0,1.0.1)
+- Range => operator + combination (>=1.0,<1.1)
+
+
+
+
+First proposal (eMerzh):
 
 ```
 <info>
@@ -41,15 +52,18 @@ For example
 </info>
 ```
 
-
-Version
------------
-
-version should be
-- Exact ( 1.0.0)
-- Wildcard (1.0.*)
-- List of comma separted version (1.0.0,1.0.1)
-- Range => operator + combination (>=1.0,<1.1)
-
-
-
+Second proposal (arkascha):
+```
+<info>
+<id>myapp</id>
+<name>My App</name>
+  <require>
+    <owncloud min="4" max="4.5" />
+    <application id="myapp" min="0.2" />
+    <php type="core" min="5.4" />
+    <php type="module" name="ldap" />
+    <database name="sqlite" min="3" />
+    <executable name="gpg" min="2.0" check="gpg --version" pattern="^gpg \(GnuPG\) (2.0.19)" />
+  </require>
+</info>
+```
