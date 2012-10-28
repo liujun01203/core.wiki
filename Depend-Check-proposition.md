@@ -101,7 +101,6 @@ And another All of them mixed proposition? (eMerzh)
 <name>My App</name>
   <require>
     <owncloud minversion="4" maxversion="4.5" />
-    <owncloud version="max">4.5</owncloud>
     <application minversion="0.2">otherapp</application>
     <php type="core" minversion="5.4" />
     <php type="module">ldap</php>
