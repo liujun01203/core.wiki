@@ -10,6 +10,7 @@ Content
 require
   owncloud
       version
+      feature
   application
       id
       version
@@ -47,7 +48,8 @@ Format
 <id>myapp</id>
 <name>My App</name>
   <require>
-    <owncloud minversion="4" maxversion="4.5" />
+    <owncloud type="version" minversion="4" maxversion="4.5" />
+    <owncloud type="feature">sharing</owncloud>
     <application minversion="0.2">otherapp</application>
     <php type="core" minversion="5.4" />
     <php type="module">ldap</php>
