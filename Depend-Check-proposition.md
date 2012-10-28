@@ -60,3 +60,8 @@ Format
   </require>
 </info>
 ```
+
+Issues
+-----------
+ * we have a strange mix currently: some tags use a 'type' attribute, some don't. 
+ * what does the 'database' tag express: _only_ sqlite is accepted, or 'is sqlite, then version >=3'? the 'application' tag for example was meant different: every app marked as required by a separate tag is required. If one single app is missing the current app cannot be installed. 
