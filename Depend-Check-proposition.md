@@ -91,5 +91,25 @@ The idea is to make a single test for each tag. For each tag the atributes defin
     <database name="sqlite" version="min">3</database>
     <executable name="gpg" version="min" check="gpg --version" pattern="^gpg \(GnuPG\) (2.0.19)">2.0.2</executable>
   </require>
+
+All of them mixed proposition? 
+
+```
+<info>
+<id>myapp</id>
+<name>My App</name>
+  <require>
+    <owncloud minversion="4" maxversion="4.5" />
+    <owncloud version="max">4.5</owncloud>
+    <application minversion="0.2">otherapp</application>
+    <php type="core" minversion="5.4" />
+    <php type="module">ldap</php>
+    <php type="function">json_encode</php>
+    <php type="setting" name="post_max_size">3M</php>
+    <database minversion="3">sqlite</database>
+    <executable minversion="3.3" check="gpg --version" pattern="^gpg \(GnuPG\) (2.0.19)">gpg</executable>
+  </require>
+</info>
+```
 </info>
 ```
