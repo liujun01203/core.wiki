@@ -91,8 +91,9 @@ The idea is to make a single test for each tag. For each tag the atributes defin
     <database name="sqlite" version="min">3</database>
     <executable name="gpg" version="min" check="gpg --version" pattern="^gpg \(GnuPG\) (2.0.19)">2.0.2</executable>
   </require>
-
-All of them mixed proposition? 
+</info>
+```
+And another All of them mixed proposition? (eMerzh)
 
 ```
 <info>
@@ -109,7 +110,5 @@ All of them mixed proposition?
     <database minversion="3">sqlite</database>
     <executable minversion="3.3" check="gpg --version" pattern="^gpg \(GnuPG\) (2.0.19)">gpg</executable>
   </require>
-</info>
-```
 </info>
 ```
