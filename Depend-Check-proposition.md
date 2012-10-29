@@ -30,16 +30,6 @@ require
 ...
 ```
 
-Version
------------
-
-version should be
-- Exact ( 1.0.0)
-- Wildcard (1.0.*)
-- List of comma separted version (1.0.0,1.0.1)
-- Range => operator + combination (>=1.0,<1.1)
-
-
 Example
 -----------
 
