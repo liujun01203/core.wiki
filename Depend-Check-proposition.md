@@ -40,7 +40,7 @@ version should be
 - Range => operator + combination (>=1.0,<1.1)
 
 
-Format
+Example
 -----------
 
 ```
@@ -60,6 +60,10 @@ Format
   </require>
 </info>
 ```
+
+Schema
+-----------
+In addition to extending the evaluated tags currently used in all apps info.xml files an additional formal xml schema will be introduced. The idea is to create mean to automatically check validity and compliance of the files content. This should offer means to include additional checks in jenkins and assist the effort of the QA team in their aproval workflow. 
 
 Issues
 -----------
