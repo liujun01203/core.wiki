@@ -1,34 +1,5 @@
 XML File 
 -----------
------------
-
-Content
------------
-
-```
-...
-require
-  owncloud
-      version
-      feature
-  application
-      id
-      version
-  php 
-      version
-      module ( via extension_loaded or function exists)
-      setting + value
-  database
-      type
-      version
-  executable
-      name
-      version
-  operating_system
-      type
-      version
-...
-```
 
 Example
 -----------
@@ -53,9 +24,11 @@ Example
 
 Schema
 -----------
-In addition to extending the evaluated tags currently used in all apps info.xml files an additional formal xml schema will be introduced. The idea is to create mean to automatically check validity and compliance of the files content. This should offer means to include additional checks in jenkins and assist the effort of the QA team in their aproval workflow. 
+In addition to extending the evaluated tags currently used in all apps info.xml files an additional formal xml schema will be introduced. The idea is to create mean to automatically check validity and compliance of the files content. This should offer means to include additional checks in jenkins and assist the effort of the QA team in their approval workflow. 
 
 Issues
 -----------
  * we have a strange mix currently: some tags use a 'type' attribute, some don't. 
+==> is it a pbm ? type is only when multiple tags are possible
  * what does the 'database' tag express: _only_ sqlite is accepted, or 'is sqlite, then version >=3'? the 'application' tag for example was meant different: every app marked as required by a separate tag is required. If one single app is missing the current app cannot be installed. 
+==> agree this one is a pbm ... if we put multiple db tag it's different than saying "AND" between every line. 
