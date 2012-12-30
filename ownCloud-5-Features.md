@@ -1,4 +1,4 @@
-This collects all the new features of ownCloud 4.5. This will be used for the release announcement.
+This collects all the new features of ownCloud 5. This will be used for the release announcement.
 
 ### Main Features
 * ...
