@@ -3,13 +3,13 @@ This collects all the new features of ownCloud 5. This will be used for the rele
 ### Main Features
 * Improved gallery
 * Improved media player
-* File undelete (planed)
+* File undelete (planned)
 * Improved versioning with intelligent expire
 * OCS Provisioning-API
-* New server side encryption system (planed)
-* Rewritten filecache for improved performance (planed)
+* New server side encryption system (planned)
+* Rewritten filecache for improved performance (planned)
 * Improved external filesystem support for improved Performance
-* New userinterface (planed)
+* New userinterface (planned)
 
 ### Minor Features
 * support for X-Sendfile / X-Accel-Redirect : https://github.com/owncloud/documentation/blob/master/admin_manual/xsendfile.rst
