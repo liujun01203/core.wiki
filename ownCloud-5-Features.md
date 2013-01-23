@@ -14,3 +14,4 @@ This collects all the new features of ownCloud 5. This will be used for the rele
 ### Minor Features
 * support for X-Sendfile / X-Accel-Redirect : https://github.com/owncloud/documentation/blob/master/admin_manual/xsendfile.rst
 * with X-Sendfile/X-Accell-Redirect enabled pause and resume of download is now possible #409
+* Security: Support for Content-Security-Policy, this seriously mitigates the risk of XSS attacks.
