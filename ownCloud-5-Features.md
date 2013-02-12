@@ -5,7 +5,8 @@ This collects all the new features of ownCloud 5. This will be used for the rele
 * Improved media player
 * File undelete (planned)
 * Improved versioning with intelligent expire
-* OCS Provisioning-API
+* External API Framework
+* Provisioning API
 * New server side encryption system (planned)
 * Rewritten filecache for improved performance (planned)
 * Improved external filesystem support for improved Performance
