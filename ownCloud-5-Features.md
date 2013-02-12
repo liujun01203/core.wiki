@@ -18,6 +18,8 @@ This collects all the new features of ownCloud 5. This will be used for the rele
 * LDAP backend supports paged results if the server offers it (requires PHP 5.4)
 * An LDAP/AD backup resp. replica host can be configured
 * Multiple LDAP / AD servers can be configured
+* Improved Categories/Groups API
+* Contacts app organizes contacts by groups + other UI changes
 
 ### Minor Features
 * New navigation design
