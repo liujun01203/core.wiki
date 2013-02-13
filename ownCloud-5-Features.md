@@ -29,3 +29,4 @@ This collects all the new features of ownCloud 5. This will be used for the rele
 * Security: Support for Content-Security-Policy, this seriously mitigates the risk of XSS attacks.
 * LDAP backend does not store the user home directories in user preferences anymore
 * Support for Routed urls
+* PDF viewer: Updated pdf.js version, better performance and search function. 
