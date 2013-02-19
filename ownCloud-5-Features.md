@@ -22,6 +22,7 @@ This collects all the new features of ownCloud 5. This will be used for the rele
 * Multiple LDAP / AD servers can be configured
 * Improved Categories/Groups API
 * Contacts app organizes contacts by groups + other UI changes
+
 ### Minor Features
 * New navigation design
 * support for X-Sendfile / X-Accel-Redirect : https://github.com/owncloud/documentation/blob/master/admin_manual/xsendfile.rst
