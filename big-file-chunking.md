@@ -6,7 +6,7 @@ The ownCloud custom file chunking algorithm that is used to upload big files via
 - The indivdual chunks are uploaded via WebDAV to the server.
 - The order of the uploads is not important.
 - And the upload can talk a long time and can be interruped without problems.
-- The client sends a custom http header to enable chunked uploading mode on the server so that we always stay backward compatible.
+- The client sends a custom http header `OC-Chunked: 1` to enable chunked uploading mode on the server so that we always stay backward compatible.
 - The files are uploaded to the final location with a special name:  `<path/filename>-chunking-<transferid>-<chunkcount>-<index>`
 - Example:  big.mpg-chunking-4711-20-3
 - The transferid is a random id that together with the filename signals the server that specific chunks belong together.
