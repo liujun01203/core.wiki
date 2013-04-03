@@ -1,0 +1,33 @@
+# Shiva integration for ownCloud / media app replacement
+
+ * Mentor: [@butonic](https://github.com/butonic)
+ * Student: [@kabum](https://github.com/kabum)
+
+## Basic Features
+
+ * backend ( **apps/media/ajax/shiva.php**) - provide resources defined by the original shiva server - see https://github.com/tooxie/shiva-server#resources
+   * artists, albums, tracks, (shows, lyrics)
+   * additional fetures: fulltree, pagination, slugs, random
+ * client (ownCloud app - appframework based)
+   * play, pause, stop, skip
+   * browsing, playlists
+
+## Advanced Features
+
+These are optional features and aren't essential for a operative media app.
+
+ * from time to time have a look at the initial project - see https://github.com/tooxie/shiva-server#wish-list
+   * i.e. shiva-2-shiva communication, radio mode, collaborative
+
+## Implementation steps
+
+ * documentation & testing are implied by each step and so not listed
+ * **preparation**: getting familiar with ownClouds API, code, appframework, AngularJS, etc.
+
+### Core features
+
+ * write **apps/media/ajax/shiva.php**with the basic REST api (artists, albums, tracks) with dummy data (no DB access)
+ * try shiva client (https://github.com/tooxie/shiva-client) to work with this dummy api
+ * evalute "shiva client vs self written client" to integrate in owncloud
+ * implement own client/customize existing client
+ * replace dummy data with database calls (maybe extend existing meta info extraction, ie. for bitrate)
