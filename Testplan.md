@@ -1,5 +1,16 @@
 | Test#         | Short/Long    |  Action           |  Test            |  Expected Result               |
 | ------------- |:-------------:| -----------------:|-----------------:|-------------------------------:|
 | 1             | Short         | Login             | Case sensitive   | It is possible to login        | 
-| 2             |               |                   |                  |                                | 
-| 3             |               |                   |                  |                                | 
+| 2             | Short         | Login             | Wrong credentials| An alert message is displayed  | 
+| 3             | Short         | Login             |Change of passwords|We can log in with the new one |
+| 4             | Short         | Upload            | Upload a file     | File gets uploaded to OC        |
+| 5             | Short         | Upload            | Drag and drop     | File gets uploaded to OC        |
+| 6             | Short         | Upload            | Upload more than 1 | Files get uploaded to OC       |
+| 7             | Short         | Upload            | Uplaod a file that already exists | An alert message is displayed | 
+|8              | Short         | Upload            | Upload a file that already exists, select suggest name |The file gets upload with a new name |
+| 9             | Short         | Upload            | Upload a file that already exists, selec cancel | The file is not upload |
+| 10            | Short         | Upload            | Upload a file taht already exists, select replace | The file available on the server is replaced with the new one |
+| 11            | Short         | Upload            | File size        | After uploading a new file, its size is shown on MB |
+| 12            | Short         | Uplaod            | Files whose names include special characters | Files get uploaded |
+| 13           | Short          | Upload            | Upload files to a subfolder | Files get uploaded |
+| 14           | Short          | Upload 
