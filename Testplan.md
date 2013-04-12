@@ -1,5 +1,5 @@
 | Test#         | Short/Long    |  Action           |  Test            |  Expected Result               |
-| ------------- |:-------------:| -----------------:|-----------------:|-------------------------------:|
+| ------------- |:-------------:| -----------------:|:-----------------|:-------------------------------|
 | 1             | Short         | Login             | Case sensitive   | It is possible to login        | 
 | 2             | Short         | Login             | Wrong credentials| An alert message is displayed  | 
 | 3             | Short         | Login             |Change of passwords|We can log in with the new one |
