@@ -13,4 +13,7 @@
 | 11            | Short         | Upload            | File size        | After uploading a new file, its size is shown on MB |
 | 12            | Short         | Uplaod            | Files whose names include special characters | Files get uploaded |
 | 13           | Short          | Upload            | Upload files to a subfolder | Files get uploaded |
-| 14           | Short          | Upload 
+| 14           | Short          | Upload            | Progress bar is visible | When uploading files, progress bar is visible |
+| 15           | Short          | Upload            | Upload finishes     | When an upload finishes, the loading icon disappears |
+| 16           | Short          | Upload            | Create a folder     | It is automatically displayed |
+| 17           | Short          | 
