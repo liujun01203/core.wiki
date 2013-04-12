@@ -16,4 +16,9 @@
 | 14           | Short          | Upload            | Progress bar is visible | When uploading files, progress bar is visible |
 | 15           | Short          | Upload            | Upload finishes     | When an upload finishes, the loading icon disappears |
 | 16           | Short          | Upload            | Create a folder     | It is automatically displayed |
-| 17           | Short          | 
+| 17           | Short          | Upload            | Cancel upload       | The upload stops              |
+| 18           | Short          | Upload            | Cancel the creation of a new file/folder | By clicking the outside the submenu, the file/folder is not created |
+| 19           | Short          | Upload             | Upload a single document with a long name (100 characters) | File gets uploaded |
+| 20           | Short          | Upload            | Create a folder with a long name (100 characters) | Folder is created |
+| 21           | Short          | Upload            | Create a folder whose name is Shared | Not possible, an alert message is shown |
+ 
