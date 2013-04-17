@@ -92,9 +92,9 @@
 | 90        | Short              | Settings            | Users admin |It is possible to access to users admin and see all users properly |
 | 91        | Short              | Settings            | Delete a user |  It is not possible to access any more|
 | 92        | Short              | Storage limit            | Set the storage limit | Once we reach the maximum storage capacity, it is not possible to upload more files |
-| 93        | Short              | Storage limit            | Modify the storage limit | Having reached the storage limit, we increase  |
-| 94        | Short              | Storage limit            |  |  |
-| 95        | Short              | Storage limit            |  |  |
+| 93        | Short              | Storage limit            | Modify the storage limit | Having reached the storage limit, we increase it. So it is possible to upload files again |
+| 94        | Short              | Icons            | All icons are visible when they have to | Check icons  |
+
   
 
 
