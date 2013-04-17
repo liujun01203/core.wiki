@@ -23,8 +23,17 @@
 | 21           | Short          | Upload            | Create a folder whose name is Shared | Not possible, an alert message is shown |
 | 22           | Short          | Upload            | Having reached the maximum storage capacity, upload a file | An alert message is shown |
 | 23           | Short          | Upload            | Upload a file whose size is larger than the maximum available size | An alert message is shown |
-| 24           | Short           | Txt           | Create a txt       | The new txt file is shown on the file directory |
-| 25           | Short           | Txt           | Edit a txt         | It is possible to edit a txt within ownCloud web |
-| 26           | Short           | Txt           | Changes are saved  | After editting a file and saving the changes, we check that changes are correctly saved, special care with spaces and special characters | 
-| 27         | Short             | Txt           | Add modifications to a file from different sources |  Single Document upload a single document in the web client, modify the same document on PC and sync with pc client, modify the same document on web and sync with pc client, modify the same document again |
- | 28        | 
+| 24           | Short           | Upload          |  Set maximum upload to 1 Gb | upload a file of 1 Gb|
+| 25           | Short           | Upload        | Lots of documents | Upload 100 documents, 1 G |
+| 26           | Short           | Txt           | Create a txt       | The new txt file is shown on the file directory |
+| 27           | Short           | Txt           | Edit a txt         | It is possible to edit a txt within ownCloud web |
+| 28           | Short           | Txt           | Changes are saved  | After editting a file and saving the changes, we check that changes are correctly saved, special care with spaces and special characters | 
+| 29         | Short             | Txt           | Add modifications to a file from different sources |  Single Document upload a single document in the web client, modify the same document on PC and sync with pc client, modify the same document on web and sync with pc client, modify the same document again |
+| 30        | Short              | Delete         | Delete a non-empty folder | Folder gets deleted |
+| 31        | Short              | Delete         | Delete a folder whose name includes special characters | Folder gets deleted |
+| 32        | Short              | Delete         | Delete a file that has been shared with us, with privileges | It is deleted on both accounts |
+| 33        | Short              | Delete         | Delete a large file, 1 Gb | File gets deleted  |
+| 34        | Short              | Delete         | Delete a folder that contains several files, 1500 | Folder gets deleted  |
+| 35        | Short              | Delete         | Delete a subfolder | The subfolder gets deleted  |
+| 36        | Short              | Delete         | Delete a folder while from other client files are being uploaded on it  | pending  |
+| 34        | Short              | Trash bin         |  |  |
