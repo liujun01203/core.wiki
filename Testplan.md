@@ -94,6 +94,7 @@
 | 92        | Short              | Storage limit            | Set the storage limit | Once we reach the maximum storage capacity, it is not possible to upload more files |
 | 93        | Short              | Storage limit            | Modify the storage limit | Having reached the storage limit, we increase it. So it is possible to upload files again |
 | 94        | Short              | Icons            | All icons are visible when they have to | Check icons  |
+| 95        | Short              | Update            | Upgrading from older ownCloud version to newer one | All actions are possible to be done  |
 
   
 
