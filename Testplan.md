@@ -69,8 +69,16 @@
 | 67        | Short              | Share            | Having a shared folder, from the other user we select to to stop sharing it  | The folder is not shared   |
 | 68        | Short              | Share            |  Shared a folder whose name includes special characters | The folder is shared   |
 | 69        | Short              | Share            | Shared a folder and set it as not "shared"  | Resharing is not possible    |
-| 70        | Short              | Share            | Shared a folder without edit privileges. Try to modify a txt stored on it  | Not possible, on the top is displayed "You don´t have privileges"   |
-| 71        | Short              | Share            |   |    |
+| 70        | Short              | Share            | Shared a folder without edit privileges. Try to modify a txt stored on it  | Not possible, to include changes   |
+| 71        | Short              | Share            | Shared a large file, 1Gb  | It´s shared   |
+| 72        | Short              | Share            |  Having shared file, with privileges, we modified from user | Changes are reflected in all users   |
+| 73        | Short              | Share            |  Having shared file, with privileges, we modified from other user but the owner | Changes are reflected   |
+| 74        | Short              | Share            | Having a shared file, we modified it from two clients at the same time   | In one of them it is not possible to save changes   |
+| 75        | Short              | Share            |  We select to share a folder with a link, after receiving the mail link, we access to OC and select to download the folder    |The folder gets downloaded |
+| 75        | Short              | Share            |   |    |
+| 76        | Short              | Share            |   |    |
+
+
 
 
 
