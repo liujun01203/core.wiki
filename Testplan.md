@@ -57,3 +57,18 @@
 | 55        | Short              | Rename         | Rename a folder that is not longer exist, has been deleted with another client | An alert message is shown  |
 | 56        | Short              | Rename         | Rename a subfolder | The subfolder gets renamed  |
 | 57        | Short              | Rename         | Rename a folder/file using forbidden characters | An alert message is shown  |
+| 58        | Short              | Preview         | Preview png | The file is displayed   |
+| 59        | Short              | Preview         | Preview gif | The file is displayed  |
+| 60        | Short              | Preview         | Preview pdf | The file is displayed  |
+| 61        | Short              | Share           |Share a file with a colleague(s)  |  Colleague(s) has access to the file  |
+| 612        | Short              | Share           |Share a folder with a colleague(s)  |  Colleague(s) has access to the folder including any subfolder and files  |
+| 63        | Short              | Share           | Having a shared folder we include a new file on it | Colleague can access to it   |
+| 64        | Short              | Share           | Having a shared folder we include a new folder on it | Colleague can access to it   |
+| 65        | Short              | Share           | Having a shared  |   |
+| 66        | Short              | Share           |  |   |
+
+| 6        | Short              | Share           |  |   |
+
+
+
+
