@@ -75,10 +75,23 @@
 | 73        | Short              | Share            |  Having shared file, with privileges, we modified from other user but the owner | Changes are reflected   |
 | 74        | Short              | Share            | Having a shared file, we modified it from two clients at the same time   | In one of them it is not possible to save changes   |
 | 75        | Short              | Share            |  We select to share a folder with a link, after receiving the mail link, we access to OC and select to download the folder    |The folder gets downloaded |
-| 75        | Short              | Share            |   |    |
-| 76        | Short              | Share            |   |    |
-
-
+| 76        | Short              | Share            | We select to share a file with a link, after receiving the mail link, we access to OC and select to download the folder  |  The file gets downloaded  |
+| 77        | Short              | Share            |  The shared icon is displayed although we log out | The icon is displayed    |
+| 78        | Short              | Share            |  The shared icon is displayed in all shared files | Not only the folder shows the icon but also all files stored on it   |
+| 79        | Short              | Share            | We rename a shared folder  | It keeps being a shared folder  |
+| 80        | Short              | Share            |  Having edit privileges, it is possible to modify a file |  File gets updated  |
+| 81        | Short              | Share            | Shared a folder with a group  | Folder is visible for all members of the group   |
+| 82        | Short              | Share            | Shared a folder without privileges  | It is not possible to upload nor create new folder or files   |
+| 83        | Short              | Settings            | Access to settings > admin  | We access to the settigns screen   |
+| 84        | Short              | Settings            | Change password  | The password is changed   |
+| 85        | Short              | Settings            | Reset password  |  A link is sent and the password is reset  |
+| 86        | Short              | Settings            |  Recover password | It is possible to enter your mail in order to get your password recovered   |
+| 87        | Short              | Settings            |Recover password, enter wrongly mail | Wrong mails are detected|
+| 88        | Short              | Settings            | Create a user whose name includes special characters | Not possible |
+| 89        | Short              | Settings            | Create a group whose name includes special characters| Group is created |
+| 90        | Short              | Settings            | Users admin |It is possible to access to users admin and see all users properly |
+| 91        | Short              | Settings            | Delete a user |  It is not possible to access any more|
+  
 
 
 
