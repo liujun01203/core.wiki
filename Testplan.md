@@ -53,4 +53,5 @@
 | 51        | Short              | Rename         | Rename a folder/file using a name that is already in use | An alert message is shown |
 | 52        | Short              | Rename         | Rename a folder/file using a name that is already in use, selects cancel | The folder/file is not renamed  |
 | 53        | Short              | Rename         | Rename a folder/file using a name that is already in use, select replace | The folder/file is replaced |
-| 54        | Short              | Rename         |  |  |
+| 54        | Short              | Rename         | Rename a file on the mobile client and on the web client at the same time | An alert message is shown |
+| 55        | Short              | Rename         | Rename a folder that is not longer exist, has been deleted with another client | An alert message is shown  |
