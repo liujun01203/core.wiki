@@ -24,5 +24,7 @@
 | 22           | Short          | Upload            | Having reached the maximum storage capacity, upload a file | An alert message is shown |
 | 23           | Short          | Upload            | Upload a file whose size is larger than the maximum available size | An alert message is shown |
 | 24           | Short           | Txt           | Create a txt       | The new txt file is shown on the file directory |
-| 25           | Short           | Txt           | Edit a txt         |
- 
+| 25           | Short           | Txt           | Edit a txt         | It is possible to edit a txt within ownCloud web |
+| 26           | Short           | Txt           | Changes are saved  | After editting a file and saving the changes, we check that changes are correctly saved, special care with spaces and special characters | 
+| 27         | Short             | Txt           | Add modifications to a file from different sources |  Single Document upload a single document in the web client, modify the same document on PC and sync with pc client, modify the same document on web and sync with pc client, modify the same document again |
+ | 28        | 
