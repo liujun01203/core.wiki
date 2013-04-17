@@ -21,4 +21,8 @@
 | 19           | Short          | Upload             | Upload a single document with a long name (100 characters) | File gets uploaded |
 | 20           | Short          | Upload            | Create a folder with a long name (100 characters) | Folder is created |
 | 21           | Short          | Upload            | Create a folder whose name is Shared | Not possible, an alert message is shown |
+| 22           | Short          | Upload            | Having reached the maximum storage capacity, upload a file | An alert message is shown |
+| 23           | Short          | Upload            | Upload a file whose size is larger than the maximum available size | An alert message is shown |
+| 24           | Short           | Txt           | Create a txt       | The new txt file is shown on the file directory |
+| 25           | Short           | Txt           | Edit a txt         |
  
