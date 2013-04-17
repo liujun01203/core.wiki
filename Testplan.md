@@ -66,8 +66,11 @@
 | 64        | Short              | Share           | Having a shared folder we include a new folder on it | Colleague can access to it   |
 | 65        | Short              | Share           | Having a shared folder we delete it | The folder is deleted too   |
 | 66        | Short              | Share           | Having a shared file, we delete it  |  The file is deleted |
-| 6        | Short              | Share           |  |   |
-
+| 67        | Short              | Share            | Having a shared folder, from the other user we select to to stop sharing it  | The folder is not shared   |
+| 68        | Short              | Share            |   |    |
+| 69        | Short              | Share            |   |    |
+| 6        | Short              | Share            |   |    |
+| 6        | Short              | Share            |   |    |
 
 
 
