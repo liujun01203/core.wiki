@@ -36,4 +36,13 @@
 | 34        | Short              | Delete         | Delete a folder that contains several files, 1500 | Folder gets deleted  |
 | 35        | Short              | Delete         | Delete a subfolder | The subfolder gets deleted  |
 | 36        | Short              | Delete         | Delete a folder while from other client files are being uploaded on it  | pending  |
-| 34        | Short              | Trash bin         |  |  |
+| 37        | Short              | Trash bin         | Restore a folder that has been deleted | The folder and its content is restored  |
+| 38        | Short              | Trash bin         | Restore an empty folder | The folder is restored  |
+| 39        | Short              | Trash bin         | Restore a file  | The file is restored  |
+| 40        | Short              | Trash bin         | Having reached the maximun storage capacity if we delete a file or folder | They are not stored on the trash bin |
+| 41        | Short              | Trash bin         | Restore a shared folder that has been deleted | The folder is restored   |
+| 42        | Short              | Trash bin         | Restore a file whose name is currently in use  | An alert message should be shown  |
+| 43        | Short              | Trash bin         | Restore a folder whose name is currently in use | An alert message should be shown  |
+| 44        | Short              | Trash bin         | Restore a folder whose name includes special characters  | The folder is restored  |
+| 45        | Short              | Trash bin         | Restore a file that has been shared  | The file is restored and the shared info keeps (this is an enhancement |
+
