@@ -67,10 +67,10 @@
 | 65        | Short              | Share           | Having a shared folder we delete it | The folder is deleted too   |
 | 66        | Short              | Share           | Having a shared file, we delete it  |  The file is deleted |
 | 67        | Short              | Share            | Having a shared folder, from the other user we select to to stop sharing it  | The folder is not shared   |
-| 68        | Short              | Share            |   |    |
-| 69        | Short              | Share            |   |    |
-| 6        | Short              | Share            |   |    |
-| 6        | Short              | Share            |   |    |
+| 68        | Short              | Share            |  Shared a folder whose name includes special characters | The folder is shared   |
+| 69        | Short              | Share            | Shared a folder and set it as not "shared"  | Resharing is not possible    |
+| 70        | Short              | Share            | Shared a folder without edit privileges. Try to modify a txt stored on it  | Not possible, on the top is displayed "You don´t have privileges"   |
+| 71        | Short              | Share            |   |    |
 
 
 
