@@ -45,4 +45,12 @@
 | 43        | Short              | Trash bin         | Restore a folder whose name is currently in use | An alert message should be shown  |
 | 44        | Short              | Trash bin         | Restore a folder whose name includes special characters  | The folder is restored  |
 | 45        | Short              | Trash bin         | Restore a file that has been shared  | The file is restored and the shared info keeps (this is an enhancement |
-
+| 46        | Short              | Rename         | Rename a file | File gets renamed  |
+| 47        | Short              | Rename         | Rename a folder | Folder gets renamed  |
+| 48        | Short              | Rename         | Rename using special characters | File/Folder gets renamed  |
+| 49        | Short              | Rename         | Rename by leaving empty the field | An alert message is shown  |
+| 50        | Short              | Rename         | Rename by taking off the file extension | The file gets renamed  |
+| 51        | Short              | Rename         | Rename a folder/file using a name that is already in use | An alert message is shown |
+| 52        | Short              | Rename         | Rename a folder/file using a name that is already in use, selects cancel | The folder/file is not renamed  |
+| 53        | Short              | Rename         | Rename a folder/file using a name that is already in use, select replace | The folder/file is replaced |
+| 54        | Short              | Rename         |  |  |
