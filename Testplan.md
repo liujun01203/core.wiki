@@ -98,6 +98,7 @@
 | 94        | Short              | Icons            | All icons are visible when they have to | Check icons  |
 | 95        | Short              | Update            | Upgrading from older ownCloud version to newer one | All actions are possible to be done  |
 | 96        | Short              | MAC Desktop client            | ClientSync folder is sync | All info stored on this folder is sync. |
+| 97        | Short              | Window Desktop client            | ClientSync folder is sync | All info stored on this folder is sync. |
 
   
 
