@@ -3,6 +3,7 @@
 | 1             | Short         | Login             | Case sensitive   | It is possible to login        | 
 | 2             | Short         | Login             | Wrong credentials| An alert message is displayed  | 
 | 3             | Short         | Login             |Change of passwords|We can log in with the new one |
+| 3.a             | Short         | Login             |Passwords that include special characters |We can log in |
 | 4             | Short         | Upload            | Upload a file     | File gets uploaded to OC        |
 | 5             | Short         | Upload            | Drag and drop     | File gets uploaded to OC        |
 | 6             | Short         | Upload            | Upload more than 1 | Files get uploaded to OC       |
