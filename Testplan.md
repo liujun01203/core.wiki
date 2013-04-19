@@ -82,6 +82,7 @@
 | 80        | Short              | Share            |  Having edit privileges, it is possible to modify a file |  File gets updated  |
 | 81        | Short              | Share            | Shared a folder with a group  | Folder is visible for all members of the group   |
 | 82        | Short              | Share            | Shared a folder without privileges  | It is not possible to upload nor create new folder or files   |
+| 82.a        | Short              | Share            | Shared a link if "allow links" is not enabled  | It should not be possible|
 | 83        | Short              | Settings            | Access to settings > admin  | We access to the settigns screen   |
 | 84        | Short              | Settings            | Change password  | The password is changed   |
 | 85        | Short              | Settings            | Reset password  |  A link is sent and the password is reset  |
