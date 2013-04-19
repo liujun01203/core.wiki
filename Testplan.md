@@ -1,36 +1,36 @@
 | Test#         | Short/Long    |  Action           |  Test            |  Expected Result               |
 | ------------- |:-------------:| -----------------:|:-----------------|:-------------------------------|
-| 1             | Short         | Login             | Case sensitive   | It is possible to login        | 
-| 2             | Short         | Login             | Wrong credentials| An alert message is displayed  | 
-| 3             | Short         | Login             |Change of passwords|We can log in with the new one |
-| 3.a             | Short         | Login             |Passwords that include special characters |We can log in |
-| 4             | Short         | Upload            | Upload a file     | File gets uploaded to OC        |
-| 5             | Short         | Upload            | Drag and drop     | File gets uploaded to OC        |
-| 6             | Short         | Upload            | Upload more than 1 | Files get uploaded to OC       |
-| 7             | Short         | Upload            | Upload a file that already exists | An alert message is displayed | 
-|8              | Short         | Upload            | Upload a file that already exists, select suggest name |The file gets upload with a new name |
-| 9             | Short         | Upload            | Upload a file that already exists, selec cancel | The file is not upload |
-| 10            | Short         | Upload            | Upload a file taht already exists, select replace | The file available on the server is replaced with the new one |
-| 11            | Short         | Upload            | File size        | After uploading a new file, its size is shown on MB |
-| 12            | Short         | Upload            | Files whose names include special characters | Files get uploaded |
-| 13           | Short          | Upload            | Upload files to a subfolder | Files get uploaded |
-| 14           | Short          | Upload            | Progress bar is visible | When uploading files, progress bar is visible |
-| 15           | Short          | Upload            | Upload finishes     | When an upload finishes, the loading icon disappears |
-| 16           | Short          | Upload            | Create a folder     | It is automatically displayed |
-| 17           | Short          | Upload            | Cancel upload       | The upload stops              |
-| 18           | Short          | Upload            | Cancel the creation of a new file/folder | By clicking the outside the submenu, the file/folder is not created |
-| 19           | Short          | Upload             | Upload a single document with a long name (100 characters) | File gets uploaded |
-| 20           | Short          | Upload            | Create a folder with a long name (100 characters) | Folder is created |
-| 21           | Short          | Upload            | Create a folder whose name is Shared | Not possible, an alert message is shown |
-| 22           | Short          | Upload            | Having reached the maximum storage capacity, upload a file | An alert message is shown |
-| 23           | Short          | Upload            | Upload a file whose size is larger than the maximum available size | An alert message is shown |
-| 24           | Short           | Upload          |  Set maximum upload to 1 Gb | upload a file of 1 Gb|
-| 25           | Short           | Upload        | Lots of documents | Upload 100 documents, 1 G |
-| 26           | Short           | Txt           | Create a txt       | The new txt file is shown on the file directory |
-| 27           | Short           | Txt           | Edit a txt         | It is possible to edit a txt within ownCloud web |
-| 28           | Short           | Txt           | Changes are saved  | After editting a file and saving the changes, we check that changes are correctly saved, special care with spaces and special characters | 
-| 29         | Short             | Txt           | Add modifications to a file from different sources |  Single Document upload a single document in the web client, modify the same document on PC and sync with pc client, modify the same document on web and sync with pc client, modify the same document again |
-| 30        | Short              | Delete         | Delete a non-empty folder | Folder gets deleted |
+| 1.1             | Short         | Login             | Case sensitive   | It is possible to login        | 
+| 1.2             | Short         | Login             | Wrong credentials| An alert message is displayed  | 
+| 1.3             | Short         | Login             |Change of passwords|We can log in with the new one |
+| 1.4             | Short         | Login             |Passwords that include special characters |We can log in |
+| 2.1             | Short         | Upload            | Upload a file     | File gets uploaded to OC        |
+| 2.2             | Short         | Upload            | Drag and drop     | File gets uploaded to OC        |
+| 2.3             | Short         | Upload            | Upload more than 1 | Files get uploaded to OC       |
+| 2.4             | Short         | Upload            | Upload a file that already exists | An alert message is displayed | 
+|2.5              | Short         | Upload            | Upload a file that already exists, select suggest name |The file gets upload with a new name |
+| 2.6             | Short         | Upload            | Upload a file that already exists, selec cancel | The file is not upload |
+| 2.7            | Short         | Upload            | Upload a file taht already exists, select replace | The file available on the server is replaced with the new one |
+| 2.8            | Short         | Upload            | File size        | After uploading a new file, its size is shown on MB |
+| 2.9            | Short         | Upload            | Files whose names include special characters | Files get uploaded |
+| 2.10           | Short          | Upload            | Upload files to a subfolder | Files get uploaded |
+| 2.11           | Short          | Upload            | Progress bar is visible | When uploading files, progress bar is visible |
+| 2.12           | Short          | Upload            | Upload finishes     | When an upload finishes, the loading icon disappears |
+| 2.13           | Short          | Upload            | Create a folder     | It is automatically displayed |
+| 2.14           | Short          | Upload            | Cancel upload       | The upload stops              |
+| 2.15           | Short          | Upload            | Cancel the creation of a new file/folder | By clicking the outside the submenu, the file/folder is not created |
+| 2.16           | Short          | Upload             | Upload a single document with a long name (100 characters) | File gets uploaded |
+| 2.17           | Short          | Upload            | Create a folder with a long name (100 characters) | Folder is created |
+| 2.18           | Short          | Upload            | Create a folder whose name is Shared | Not possible, an alert message is shown |
+| 2.19           | Short          | Upload            | Having reached the maximum storage capacity, upload a file | An alert message is shown |
+| 2.20           | Short          | Upload            | Upload a file whose size is larger than the maximum available size | An alert message is shown |
+| 2.21           | Short           | Upload          |  Set maximum upload to 1 Gb | upload a file of 1 Gb|
+| 2.22           | Short           | Upload        | Lots of documents | Upload 100 documents, 1 G |
+| 3.1           | Short           | Txt           | Create a txt       | The new txt file is shown on the file directory |
+| 3.2           | Short           | Txt           | Edit a txt         | It is possible to edit a txt within ownCloud web |
+| 3.3           | Short           | Txt           | Changes are saved  | After editting a file and saving the changes, we check that changes are correctly saved, special care with spaces and special characters | 
+| 3.4         | Short             | Txt           | Add modifications to a file from different sources |  Single Document upload a single document in the web client, modify the same document on PC and sync with pc client, modify the same document on web and sync with pc client, modify the same document again |
+| 4        | Short              | Delete         | Delete a non-empty folder | Folder gets deleted |
 | 31        | Short              | Delete         | Delete a folder whose name includes special characters | Folder gets deleted |
 | 32        | Short              | Delete         | Delete a file that has been shared with us, with privileges | It is deleted on both accounts |
 | 33        | Short              | Delete         | Delete a large file, 1 Gb | File gets deleted  |
