@@ -8,18 +8,19 @@
 
 ## Scope and goal
 
-This project should result in a maintainable media app using the new appframework by ownCloud. This step also enables better testing and quality assurance. Besides this, the media app turns to a collector of media metadata and a ownCloud app to consume those media data (player app). The communication between the ownCloud instance and the player app should based on the [shiva API](https://github.com/tooxie/shiva-server#resources), which is a RESTful API especially for music via web techniques.
+This project should result in a maintainable media app using the new [appframework](https://github.com/owncloud/appframework) by ownCloud. This step also enables better testing and quality assurance. Besides this, the media app turns to a collector of media metadata and a ownCloud app to consume those media data (player app). The communication between the ownCloud instance and the player app should based on the [shiva API](https://github.com/tooxie/shiva-server#resources), which is a RESTful API especially for music via web techniques.
 
 Currently the media app provides an Ampache API, which should be outsourced to a separate app, which depends on the metadata collected by the media app and therefore depends on the media app.
 
-## Basic Features
+## Feature list
 
- * backend ( **apps/media/ajax/shiva.php**) - provide resources defined by the original shiva server - see https://github.com/tooxie/shiva-server#resources
-   * artists, albums, tracks, (shows, lyrics)
-   * additional fetures: fulltree, pagination, slugs, random
- * client (ownCloud app - appframework based)
-   * play, pause, stop, skip
-   * browsing, playlists
+ * Implementation of RESTful API (shiva) at **apps/media/ajax/shiva.php**
+   * this provides all resources specified in **https://github.com/tooxie/shiva-server#resources** (artists, albums, tracks, ...) with additional features like fulltree, pagination, slugs or random
+ * Implementation of a new client with AngularJS, which uses the RESTful API
+   * should support play, pause, stop, skip, browsing, playlists, etc.
+ * Re-implementation/Adaptation of collector with appframework
+   * scans the files for media and extracts the metadata
+ * Adaptation of Ampache API to the new media app and provide API for other apps to use the meta data (i.e.  [subphonic](http://apps.owncloud.com/content/show.php/Subphonic?content=149572))
 
 ## Advanced Features
 
