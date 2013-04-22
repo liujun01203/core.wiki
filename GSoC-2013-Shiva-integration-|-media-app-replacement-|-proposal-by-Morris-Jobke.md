@@ -24,6 +24,27 @@ Currently the media app provides an Ampache API, which should be outsourced to a
  * **[optional]** implement [wish-list items](https://github.com/tooxie/shiva-server#wish-list)
    * i.e. shiva-2-shiva communication, radio mode, collaborative
 
+## Timeline
+
+ * Community Bonding - Week -2 - 0(May 27th - June 16th)
+ * Week 1-3 (June 17th - July 7th)
+ * Week 4-6 (July 8th - 28th)
+ * Week 7-9 (July 29th - August 18th)
+   * mid-term evaluation (til August 2nd)
+ * Week 10-12 (August 19th - September 8th)
+   * Implementation of interface for other APIs (Ampache, Subphonic, etc.)
+   * Provide Ampache API
+ * Week 13 (September 9th - 15th)
+ * Pencils down (September 16th - 23rd)
+   * final evaluation (til September 27th)
+
+
+**critical weeks**
+ * [exam period](http://www.tu-chemnitz.de/verwaltung/studentenamt/abt12/_Studentenservice/termine.php.en) July 22nd til August 10th - exact exam dates are announced after June 3rd
+   * work could be done in weeks before official start (weeks -2 til 0)
+ * vacation between September 7th and 14th
+
+
 ## Implementation steps
 
  * documentation & testing are implied by each step and so not listed
