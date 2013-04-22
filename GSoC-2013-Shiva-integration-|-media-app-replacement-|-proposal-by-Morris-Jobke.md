@@ -1,5 +1,7 @@
 # Shiva integration for ownCloud - media app replacement
 
+**This is the proposal of Morris Jobke for this GSoC project**
+
  * Mentor: [@butonic](https://github.com/butonic)
  * Student: [@kabum](https://github.com/kabum)
 
