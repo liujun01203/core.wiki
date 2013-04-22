@@ -21,7 +21,7 @@ Currently the media app provides an Ampache API, which should be outsourced to a
  * Re-implementation/Adaptation of collector with appframework
    * scans the files for media and extracts the metadata
  * Adaptation of Ampache API to the new media app and provide API for other apps to use the meta data (i.e.  [subphonic](http://apps.owncloud.com/content/show.php/Subphonic?content=149572))
- * [optional] implement [wish-list items](https://github.com/tooxie/shiva-server#wish-list)
+ * **[optional]** implement [wish-list items](https://github.com/tooxie/shiva-server#wish-list)
    * i.e. shiva-2-shiva communication, radio mode, collaborative
 
 ## Implementation steps
