@@ -14,8 +14,8 @@ Currently the media app provides an Ampache API, which should be outsourced to a
 
 ## Feature list
 
- * Implementation of RESTful API (shiva) at **apps/media/ajax/shiva.php**
-   * this provides all resources specified in **https://github.com/tooxie/shiva-server#resources** (artists, albums, tracks, ...) with additional features like fulltree, pagination, slugs or random
+ * Implementation of RESTful API (shiva) (i.e. *apps/media/ajax/shiva.php*)
+   * this provides all resources specified in https://github.com/tooxie/shiva-server#resources (artists, albums, tracks, ...) with additional features like fulltree, pagination, slugs or random
  * Implementation of a new client with AngularJS, which uses the RESTful API
    * should support play, pause, stop, skip, browsing, playlists, etc.
  * Re-implementation/Adaptation of collector with appframework
