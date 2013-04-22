@@ -27,22 +27,22 @@ Currently the media app provides an Ampache API, which should be outsourced to a
 
 ## Timeline
 
- * Community Bonding - **Week -2 - 0**(May 27th - June 16th)
+ * Community Bonding - **Week -2 to 0**(May 27th - June 16th)
    * start a new app, which results in the end as the new media app
    * implement RESTful API, which provide dummy data (no meta data extracted yet)
    * test this with [prototype](https://github.com/tooxie/shiva-client) provided by the original shiva project to fulfill API requirements
    * end of this term: result is fulfilling the API requirements and fully tested (in context of unittesting) - **API implementation completed** 
- * **Week 1-3** (June 17th - July 7th)
+ * **Week 1 to 3** (June 17th - July 7th)
    * implementation of frontend player
    * end of this term: working frontend player (status of a release candidate) - keep dummy data in mind
- * **Week 4-6** (July 8th - 28th)
+ * **Week 4 to 6** (July 8th - 28th)
    * begin implementation of meta data scanner (see *critical weeks* below)
- * **Week 7-9** (July 29th - August 18th)
+ * **Week 7 to 9** (July 29th - August 18th)
    * *Google: mid-term evaluation (til August 2nd)*
    * complete meta data scanner
    * replace dummy data with real data
    * end of this term: working meta data scanner (status of a release candidate)
- * **Week 10-12** (August 19th - September 8th)
+ * **Week 10 to 12** (August 19th - September 8th)
    * end of August: ready to test in the wild (API, frontend, scanner)
    * Implementation of interface for other APIs (Ampache, Subphonic, etc.)
    * Provide Ampache API
