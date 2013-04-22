@@ -18,6 +18,7 @@ Currently the media app provides an Ampache API, which should be outsourced to a
    * this provides all resources specified in https://github.com/tooxie/shiva-server#resources (artists, albums, tracks, ...) with additional features like fulltree, pagination, slugs or random
  * Implementation of a new client with AngularJS, which uses the RESTful API
    * should support play, pause, stop, skip, browsing, playlists, etc.
+   * ownCloud wide playable (maybe located in app icon or a separate icon right beside search - discuss with @jancborchardt and @raghunayyar for further details)
  * Re-implementation/Adaptation of collector with appframework
    * scans the files for media and extracts the metadata
  * Adaptation of Ampache API to the new media app and provide API for other apps to use the meta data (i.e.  [subphonic](http://apps.owncloud.com/content/show.php/Subphonic?content=149572))
@@ -27,8 +28,14 @@ Currently the media app provides an Ampache API, which should be outsourced to a
 ## Timeline
 
  * Community Bonding - Week -2 - 0(May 27th - June 16th)
+   * start a new app, which results in the end as the new media app
+   * implement RESTful API, which provide dummy data (no meta data extracted yet)
+   * test this with [prototype](https://github.com/tooxie/shiva-client) provided by the original shiva project to fulfill API requirements
+   * end of this term: result is fulfilling the API requirements and fully tested (in context of unittesting) - **API implementation completed** 
  * Week 1-3 (June 17th - July 7th)
+   * implementation of frontend player
  * Week 4-6 (July 8th - 28th)
+   * implementation of meta data scanner
  * Week 7-9 (July 29th - August 18th)
    * mid-term evaluation (til August 2nd)
  * Week 10-12 (August 19th - September 8th)
