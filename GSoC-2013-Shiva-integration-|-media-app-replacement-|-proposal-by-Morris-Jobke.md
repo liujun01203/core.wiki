@@ -58,6 +58,10 @@ Currently the media app provides an Ampache API, which should be outsourced to a
    * work starts in the weeks before official start (weeks -2 til 0) - i already bonded to the great ownCloud community
  * vacation between September 7th and 14th
 
+## Techniques
+
+ * [ownCloud external API](http://doc.owncloud.org/server/5.0/developer_manual/app/appframework/externalapi.html), [mailing list topic](https://mail.kde.org/pipermail/owncloud/2013-April/008687.html),
+
 ## Issues
 
 Currently this part is just for summarize issues, which should keep in mind:
