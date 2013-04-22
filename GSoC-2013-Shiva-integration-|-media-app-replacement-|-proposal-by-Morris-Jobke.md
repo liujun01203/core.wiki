@@ -27,7 +27,7 @@ Currently the media app provides an Ampache API, which should be outsourced to a
 
 ## Timeline
 
- * Community Bonding - **Week -2 to 0**(May 27th - June 16th)
+ * **Week -2 to 0** Community Bonding Period(May 27th - June 16th)
    * start a new app, which results in the end as the new media app
    * implement RESTful API, which provide dummy data (no meta data extracted yet)
    * test this with [prototype](https://github.com/tooxie/shiva-client) provided by the original shiva project to fulfill API requirements
