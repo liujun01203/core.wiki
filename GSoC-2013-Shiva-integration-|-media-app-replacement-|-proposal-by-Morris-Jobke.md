@@ -34,33 +34,26 @@ Currently the media app provides an Ampache API, which should be outsourced to a
    * end of this term: result is fulfilling the API requirements and fully tested (in context of unittesting) - **API implementation completed** 
  * Week 1-3 (June 17th - July 7th)
    * implementation of frontend player
+   * end of this term: working frontend player (status of a release candidate) - keep dummy data in mind
  * Week 4-6 (July 8th - 28th)
-   * implementation of meta data scanner
+   * begin implementation of meta data scanner (see *critical weeks* below)
  * Week 7-9 (July 29th - August 18th)
-   * mid-term evaluation (til August 2nd)
+   * *Google: mid-term evaluation (til August 2nd)*
+   * complete meta data scanner
+   * replace dummy data with real data
+   * end of this term: working meta data scanner (status of a release candidate)
  * Week 10-12 (August 19th - September 8th)
+   * end of August: ready to test in the wild (API, frontend, scanner)
    * Implementation of interface for other APIs (Ampache, Subphonic, etc.)
    * Provide Ampache API
  * Week 13 (September 9th - 15th)
+   * vacation - see *critical weeks*
  * Pencils down (September 16th - 23rd)
-   * final evaluation (til September 27th)
+   * final touch for documentation and issues
+   * *Google: final evaluation (til September 27th)*
 
 
 **critical weeks**
  * [exam period](http://www.tu-chemnitz.de/verwaltung/studentenamt/abt12/_Studentenservice/termine.php.en) July 22nd til August 10th - exact exam dates are announced after June 3rd
-   * work could be done in weeks before official start (weeks -2 til 0)
+   * work starts in the weeks before official start (weeks -2 til 0) - i already bonded to the great ownCloud community
  * vacation between September 7th and 14th
-
-
-## Implementation steps
-
- * documentation & testing are implied by each step and so not listed
- * **preparation**: getting familiar with ownClouds API, code, appframework, AngularJS, etc.
-
-### Core features
-
- * write **apps/media/ajax/shiva.php**with the basic REST api (artists, albums, tracks) with dummy data (no DB access)
- * try shiva client (https://github.com/tooxie/shiva-client) to work with this dummy api
- * evalute "shiva client vs self written client" to integrate in owncloud
- * implement own client/customize existing client
- * replace dummy data with database calls (maybe extend existing meta info extraction, ie. for bitrate)
