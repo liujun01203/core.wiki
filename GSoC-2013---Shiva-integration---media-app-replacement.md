@@ -1,7 +1,9 @@
-# Shiva integration for ownCloud / media app replacement
+# Shiva integration for ownCloud - media app replacement
 
  * Mentor: [@butonic](https://github.com/butonic)
  * Student: [@kabum](https://github.com/kabum)
+
+This project should result in a maintainable media app using the new appframework by ownCloud. This step also enables better testing and quality assurance. Besides this, the media app turns to a collector of media metadata and a ownCloud app to consume those media data (player app). The communication between the ownCloud instance and the player app should based on the [shiva API](https://github.com/tooxie/shiva-server#resources), which is a RESTful API especially for music via web techniques.
 
 ## Basic Features
 
