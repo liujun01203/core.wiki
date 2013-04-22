@@ -7,6 +7,8 @@
 
 This project should result in a maintainable media app using the new appframework by ownCloud. This step also enables better testing and quality assurance. Besides this, the media app turns to a collector of media metadata and a ownCloud app to consume those media data (player app). The communication between the ownCloud instance and the player app should based on the [shiva API](https://github.com/tooxie/shiva-server#resources), which is a RESTful API especially for music via web techniques.
 
+Currently the media app provides an Ampache API, which should be outsourced to a separate app, which depends on the metadata collected by the media app and therefore depends on the media app.
+
 ## Basic Features
 
  * backend ( **apps/media/ajax/shiva.php**) - provide resources defined by the original shiva server - see https://github.com/tooxie/shiva-server#resources
