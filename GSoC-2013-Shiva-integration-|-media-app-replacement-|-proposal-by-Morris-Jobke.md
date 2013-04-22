@@ -60,7 +60,7 @@ Currently the media app provides an Ampache API, which should be outsourced to a
 
 ## Techniques
 
- * [ownCloud external API](http://doc.owncloud.org/server/5.0/developer_manual/app/appframework/externalapi.html), [mailing list topic](https://mail.kde.org/pipermail/owncloud/2013-April/008687.html),
+ * REST API in ownCloud: [ownCloud external API](http://doc.owncloud.org/server/5.0/developer_manual/app/appframework/externalapi.html), [mailing list topic](https://mail.kde.org/pipermail/owncloud/2013-April/008687.html)
 
 ## Issues
 
