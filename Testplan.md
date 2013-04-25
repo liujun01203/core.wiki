@@ -98,9 +98,16 @@
 | 11        | Short              | Icons            | All icons are visible when they have to | Check icons  |
 | 12        | Short              | Update            | Upgrading from older ownCloud version to newer one | All actions are possible to be done  |
 | 13        | Short              | MAC Desktop client            | ClientSync folder is sync | All info stored on this folder is sync. |
+| 13.1        | Short              | MAC Desktop client            | Delete a folder on the desktop client| Check on the web client that the folder is deleted too |
+| 13.2        | Short              | MAC Desktop client            | Delete a folder with a long name on the desktop client |  Check on the web client that the folder is deleted too |
+| 13.3        | Short              | MAC Desktop client            | Delete a folder with special characters on the desktop client |  Check on the web client that the folder is deleted too |
+| 13.4        | Short              | MAC Desktop client            | Delete a file with special characters on the desktop client |  Check on the web client that the file is deleted too |
+| 13.5        | Short              | MAC Desktop client            | Delete a folder up to 5 levels deep, make a folder five levels deep, upload files there, wait till folder is sync, and delete the folder |  Check on the web client that the folder is deleted too |
+| 13.6        | Short              | MAC Desktop client            | Repeat the test 13.5 for all folders levels one at a time |  Check on the web client that the folder is deleted too |
+| 13.5        | Short              | MAC Desktop client            |  |  Check on the web client that the folder is deleted too |
+
 | 14        | Short              | Window Desktop client            | ClientSync folder is sync | All info stored on this folder is sync. |
 
   
-
 
 
