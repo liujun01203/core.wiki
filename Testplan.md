@@ -97,21 +97,24 @@
 | 10.2        | Short              | Storage limit            | Modify the storage limit | Having reached the storage limit, we increase it. So it is possible to upload files again |
 | 11        | Short              | Icons            | All icons are visible when they have to | Check icons  |
 | 12        | Short              | Update            | Upgrading from older ownCloud version to newer one | All actions are possible to be done  |
-| 13        | Short              | MAC Desktop client            | ClientSync folder is sync | All info stored on this folder is sync. |
-| 13.1        | Short              | MAC Desktop client            | Delete a folder on the desktop client| Check on the web client that the folder is deleted too |
-| 13.2        | Short              | MAC Desktop client            | Delete a folder with a long name on the desktop client |  Check on the web client that the folder is deleted too |
-| 13.3        | Short              | MAC Desktop client            | Delete a folder with special characters on the desktop client |  Check on the web client that the folder is deleted too |
-| 13.4        | Short              | MAC Desktop client            | Delete a file with special characters on the desktop client |  Check on the web client that the file is deleted too |
-| 13.5        | Short              | MAC Desktop client            | Delete a folder up to 5 levels deep, make a folder five levels deep, upload files there, wait till folder is sync, and delete the folder |  Check on the web client that the folder is deleted too |
-| 13.6        | Short              | MAC Desktop client            | Repeat the test 13.5 for all folders levels one at a time |  Check on the web client that the folder is deleted too |
-| *13.7        | Short              | MAC Desktop client            | Upload a file on the desktop client | Check on the web client that the file is uploaded  |
-| 13.8        | Short              | MAC Desktop client            | Delete a file from the web that has been previously deleted from the client | An alert message is shown while attempting to delete the file|
-| 13.9        | Short              | MAC Desktop client            | Rename a file on the desktop| The file is renamed on the web too |
-| 13.10        | Short              | MAC Desktop client            | Delete a renamed file | The file is deleted on the web too |
-| 13.11        | Short              | MAC Desktop client            | Edit a file on the desktop| Check on the web the content of the file  |
-| 13.12        | Short              | MAC Desktop client            | Delete an edited file on the desktop (First edit a file, once is sync. delete it| The file is deleted on the web too |
-| 13.13        | Short              | MAC Desktop client            | Rename a file on the desktop| The file is renamed on the web too |
-| 13.14        | Short              | MAC Desktop client            | Delete multiple files at a time on the web from the "Sync Folders" tab| All files are deleted from the desktop too, an alert message is shown of each one |
+| 13        | Short              | Desktop client            | ClientSync folder is sync | All info stored on this folder is sync. |
+| 13.1        | Short              | Desktop client            | Delete a folder on the desktop client| Check on the web client that the folder is deleted too |
+| 13.2        | Short              | Desktop client            | Delete a folder with a long name on the desktop client |  Check on the web client that the folder is deleted too |
+| 13.3        | Short              | Desktop client            | Delete a folder with special characters on the desktop client |  Check on the web client that the folder is deleted too |
+| 13.4        | Short              | Desktop client            | Delete a file with special characters on the desktop client |  Check on the web client that the file is deleted too |
+| 13.5        | Short              | Desktop client            | Delete a folder up to 5 levels deep, make a folder five levels deep, upload files there, wait till folder is sync, and delete the folder |  Check on the web client that the folder is deleted too |
+| 13.6        | Short              | Desktop client            | Repeat the test 13.5 for all folders levels one at a time |  Check on the web client that the folder is deleted too |
+| *13.7        | Short              | Desktop client            | Upload a file on the desktop client | Check on the web client that the file is uploaded  |
+| 13.8        | Short              | Desktop client            | Delete a file from the web that has been previously deleted from the client | An alert message is shown while attempting to delete the file|
+| 13.9        | Short              | Desktop client            | Rename a file on the desktop| The file is renamed on the web too |
+| 13.10        | Short              |Desktop client            | Delete a renamed file | The file is deleted on the web too |
+| 13.11        | Short              | Desktop client            | Edit a file on the desktop| Check on the web the content of the file  |
+| 13.12        | Short              |Desktop client            | Delete an edited file on the desktop (First edit a file, once is sync. delete it| The file is deleted on the web too |
+| 13.13        | Short              |Desktop client            | Rename a file on the desktop| The file is renamed on the web too |
+| 13.14        | Short              | Desktop client            | Delete multiple files at a time on the web from the "Sync Folders" tab| All files are deleted from the desktop too, an alert message is shown of each one |
+| 13.15        | Short              | Desktop client            |Delete a large file from the web (2GB) from the Sync Files tab |  User gets a notification and it can be checked that the file is deleted on the desktop too |
+| 13.15        | Short              | Desktop client            | Sync works for zip/rar files with elaborate internal folder structures, create a zip file with many folders and files, unzip the folder inside the Sync folder | Check that a popup is shown as well as all files and folders are uploaded to the web too |
+| 13.15        | Short              | Desktop client            | |  |
 
 
 
@@ -120,4 +123,3 @@
 | 14        | Short              | Window Desktop client            | ClientSync folder is sync | All info stored on this folder is sync. |
 
   
-
