@@ -57,12 +57,7 @@ Currently the media app provides an Ampache API, which should be outsourced to a
 **critical weeks**
  * [exam period](http://www.tu-chemnitz.de/verwaltung/studentenamt/abt12/_Studentenservice/termine.php.en) July 22nd til August 10th - exact exam dates are announced after June 3rd
    * work starts in the weeks before official start (weeks -2 til 0) - i already bonded to the great ownCloud community
- * vacation between September 7th and 14th
-
-## Techniques
-
- * REST API in ownCloud: [ownCloud external API](http://doc.owncloud.org/server/5.0/developer_manual/app/appframework/externalapi.html), [mailing list topic](https://mail.kde.org/pipermail/owncloud/2013-April/008687.html)
- 
+ * vacation between September 7th and 14th 
 
 ## Issues
 
