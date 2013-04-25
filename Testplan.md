@@ -113,8 +113,8 @@
 | 13.13        | Short              |Desktop client            | Rename a file on the desktop| The file is renamed on the web too |
 | 13.14        | Short              | Desktop client            | Delete multiple files at a time on the web from the "Sync Folders" tab| All files are deleted from the desktop too, an alert message is shown of each one |
 | 13.15        | Short              | Desktop client            |Delete a large file from the web (2GB) from the Sync Files tab |  User gets a notification and it can be checked that the file is deleted on the desktop too |
-| 13.15        | Short              | Desktop client            | Sync works for zip/rar files with elaborate internal folder structures, create a zip file with many folders and files, unzip the folder inside the Sync folder | Check that a popup is shown as well as all files and folders are uploaded to the web too |
-| 13.15        | Short              | Desktop client            | |  |
+| 13.16        | Short              | Desktop client            | Sync works for zip/rar files with elaborate internal folder structures, create a zip file with many folders and files, unzip the folder inside the Sync folder | Check that a popup is shown as well as all files and folders are uploaded to the web too |
+| 13.17        | Short              | Desktop client            | Add two files at the same time from the web and the desktop |  |
 
 
 
