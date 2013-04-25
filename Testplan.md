@@ -37,6 +37,7 @@
 | 4.5        | Short              | Delete         | Delete a folder that contains several files, 1500 | Folder gets deleted  |
 | 4.6        | Short              | Delete         | Delete a subfolder | The subfolder gets deleted  |
 | 4.7        | Short              | Delete         | Delete a folder while from other client files are being uploaded on it  | pending  |
+| 4.8        | Short              | Delete         | Having reached more than 90% storage capacity, delete a file  | File is deleted  |
 | 5.1        | Short              | Trash bin         | Restore a folder that has been deleted | The folder and its content is restored  |
 | 5.2        | Short              | Trash bin         | Restore an empty folder | The folder is restored  |
 | 5.3        | Short              | Trash bin         | Restore a file  | The file is restored  |
