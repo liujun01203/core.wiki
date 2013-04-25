@@ -16,6 +16,7 @@ Currently the media app provides an Ampache API, which should be outsourced to a
 
  * Implementation of RESTful API (shiva) (i.e. *apps/media/ajax/shiva.php*)
    * this provides all resources specified in https://github.com/tooxie/shiva-server#resources (artists, albums, tracks, ...) with additional features like fulltree, pagination, slugs or random
+   * this seems to fit in this task best: [ownCloud external API](http://doc.owncloud.org/server/5.0/developer_manual/app/appframework/externalapi.html), [mailing list topic](https://mail.kde.org/pipermail/owncloud/2013-April/008687.html)
  * Implementation of a new client with AngularJS, which uses the RESTful API
    * should support play, pause, stop, skip, browsing, playlists, etc.
    * ownCloud wide playable (maybe located in app icon or a separate icon right beside search - discuss with @jancborchardt and @raghunayyar for further details)
@@ -61,6 +62,7 @@ Currently the media app provides an Ampache API, which should be outsourced to a
 ## Techniques
 
  * REST API in ownCloud: [ownCloud external API](http://doc.owncloud.org/server/5.0/developer_manual/app/appframework/externalapi.html), [mailing list topic](https://mail.kde.org/pipermail/owncloud/2013-April/008687.html)
+ 
 
 ## Issues
 
@@ -70,3 +72,16 @@ Currently this part is just for summarize issues, which should keep in mind:
  * [owncloud/apps#130](https://github.com/owncloud/apps/issues/130)
  * [owncloud/apps#437](https://github.com/owncloud/apps/issues/437)
  * [owncloud/apps#729](https://github.com/owncloud/apps/issues/729)
+
+## Contact information
+
+ * IRC: mjob - #owncloud-dev and #owncloud-design
+ * Jabber/E-Mail: ...
+
+## Why me?
+
+Since end of 2009 I've a student job to implement and maintain a new web interface and backend for filesystem at my university. This project has started in coworking with another student. Base of this is the university's OpenAFS filesystem. The implementation is a PHP backend with an ExtJS frontend.
+
+I get in touch with the ownCloud community and have already started to contribute to the core.
+
+I will of course maintain the resulting app and plan to longterm contribute to it.
