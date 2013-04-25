@@ -64,26 +64,25 @@
 | 7.4        | Short              | Share           |Share a file with a colleague(s)  |  Colleague(s) has access to the file  |
 | 8.1        | Short              | Share           |Share a folder with a colleague(s)  |  Colleague(s) has access to the folder including any subfolder and files  |
 | 8.2        | Short              | Share           | Having a shared folder we include a new file on it | Colleague can access to it   |
-| 8.3        | Short              | Share           | Having a shared folder we include a new folder on it | Colleague can access to it   |
-| 8.4        | Short              | Share           | Having a shared folder we delete it | The folder is deleted too   |
-| 8.5        | Short              | Share           | Having a shared file, we delete it  |  The file is deleted |
-| 8.6        | Short              | Share            | Having a shared folder, from the other user we select to to stop sharing it  | The folder is not shared   |
-| 8.7        | Short              | Share            |  Shared a folder whose name includes special characters | The folder is shared   |
-| 8.8        | Short              | Share            | Shared a folder and set it as not "shared"  | Resharing is not possible    |
-| 8.9        | Short              | Share            | Shared a folder without edit privileges. Try to modify a txt stored on it  | Not possible, to include changes   |
-| 8.10        | Short              | Share            | Shared a large file, 1Gb  | It´s shared   |
-| 8.11        | Short              | Share            |  Having shared file, with privileges, we modified from user | Changes are reflected in all users   |
-| 8.12        | Short              | Share            |  Having shared file, with privileges, we modified from other user but the owner | Changes are reflected   |
-| 8.13        | Short              | Share            | Having a shared file, we modified it from two clients at the same time   | In one of them it is not possible to save changes   |
-| 8.14        | Short              | Share            |  We select to share a folder with a link, after receiving the mail link, we access to OC and select to download the folder    |The folder gets downloaded |
-| 8.15        | Short              | Share            | We select to share a file with a link, after receiving the mail link, we access to OC and select to download the folder  |  The file gets downloaded  |
-| 8.16        | Short              | Share            |  The shared icon is displayed although we log out | The icon is displayed    |
-| 8.17        | Short              | Share            |  The shared icon is displayed in all shared files | Not only the folder shows the icon but also all files stored on it   |
-| 8.18        | Short              | Share            | We rename a shared folder  | It keeps being a shared folder  |
-| 8.19        | Short              | Share            |  Having edit privileges, it is possible to modify a file |  File gets updated  |
-| 8.20        | Short              | Share            | Shared a folder with a group  | Folder is visible for all members of the group   |
-| 8.21        | Short              | Share            | Shared a folder without privileges  | It is not possible to upload nor create new folder or files   |
-| 8.22        | Short              | Share            | Shared a link if "allow links" is not enabled  | It should not be possible|
+| 8.3        | Short              | Share           | Having a shared folder we delete it | The folder is deleted too   |
+| 8.4        | Short              | Share           | Having a shared file, we delete it  |  The file is deleted |
+| 8.5        | Short              | Share            | Having a shared folder, from the other user we select to to stop sharing it  | The folder is not shared   |
+| 8.6        | Short              | Share            |  Shared a folder whose name includes special characters | The folder is shared   |
+| 8.7        | Short              | Share            | Shared a folder and set it as not "shared"  | Resharing is not possible    |
+| 8.8        | Short              | Share            | Shared a folder without edit privileges. Try to modify a txt stored on it  | Not possible, to include changes   |
+| 8.9        | Short              | Share            | Shared a large file, 1Gb  | It´s shared   |
+| 8.10        | Short              | Share            |  Having shared file, with privileges, we modified from user | Changes are reflected in all users   |
+| 8.11        | Short              | Share            |  Having shared file, with privileges, we modified from other user but the owner | Changes are reflected   |
+| 8.12        | Short              | Share            | Having a shared file, we modified it from two clients at the same time   | In one of them it is not possible to save changes   |
+| 8.13        | Short              | Share            |  We select to share a folder with a link, after receiving the mail link, we access to OC and select to download the folder    |The folder gets downloaded |
+| 8.14        | Short              | Share            | We select to share a file with a link, after receiving the mail link, we access to OC and select to download the folder  |  The file gets downloaded  |
+| 8.15        | Short              | Share            |  The shared icon is displayed although we log out | The icon is displayed    |
+| 8.16        | Short              | Share            |  The shared icon is displayed in all shared files | Not only the folder shows the icon but also all files stored on it   |
+| 8.17        | Short              | Share            | We rename a shared folder  | It keeps being a shared folder  |
+| 8.18        | Short              | Share            |  Having edit privileges, it is possible to modify a file |  File gets updated  |
+| 8.19        | Short              | Share            | Shared a folder with a group  | Folder is visible for all members of the group   |
+| 8.20        | Short              | Share            | Shared a folder without privileges  | It is not possible to upload nor create new folder or files   |
+| 8.21        | Short              | Share            | Shared a link if "allow links" is not enabled  | It should not be possible|
 | 9.1        | Short              | Settings            | Access to settings > admin  | We access to the settigns screen   |
 | 9.2        | Short              | Settings            | Change password  | The password is changed   |
 | 9.3        | Short              | Settings            | Reset password  |  A link is sent and the password is reset  |
