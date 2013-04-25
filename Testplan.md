@@ -116,7 +116,7 @@
 | 13.16        | Short              | Desktop client            | Sync works for zip/rar files with elaborate internal folder structures, create a zip file with many folders and files, unzip the folder inside the Sync folder | Check that a popup is shown as well as all files and folders are uploaded to the web too |
 | 13.17        | Short              | Desktop client            | Add a file of 1MB on the local inside folder, and in the same time, add another file on the same remote folder (make sure that file is on the server before the client finishes) | Check that the sync is correct |
 | 13.17        | Short              | Desktop client            | Delete all folders from Sync Tab | Check that folders are deleted from desktop too |
-| 13.18        | Short              | Desktop client            |  | Check that folders are deleted from desktop too |
+| 13.18        | Short              | Desktop client            | Update 10MB from the desktop | Check that the file is upload and with its correct size |
 
 
 
