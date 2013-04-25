@@ -115,7 +115,7 @@
 | 13.15        | Short              | Desktop client            |Delete a large file from the web (2GB) from the Sync Files tab |  User gets a notification and it can be checked that the file is deleted on the desktop too |
 | 13.16        | Short              | Desktop client            | Sync works for zip/rar files with elaborate internal folder structures, create a zip file with many folders and files, unzip the folder inside the Sync folder | Check that a popup is shown as well as all files and folders are uploaded to the web too |
 | 13.17        | Short              | Desktop client            | Add a file of 1MB on the local inside folder, and in the same time, add another file on the same remote folder (make sure that file is on the server before the client finishes) | Check that the sync is correct |
-
+| 13.17        | Short              | Desktop client            | Delete all folders from Sync Tab | Check that folders are deleted from desktop too |
 
 
 
