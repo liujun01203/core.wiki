@@ -90,6 +90,7 @@
 | 8.24        | Short              | Share            | Error by sharing a file with link a non-admin user from Chrome and opening the link on FF| It is possible to download the share file|
 | 8.25        | Short              | Share            |Move files into a shared folder| Files are uploaded|
 | 8.26        | Short              | Share            |Message when resharing is not allowed| Select to share the folder, the dialogue is shown "Resharing is not allowed"|
+| 8.27        | Short              | Share            |Set not allowed resharing on admin| Check that by default the share option is not set when sharing a file|
 | 9.1        | Short              | Settings            | Access to settings > admin  | We access to the settigns screen   |
 | 9.2        | Short              | Settings            | Change password  | The password is changed   |
 | 9.3        | Short              | Settings            | Reset password  |  A link is sent and the password is reset  |
