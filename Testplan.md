@@ -95,7 +95,6 @@
 | 8.28        | Short              | Share            |When it is not allowed resharing, it should not be possible to check share| Check the privileges, it is possible to checked the option share. However, this check is not saved.|
 | 8.29        | Short              | Share            |Rename a shared folder|The folder is still shared |
 | 8.30        | Short              | Share            |Group names are shown when selecting share to |The group names should not be hidden, although the mouse is over them|
-
 | 9.1        | Short              | Settings            | Access to settings > admin  | We access to the settigns screen   |
 | 9.2        | Short              | Settings            | Change password  | The password is changed   |
 | 9.3        | Short              | Settings            | Reset password  |  A link is sent and the password is reset  |
@@ -111,7 +110,6 @@
 | 10.2        | Short              | Storage limit            | Modify the storage limit | Having reached the storage limit, we increase it. So it is possible to upload files again |
 | 11.1        | Short              | Icons            | All icons are visible when they have to | Check icons  |
 | 11.2        | Short              | Icons            | Delete icon is shown | Check icons  |
-
 | 12        | Short              | Update            | Upgrading from older ownCloud version to newer one | All actions are possible to be done  |
 | 13        | Short              | Desktop client            | ClientSync folder is sync | All info stored on this folder is sync. |
 | 13.1        | Short              | Desktop client            | Delete a folder on the desktop client| Check on the web client that the folder is deleted too |
