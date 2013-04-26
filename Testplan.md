@@ -85,7 +85,7 @@
 | 8.20        | Short              | Share            | Shared a folder without privileges  | It is not possible to upload nor create new folder or files   |
 | 8.21        | Short              | Share            | Shared a link if "allow links" is not enabled  | It should not be possible|
 | 8.22        | Short              | Share            | Message when "allow links" is not enabled | If "allow files" is not enabled, an alert message is shown, this message should include the name of the file|
-
+| 8.23        | Short              | Share            | It is possible to share something previously shared via link while "allow links" is not enabled | Select to share with link a file that has been previously shared with a link|
 | 9.1        | Short              | Settings            | Access to settings > admin  | We access to the settigns screen   |
 | 9.2        | Short              | Settings            | Change password  | The password is changed   |
 | 9.3        | Short              | Settings            | Reset password  |  A link is sent and the password is reset  |
