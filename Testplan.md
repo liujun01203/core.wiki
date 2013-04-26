@@ -105,6 +105,7 @@
 | 9.8        | Short              | Settings            | Users admin |It is possible to access to users admin and see all users properly |
 | 9.9        | Short              | Settings            | Delete a user |  It is not possible to access any more|
 | 9.10        | Short              | Settings            | Create a new group | The new group is created|
+| 9.11        | Short              | Settings            | Access to users administration | The web is shown properly|
 | 10.1        | Short              | Storage limit            | Set the storage limit | Once we reach the maximum storage capacity, it is not possible to upload more files |
 | 10.2        | Short              | Storage limit            | Modify the storage limit | Having reached the storage limit, we increase it. So it is possible to upload files again |
 | 11.1        | Short              | Icons            | All icons are visible when they have to | Check icons  |
