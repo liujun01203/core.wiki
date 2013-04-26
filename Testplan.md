@@ -60,6 +60,7 @@
 | 6.10        | Short              | Rename         | Rename a folder that is not longer exist, has been deleted with another client | An alert message is shown  |
 | 6.11        | Short              | Rename         | Rename a subfolder | The subfolder gets renamed  |
 | 6.12        | Short              | Rename         | Rename a folder/file using forbidden characters | An alert message is shown  |
+| 6.13        | Short              | Rename         |Rename a folder while files are being uploaded from other client on it| Files are uploaded  |
 | 7.1        | Short              | Preview         | Preview png | The file is displayed   |
 | 7.2        | Short              | Preview         | Preview gif | The file is displayed  |
 | 7.3        | Short              | Preview         | Preview pdf | The file is displayed  |
