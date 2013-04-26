@@ -107,7 +107,9 @@
 | 9.10        | Short              | Settings            | Create a new group | The new group is created|
 | 10.1        | Short              | Storage limit            | Set the storage limit | Once we reach the maximum storage capacity, it is not possible to upload more files |
 | 10.2        | Short              | Storage limit            | Modify the storage limit | Having reached the storage limit, we increase it. So it is possible to upload files again |
-| 11        | Short              | Icons            | All icons are visible when they have to | Check icons  |
+| 11.1        | Short              | Icons            | All icons are visible when they have to | Check icons  |
+| 11.2        | Short              | Icons            | Delete icon is shown | Check icons  |
+
 | 12        | Short              | Update            | Upgrading from older ownCloud version to newer one | All actions are possible to be done  |
 | 13        | Short              | Desktop client            | ClientSync folder is sync | All info stored on this folder is sync. |
 | 13.1        | Short              | Desktop client            | Delete a folder on the desktop client| Check on the web client that the folder is deleted too |
