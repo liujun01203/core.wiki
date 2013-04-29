@@ -14,7 +14,7 @@ Currently the media app provides an Ampache API, which should be outsourced to a
 
 ### Drawbacks of the current and benefits of the resulting implementation
 
-The frontend of the current implementation is mostly so called spaghetti code and therefore hard to read, maintain and extend. An example of this is, that the logic is hard wired to the DOM of the templates and thus not easy to understand and track down sources of errors. The features of AngularJS help to improve this, by separating data, logic and view and combine logical related code to modules. That makes it easy to introduce tests for the frontend, which are currently not available.
+The frontend of the current implementation is mostly so called spaghetti code and therefore hard to read, maintain and extend. For example the logic is hard wired to the DOM of the templates and thus not easy to understand and tracking down sources of errors is difficult. The features of AngularJS help to improve this, by separating data, logic and view and combine logical related code to modules. That makes it easy to introduce tests for the frontend, which are currently not available.
 
 Another benefit will be that is then easier to extend the frontend to match the feature requests, (i.e. [playlist support owncloud/apps#57](https://github.com/owncloud/apps/issues/57) or [filters owncloud/apps#57](https://github.com/owncloud/apps/issues/57)).
 
