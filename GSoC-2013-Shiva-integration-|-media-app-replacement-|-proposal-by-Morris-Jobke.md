@@ -12,6 +12,18 @@ This project should result in a maintainable media app using the new [appframewo
 
 Currently the media app provides an Ampache API, which should be outsourced to a separate app, which depends on the metadata collected by the media app and therefore depends on the media app.
 
+### Drawbacks of the current and benefits of the resulting implementation
+
+The frontend of the current implementation is mostly so called spaghetti code and therefore hard to read, maintain and extend. An example of this is, that the logic is hard wired to the DOM of the templates and thus not easy to understand and track down sources of errors. The features of AngularJS help to improve this, by separating data, logic and view and combine logical related code to modules. That makes it easy to introduce tests for the frontend, which are currently not available.
+
+Another benefit will be that is then easier to extend the frontend to match the feature requests, (i.e. [playlist support owncloud/apps#57](https://github.com/owncloud/apps/issues/57) or [filters owncloud/apps#57](https://github.com/owncloud/apps/issues/57)).
+
+Some further issues:
+
+ * [owncloud/apps#437](https://github.com/owncloud/apps/issues/437)
+ * [owncloud/apps#729](https://github.com/owncloud/apps/issues/729) 
+
+
 ## Feature list
 
  * Implementation of RESTful API (shiva) (i.e. *apps/media/ajax/shiva.php*)
