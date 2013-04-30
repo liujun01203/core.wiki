@@ -26,6 +26,7 @@
 | 2.20           | Short          | Upload            | Upload a file whose size is larger than the maximum available size | An alert message is shown |
 | 2.21           | Short           | Upload          |  Set maximum upload to 1 Gb | upload a file of 1 Gb|
 | 2.22           | Short           | Upload        | Lots of documents | Upload 100 documents, 1 G |
+| 2.23           | Short           | Upload        | Create a folder whose name is the same as one document |Create a file whose name is "a", Create a folder whose is "a", The folder is created |
 | 3.1           | Short           | Txt           | Create a txt       | The new txt file is shown on the file directory |
 | 3.2           | Short           | Txt           | Edit a txt         | It is possible to edit a txt within ownCloud web |
 | 3.3           | Short           | Txt           | Changes are saved  | After editting a file and saving the changes, we check that changes are correctly saved, special care with spaces and special characters | 
