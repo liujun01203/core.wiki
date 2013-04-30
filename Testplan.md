@@ -49,6 +49,7 @@
 | 5.8        | Short              | Trash bin         | Restore a folder whose name includes special characters  | The folder is restored  |
 | 5.9        | Short              | Trash bin         | Restore a file that has been shared  | The file is restored and the shared info keeps (this is an enhancement |
 | 5.10        | Short              | Trash bin         | Restore a txt file  | The file is restored included the extension |
+| 5.11        | Short              | Trash bin         | Restore a subfolder with 100 files  | From the desktop client, create the folders d > d1, Upload 100 files on d1,Wait till the desktop is sync, Once is sync. move to trash the folder d1 from the desktop, Wait till is sync again the desktop, Check that the folder has been deleted correctly on the web, From the web client access to deleted files and select restore d1, The folder is restored and its content|
 | 6.1        | Short              | Rename         | Rename a file | File gets renamed  |
 | 6.2        | Short              | Rename         | Rename a folder | Folder gets renamed  |
 | 6.3        | Short              | Rename         | Rename using special characters | File/Folder gets renamed  |
