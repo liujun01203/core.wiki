@@ -97,6 +97,7 @@
 | 8.28        | Short              | Share            |When it is not allowed resharing, it should not be possible to check share| Check the privileges, it is possible to checked the option share. However, this check is not saved.|
 | 8.29        | Short              | Share            |Rename a shared folder|The folder is still shared |
 | 8.30        | Short              | Share            |Group names are shown when selecting share to |The group names should not be hidden, although the mouse is over them|
+| 8.31        | Short              | Share            | Access to a shared subfolder|On one user create the folders a>a1, and select to share it with another user, user2. Access as user2, to the Shared folder, and to a and a1|
 | 9.1        | Short              | Settings            | Access to settings > admin  | We access to the settigns screen   |
 | 9.2        | Short              | Settings            | Change password  | The password is changed   |
 | 9.3        | Short              | Settings            | Reset password  |  A link is sent and the password is reset  |
