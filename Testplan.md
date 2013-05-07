@@ -113,8 +113,8 @@
 | 10.2        | Short              | Storage limit            | Modify the storage limit | Having reached the storage limit, we increase it. So it is possible to upload files again |
 | 11.1        | Short              | Icons            | All icons are visible when they have to | Check icons  |
 | 11.2        | Short              | Icons            | Delete icon is shown | Check icons  |
-| 12        | Short              | Upgrade            | Upgrading from older ownCloud version to newer one | Main issues to be checked: It´s possible to log in, all previous users and groups are there, all previous shared are there, sync folder from desktop clients are there, Mobile clients have access to the new version, It´s possible to delete previous users and create new one |
-| 12        | Short              | Update            | Upgrading from older ownCloud version to newer one | All actions are possible to be done  |
+| 12.1        | Short              | Upgrade            | Upgrading from older ownCloud version to newer one | Main issues to be checked: It´s possible to log in, all previous users and groups are there, all previous shared are there, sync folder from desktop clients are there, Mobile clients have access to the new version, It´s possible to delete previous users and create new one |
+| 12.2        | Short              | Update            | Upgrade from 4.5.8 to 5.0.6 | All actions are possible to be done  |
 | 13        | Short              | Desktop client            | ClientSync folder is sync | All info stored on this folder is sync. |
 | 13.1        | Short              | Desktop client            | Delete a folder on the desktop client| Check on the web client that the folder is deleted too |
 | 13.2        | Short              | Desktop client            | Delete a folder with a long name on the desktop client |  Check on the web client that the folder is deleted too |
