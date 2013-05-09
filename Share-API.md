@@ -15,10 +15,14 @@ The Share API is designed to manage the storage of shared items for the apps in 
 * **CRUDS** - create, read, update, delete, share permissions defined in lib/public/constants.php
 
 ### Classes
+**Share**: Data holder for a share
 
-**ShareType**
-Abstract class that is responsible for inserting, updating, and deleting shares from the database. Extended by other share types to define their conditions for a valid share and additional custom handling. 
+Functions: getId(), getParentId(), getShareWith(), getShareType(), getShareOwner(), getPermissions(), setPermissions(), getItemSource(), getItemTarget(), getExpirationTime(), setExpirationTime()
 
+
+**ShareType**: Abstract class that is responsible for inserting, updating, and deleting shares from the database. Extended by other share types to define their conditions for a valid share and additional custom handling. 
+
+Functions:
 * isValidShare(Share $share)
  * Checks if item is valid
  * Checks if this is a reshare
