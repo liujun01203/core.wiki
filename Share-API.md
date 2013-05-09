@@ -3,7 +3,8 @@ The Share API is designed to manage the storage of shared items for the apps in 
 
 ### Definitions
 
-* **Item** - a resource e.g. file, calendar, addressbook
+* **Item** - a resource e.g. test.txt (file), Birthdays (calendar), Coworkers (addressbook)
+* **Item Type** - the type of item e.g. file, calendar, addressbook
 * **Share With** - the person/people shared with e.g. user, group
 * **Share Owner** - a user who owns the item
 * **Share** - a connection between the share owner of an item and a share with the share owner wishes to share the item with
@@ -13,6 +14,7 @@ The Share API is designed to manage the storage of shared items for the apps in 
 * **Reshare** - a share in which a recipient of a share shares that item to a different share with
 * **Parent Share** - the share that is the parent of another share, used for reshares and special case group shares
 * **CRUDS** - create, read, update, delete, share permissions defined in lib/public/constants.php
+* **Collection** - an item type that can have children items to share e.g. folder (files), calendar (events)
 
 ### Classes
 **Share**: Data holder for a share
@@ -46,6 +48,7 @@ Functions:
  * Returns a list of potential share with of this share type (for dropdown autocomplete)
 
 **User** extends ShareType:
+Overridden functions:
 * isValidShare(Share $share)
  * Check if user exists
  * Check that share owner is not share with
@@ -55,6 +58,7 @@ Functions:
 
 
 **Group** extends ShareType:
+Overridden functions:
 * isValidShare(Share $share)
  * Check if group exists
  * Check admin sharing policy i.e. user's groups only
@@ -65,11 +69,28 @@ Functions:
 
 
 **Link** extends ShareType:
+Overridden functions:
 * isValidShare(Share $share)
  * Check if admin allows sharing via links
+ * Check if item supports sharing via links
 * share(Share $share)
  * Generate token and save token, password in database with reference to share
 * unshare(Share $share)
  * Delete token in database
 * searchForShareWith($pattern)
  * Return null
+
+**Cache**: Class responsible for performing queries under direction of share type classes. Only deals with specific type of item as defined in constructor.
+
+Functions:
+* getShare()
+* getShares()
+* searchForShares()
+* getReshares($id)
+ * Get all reshares of a share
+* insert(array $data)
+ * Insert row into database
+* update($id, array $data)
+ * Update row in database
+* delete($id)
+ * Delete row from database
