@@ -45,3 +45,31 @@ Functions:
 * searchForShareWith($pattern)
  * Returns a list of potential share with of this share type (for dropdown autocomplete)
 
+**User** extends ShareType:
+* isValidShare(Share $share)
+ * Check if user exists
+ * Check that share owner is not share with
+ * Check admin sharing policy i.e. users in user's groups only
+* searchForShareWith($pattern)
+ * Return list of users matching $pattern
+
+
+**Group** extends ShareType:
+* isValidShare(Share $share)
+ * Check if group exists
+ * Check admin sharing policy i.e. user's groups only
+* share(Share $share)
+ * Check if target conflicts for users in the group, create extra row in database with different target if conflict exists
+* searchForShareWith($pattern)
+ * Return list of groups matching $pattern
+
+
+**Link** extends ShareType:
+* isValidShare(Share $share)
+ * Check if admin allows sharing via links
+* share(Share $share)
+ * Generate token and save token, password in database with reference to share
+* unshare(Share $share)
+ * Delete token in database
+* searchForShareWith($pattern)
+ * Return null
