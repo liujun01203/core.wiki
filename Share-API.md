@@ -21,10 +21,43 @@ The Share API is designed to manage the storage of shared items for the apps in 
 
 Functions: getId(), getParentId(), getShareWith(), getShareType(), getShareOwner(), getPermissions(), setPermissions(), getItemSource(), getItemTarget(), getExpirationTime(), setExpirationTime()
 
+**ShareAPI**: Abstract class extended by apps for their shared items. Implements marker interfaces to define the supported share types.
 
-**ShareType**: Abstract class that is responsible for inserting, updating, and deleting shares from the database. Extended by other share types to define their conditions for a valid share and additional custom handling. 
+Abstract Functions:
+* isValidItem(Share $share)
+* getItemFactory()
+* isUniqueTargetRequired()
+* generateUniqueTarget(
 
 Functions:
+* __construct($itemType)
+* getShareByTarget($itemTarget, $shareWith = null, $shareOwner = null)
+* getShareBySource($itemSource, $shareWith = null, $shareOwner = null)
+* getShares($shareWith = null, $shareOwner = null)
+* share(Share $share)
+* unshare(Share $share)
+* unshareFromSelf(Share $share)
+* update(Share $share)
+* searchForShareWiths($pattern)
+
+**Utility**: Helper class to get share type classes etc. 
+* isEnabled() 
+ * Checks if the admin has the Share API enabled
+* isFileSharingEnabled()
+ * Checks if the files_sharing app is enabled
+* getSupportedShareTypes($class)
+ * Checks what marker interfaces the class implements
+ * Returns share type objects
+* getSupportedShareType($class, $shareTypeId)
+ * Return specified share type object
+
+**ShareType**: Abstract class that is responsible for inserting, updating, and deleting shares from the database. Extended by other share types to define their conditions for a valid share and additional custom handling. Uses the Item Factory provided by the app's ShareAPI to construct new Share objects.
+
+Functions:
+* __construct($itemType, $itemFactory)
+* getShareByTarget($itemTarget, $shareWith, $shareOwner)
+* getShareBySource($itemSource, $shareWith, $shareOwner)
+* getShares($shareWith = null, $shareOwner)
 * isValidShare(Share $share)
  * Checks if item is valid
  * Checks if this is a reshare
@@ -32,8 +65,6 @@ Functions:
  * Checks if expiration time is valid
 * share(Share $share)
  * Checks isValidShare($share)
-* getShares()
-* getShare()
 * unshare(Share $share)
  * Deletes share from database
  * Deletes all reshares from database
@@ -44,7 +75,7 @@ Functions:
 * setExpirationTime(Share $share)
  * Checks if expiration time is valid
  * If time is decreased, either update time of all reshares or look for duplicates to switch parent ids
-* searchForShareWith($pattern)
+* searchForShareWiths($pattern)
  * Returns a list of potential share with of this share type (for dropdown autocomplete)
 
 **User** extends ShareType:
@@ -53,7 +84,7 @@ Overridden functions:
  * Check if user exists
  * Check that share owner is not share with
  * Check admin sharing policy i.e. users in user's groups only
-* searchForShareWith($pattern)
+* searchForShareWiths($pattern)
  * Return list of users matching $pattern
 
 
@@ -64,7 +95,7 @@ Overridden functions:
  * Check admin sharing policy i.e. user's groups only
 * share(Share $share)
  * Check if target conflicts for users in the group, create extra row in database with different target if conflict exists
-* searchForShareWith($pattern)
+* searchForShareWiths($pattern)
  * Return list of groups matching $pattern
 
 
@@ -77,20 +108,5 @@ Overridden functions:
  * Generate token and save token, password in database with reference to share
 * unshare(Share $share)
  * Delete token in database
-* searchForShareWith($pattern)
+* searchForShareWiths($pattern)
  * Return null
-
-**Cache**: Class responsible for performing queries under direction of share type classes. Only deals with specific type of item as defined in constructor.
-
-Functions:
-* getShare()
-* getShares()
-* searchForShares()
-* getReshares($id)
- * Get all reshares of a share
-* insert(array $data)
- * Insert row into database
-* update($id, array $data)
- * Update row in database
-* delete($id)
- * Delete row from database
