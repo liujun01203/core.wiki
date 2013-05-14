@@ -1,6 +1,6 @@
 | Test#         | Short/Long    |  Action           |  Test            |  Expected Result               | Acceptance Test | Unit Test |
 | ------------- |:-------------:| -----------------:|:-----------------|:-------------------------------|:----------------|:----------|
-| 1.1             | Short         | Login             | Case sensitive   | It is possible to login        | | |
+| 1.1             | Short         | Login             | Case sensitive   | It is possible to login        | [login.feature](https://github.com/owncloud/acceptance-testing/blob/master/features/login.feature) | |
 | 1.2             | Short         | Login             | Wrong credentials| An alert message is displayed  | | |
 | 1.3             | Short         | Login             |Change of passwords|We can log in with the new one | | |
 | 1.4             | Short         | Login             |Passwords that include special characters |We can log in | | |
