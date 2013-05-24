@@ -25,20 +25,27 @@ Functions: getId(), getParentId(), getShareWith(), getShareType(), getShareOwner
 
 Abstract Functions:
 * isValidItem(Share $share)
-* getItemFactory()
+* getShareFactory()
 * isUniqueTargetRequired()
 * generateUniqueTarget(
 
 Functions:
-* __construct($itemType)
-* getShareByTarget($itemTarget, $shareWith = null, $shareOwner = null)
-* getShareBySource($itemSource, $shareWith = null, $shareOwner = null)
-* getShares($shareWith = null, $shareOwner = null)
+* getShares($shareWith = null, $uidOwner = null, $isShareWithUser = true, $extraFilter = null)
+* getShareByTarget($itemTarget, $shareWith = null, $uidOwner = null, $isShareWithUser = true)
+* getShareBySource($itemSource, $shareWith = null, $uidOwner = null, $isShareWithUser = true)
+* getResharse(Share $share)
+* getDuplicates(Share $share)
+* getParent(Share $share, $find = false)
 * share(Share $share)
 * unshare(Share $share)
-* unshareFromSelf(Share $share)
 * update(Share $share)
+* deleteItem($itemSource)
 * searchForShareWiths($pattern)
+* isExpired(Share $share)
+* areValidPermissions(Share $share)
+* updateResharesPermissions(Share $share, $oldPermissions)
+* isValidExpirationTime(Share $share)
+* updateREsharesExpirationTime(Share $share, $oldTime)
 
 **Utility**: Helper class to get share type classes etc. 
 * isEnabled() 
@@ -55,16 +62,9 @@ Functions:
 
 Functions:
 * __construct($itemType, $itemFactory)
-* getShareByTarget($itemTarget, $shareWith, $shareOwner)
-* getShareBySource($itemSource, $shareWith, $shareOwner)
-* getShares($shareWith = null, $shareOwner)
+* getShares($shareWith, $uidOwner, $isShareWithUser, $extraFilter) 
 * isValidShare(Share $share)
- * Checks if item is valid
- * Checks if this is a reshare
- * Checks if permissions are valid
- * Checks if expiration time is valid
 * share(Share $share)
- * Checks isValidShare($share)
 * unshare(Share $share)
  * Deletes share from database
  * Deletes all reshares from database
