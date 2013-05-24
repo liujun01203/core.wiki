@@ -81,6 +81,8 @@ Functions:
  * If time is decreased, either update time of all reshares or look for duplicates to switch parent ids
 * searchForShareWiths($pattern)
  * Returns a list of potential share with of this share type (for dropdown autocomplete)
+* getDefaultFilter($shareWith, $uidOwner, $isShareWithUser)
+ * Builds portion of WHERE in SQL query
 
 **ShareType\User** extends ShareType\ShareType:
 Overridden functions:
@@ -107,9 +109,10 @@ Overridden functions:
 
 **ShareType\Link** extends ShareType\ShareType:
 Overridden functions:
+* getShares($shareWith, $uidOwner, $isShareWithUser, $extraFilter)
+ * JOIN with a link table to get tokens and passwords for links
 * isValidShare(Share $share)
  * Check if admin allows sharing via links
- * Check if item supports sharing via links
 * share(Share $share)
  * Generate token and save token, password in database with reference to share
 * unshare(Share $share)
