@@ -58,7 +58,7 @@ Functions:
 * getSupportedShareType($class, $shareTypeId)
  * Return specified share type object
 
-**ShareType**: Abstract class that is responsible for inserting, updating, and deleting shares from the database. Extended by other share types to define their conditions for a valid share and additional custom handling. Uses the Item Factory provided by the app's ShareAPI to construct new Share objects.
+**ShareType\ShareType**: Abstract class that is responsible for inserting, updating, and deleting shares from the database. Extended by other share types to define their conditions for a valid share and additional custom handling. Uses the Item Factory provided by the app's ShareAPI to construct new Share objects.
 
 Functions:
 * __construct($itemType, $itemFactory)
@@ -78,7 +78,7 @@ Functions:
 * searchForShareWiths($pattern)
  * Returns a list of potential share with of this share type (for dropdown autocomplete)
 
-**User** extends ShareType:
+**ShareType\User** extends ShareType\ShareType:
 Overridden functions:
 * isValidShare(Share $share)
  * Check if user exists
@@ -88,7 +88,7 @@ Overridden functions:
  * Return list of users matching $pattern
 
 
-**Group** extends ShareType:
+**ShareType\Group** extends ShareType\ShareType:
 Overridden functions:
 * isValidShare(Share $share)
  * Check if group exists
@@ -99,7 +99,7 @@ Overridden functions:
  * Return list of groups matching $pattern
 
 
-**Link** extends ShareType:
+**ShareType\Link** extends ShareType\ShareType:
 Overridden functions:
 * isValidShare(Share $share)
  * Check if admin allows sharing via links
