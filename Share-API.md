@@ -47,6 +47,10 @@ Functions:
 * isValidExpirationTime(Share $share)
 * updateREsharesExpirationTime(Share $share, $oldTime)
 
+**ShareFactory**: Maps database rows to a Share object
+
+**AdvancedShareFactory**: Same as the ShareFactory, but also provides the share types with information about the item type's own database structure. For example, it can do a JOIN with the file cache table to grab all the file info in a single query.
+
 **Utility**: Helper class to get share type classes etc. 
 * isEnabled() 
  * Checks if the admin has the Share API enabled
@@ -90,6 +94,8 @@ Overridden functions:
 
 **ShareType\Group** extends ShareType\ShareType:
 Overridden functions:
+* getShares($shareWith, $uidOwner, $isShareWithUser, $extraFilter)
+ * LEFT JOIN with a unique group shares table to find users that have a unique target
 * isValidShare(Share $share)
  * Check if group exists
  * Check admin sharing policy i.e. user's groups only
