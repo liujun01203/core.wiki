@@ -30,3 +30,15 @@ In a second step this can be extended to support partial updating of files.
 - The client sends the chunksize and list of hashes to the server via this API
 - Server responds with list of which chunks are needed and prepares the upload directory.
 - The client sends only the changed chunks.
+
+Pitfalls:
+- Clients need to be aware that the server does not receive the OC_CHUNKED header because of a filtering proxy.
+
+    >In that case:
+    >If there are more than one chunk and the server returns an etag after the first chunk, that can mean two things:
+    >
+    >a) The server does not see the chunk header and created that file with the chunk name, which is the error.
+    >
+    >b) The server already knew all parts and the one transmitted was the last missing. Thats cool and no file with the chunk filename is created.
+
+    >If that happens, we send an DELETE request on the chunk file name. If that succeeds we have the error condition and can not do chunking. If the remove fails, we have case b) and all is fine.
