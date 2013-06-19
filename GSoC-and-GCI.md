@@ -10,18 +10,30 @@
 
 ## GCI
 
-# Past projects
+# Past Projects
 
 ## GSoC 
 
 ### 2013 (openSUSE)
-* Morris Jobke, Media app replacement - introduce a RESTful API for music. [Proposal](https://google-melange.appspot.com/gsoc/proposal/review/google/gsoc2013/kabum/9001). Mentor: Jörn Friedrich Dreyer 
-* Raghu Nayyar, Improving the User Interface for the Files and User Management modules in ownCloud. [Proposal](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/raghunayyar/1). Mentor: Jan-Christoph Borchardt
+* Morris Jobke
+  * _Media app replacement - introduce a RESTful API for music._
+  * Mentor: Jörn Friedrich Dreyer 
+  * [Proposal](https://google-melange.appspot.com/gsoc/proposal/review/google/gsoc2013/kabum/9001)
+* Raghu Nayyar
+  * _Improving the User Interface for the Files and User Management modules in ownCloud._ 
+  * Mentor: Jan-Christoph Borchardt
+  * [Proposal](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/raghunayyar/1)
 
 ### 2012 (KDE)
-* Alessandro Cosentino, A feed aggregator for ownCloud. [Proposal](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/cosenal/1). Mentors: Jakob Sack (ownCloud), Frank Osterfeld (KDE)
+* Alessandro Cosentino
+  * _A feed aggregator for ownCloud._
+  * Mentors: Jakob Sack (ownCloud), Frank Osterfeld (KDE)
+  * [Proposal](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/cosenal/1)
 
 ### 2011 (KDE)
-* Michael Gapczynski, ownCloud Sharing. [Proposal](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/mtgap/3001). Mentor: Robin Appelman
+* Michael Gapczynski
+  * _ownCloud Sharing._
+  * Mentor: Robin Appelman
+  * [Proposal](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/mtgap/3001)
 
 ## GCI
