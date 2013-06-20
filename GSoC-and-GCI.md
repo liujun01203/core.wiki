@@ -1,4 +1,5 @@
 GSoC = [Google Summer of Code](https://developers.google.com/open-source/soc/), GCI = [Google Code-In](https://developers.google.com/open-source/gci/)
+
 Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/).
 
 # Project ideas
