@@ -1,5 +1,9 @@
-# Ideas
+Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/)
+
+# Project ideas
+
 ## GSoC
+
 ### Title_of_the_project here ###
 
 * Brief explanation: 
