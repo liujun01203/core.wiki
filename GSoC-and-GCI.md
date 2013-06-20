@@ -1,4 +1,4 @@
-Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/)
+Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/).
 
 # Project ideas
 
