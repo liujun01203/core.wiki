@@ -26,7 +26,15 @@ If something changes, the relevant changes can be quickly evaluated with a few `
 
 ### Server and Backend Implementation Details
 
-...
+Whenever a new file is created on the server, it gets added to the to the server side meta-data cache and a new E-Tag is generated and stored in the meta-data cache. Additionally the E-Tags of the parent folders of the new file gets re-generated.
+
+Whenever a file on the server is changed either trough the web-interface or trough WebDAV, the meta-data in the cache gets updated and a new E-Tag is generated for the updated file and it's parent folders.
+
+If a change is made not trough ownCloud but directly on the underlying filesystem, the server first needs to detect the change in the filesystem in either of the following ways: 
+
+* Every time a folder is opened in the web-interface or WebDAV that folder is checked for changes
+* A cron-job walks trough all the folders in the meta-data cache and checks them for changes.
+* A cli-interface that can be used to trigger a check for changes by, for example, a daemon using [inotify](http://en.wikipedia.org/wiki/Inotify) to watch for changes made in the filesystem.
 
 ### Limitations
 
