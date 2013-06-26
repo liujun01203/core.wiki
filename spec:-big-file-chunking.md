@@ -32,7 +32,7 @@ In a second step this can be extended to support partial updating of files.
 - The client sends only the changed chunks.
 
 Pitfalls:
-- Clients need to be aware that the server does not receive the OC_CHUNKED header because of a filtering proxy.
+- Clients need to be aware that the server does not receive the `OC-Chunked` header because of a filtering proxy.
 
     >In that case:
     >If there are more than one chunk and the server returns an etag after the first chunk, that can mean two things:
