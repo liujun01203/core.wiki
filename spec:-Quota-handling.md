@@ -1,5 +1,12 @@
 ## How Quota is Calculated
-...
+
+If no quota is set, the limit indicated to the user is the maximum available space of the partition available to owncloud storage, in case the local storage backend is used.
+
+`What about remote storage backends?`
+
+Each user / group can be assigned a quota via the user management console, or via special fields in the auth backend such as LDAP.
+
+`Do user quotas take precedence over group quotas?`
 
 ### Special case: shared folders
 ...
