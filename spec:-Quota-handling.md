@@ -9,7 +9,8 @@ Each user / group can be assigned a quota via the user management console, or vi
 `Do user quotas take precedence over group quotas?`
 
 ### Special case: shared folders
-...
+
+`There are several possibilities here afaik. Sharing a folder with a user can reduce his quota (provider scenario). If that's not the case, which quota is taken? The one of the one sharing the folder?`
 
 ## Representing Quotas via WebDAV
 
