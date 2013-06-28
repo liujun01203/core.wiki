@@ -2,15 +2,15 @@
 
 If no quota is set, the limit indicated to the user is the maximum available space of the partition available to owncloud storage, in case the local storage backend is used.
 
-`What about remote storage backends?`
+*Ed: What about remote storage backends?*
 
 Each user / group can be assigned a quota via the user management console, or via special fields in the auth backend such as LDAP.
 
-`Do user quotas take precedence over group quotas?`
+*Ed: Do user quotas take precedence over group quotas?*
 
 ### Special case: shared folders
 
-`There are several possibilities here afaik. Sharing a folder with a user can reduce his quota (provider scenario). If that's not the case, which quota is taken? The one of the one sharing the folder?`
+*Ed: There are several possibilities here afaik. Sharing a folder with a user can reduce his quota (provider scenario). If that's not the case, which quota is taken? The one of the one sharing the folder?*
 
 ## Representing Quotas via WebDAV
 
