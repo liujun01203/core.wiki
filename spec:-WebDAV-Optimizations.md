@@ -14,7 +14,7 @@ There are two naïve approaches to list the remote contents so the sync algorith
 
 The ownCloud clients store the server filesystem layout in a local cache, and hence would only be interested in the difference between two consecutive sync runs, which leads to potential for optimization, which is exploited as follows:
 
-Since ownCloud 5, an `E-Tag` property is provided by the server for every folder and file as part of its `PROPFIND` response, as proposed in [RFC4918](http://www.webdav.org/specs/rfc4918.html#etag). As soon as a file changes, the file is assigned a new E-Tag. Likewise, it's folder receives a new E-Tag, as does its parent, etc. This way, the client traffic is reduced to a single `HEAD` or `PROPFIND` request in case nothing changes.
+Since ownCloud 4.5, an `E-Tag` property is provided by the server for every folder and file as part of its `PROPFIND` response, as proposed in [RFC4918](http://www.webdav.org/specs/rfc4918.html#etag). As soon as a file changes, the file is assigned a new E-Tag. Likewise, it's folder receives a new E-Tag, as does its parent, etc. This way, the client traffic is reduced to a single `HEAD` or `PROPFIND` request in case nothing changes.
 
 If something changes, the relevant changes can be quickly evaluated with a few `PROPFIND`s for those directories where the E-Tag has changed.
 
