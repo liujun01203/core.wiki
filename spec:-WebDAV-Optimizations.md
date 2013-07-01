@@ -1,5 +1,3 @@
-# WebDAV optimizations
-
 ## E-Tags
 
 ### Introduction
