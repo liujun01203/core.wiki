@@ -10,7 +10,7 @@ There are two naïve approaches to list the remote contents so the sync algorith
 
 ### Optimizations of Client Sync Operations
 
-The ownCloud clients store the server filesystem layout in a local cache, and hence would only be interested in the difference between two consecutive sync runs, which leads to potential for optimization, which is exploited as follows:
+The ownCloud clients store the server filesystem layout in a local cache, and hence would only be interested in the difference between two consecutive sync runs. That leads to potential for optimization, which is exploited as follows:
 
 Since ownCloud 4.5, an `E-Tag` property is provided by the server for every folder and file as part of its `PROPFIND` response, as proposed in [RFC4918](http://www.webdav.org/specs/rfc4918.html#etag). As soon as a file changes, the file is assigned a new E-Tag. Likewise, it's folder receives a new E-Tag, as does its parent, etc. This way, the client traffic is reduced to a single `HEAD` or `PROPFIND` request in case nothing changes.
 
@@ -18,9 +18,12 @@ If something changes, the relevant changes can be quickly evaluated with a few `
 
 ### Case consideration for Client-Operations affecting E-Tags
 
-* **Server has new file or directory:** E-Tag gets assigned, E-Tags of parent directories are modified up until the root directory
+* **Server has new file or directory:** E-Tag gets assigned, E-Tags of parent directories are modified up until the root directory, `PROPFIND` result contains a new E-Tag yet unknown to client.
+* **Server file gets changed:**E-Tag changes, changes are propagated to all parent directories.
 * **File on server gets deleted:** File is deleted, E-Tag of parent directories is modified recursively.
-* **File has new file or directory:** New entry in client DB is created, without the E-Tag. Once a file has been uploaded to the server via `PUT`, a `PROPFIND` is issued to retrieve the E-Tag value and entered into the local sync database (Possible optimization: E-Tag is returned in response to the `PUT` request (?)).
+* **Client has new file or directory:** No existing entry in client sync database is found. Once a file has been uploaded to the server via `PUT`, a `PROPFIND` is issued to retrieve the E-Tag value and entered into the local sync database.
+* **Client file gets deleted:** The file entry exists in the client sync database but not longer on the file system.
+* **Client file gets changed:** The files modification time is different than the one stored in the database.
 
 ### Server and Backend Implementation Details
 
@@ -36,4 +39,9 @@ If a change is made not trough ownCloud but directly on the underlying filesyste
 
 ### Limitations
 
+WebDAV uses XML based result transmission. These can grow big for large data sets which can be time consuming.
+
+The current sync mechanism runs through three phases: The first one called updating scans the local and remote replica to get information about the current situation on both sides. The second phase called reconciling calculates the required changes, ie. which file has to be up- or downloaded. The third phase called propagation does the actual copying.
+
+Since there can pass some time between the update phase and the actual propagation of a change, there is a risk that the source file changes again in between. That is going to be detected and the file is synced again in the next run.
 ...
