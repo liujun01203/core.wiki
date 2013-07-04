@@ -135,10 +135,29 @@
 | 13.17        | Short              | Desktop client            | Add a file of 1MB on the local inside folder, and in the same time, add another file on the same remote folder (make sure that file is on the server before the client finishes) | Check that the sync is correct | | |
 | 13.17        | Short              | Desktop client            | Delete all folders from Sync Tab | Check that folders are deleted from desktop too | | |
 | 13.18        | Short              | Desktop client            | Update 10MB from the desktop | Check that the file is upload and with its correct size | | |
-
-
-
-
-
-
-  
+| 14.        | Short              | Anonymous upload            | Upload file, photo, video,... | Files get upload to owncloud | | |
+| 14.        | Short              | Anonymous upload            |  Upload more than one file | Files get upload to owncloud | | |
+| 14.        | Short              | Anonymous upload            | It is possible to upload files to folder whose names include special characters | Files get upload to owncloud| | |
+| 14.        | Short              | Anonymous upload            | Upload a file that already exists | It is detected that another file exists with the same name | | |
+| 14.        | Short              | Anonymous upload            | Upload a file that already exists, suggest name | It is detected that another file exists with the same name, we select suggest name | | |
+| 14.        | Short              | Anonymous upload            | Upload a file that already exists, cancel it | It is detected that another file exists with the same name, we select to cancel it | | |
+| 14.        | Short              | Anonymous upload            |Upload a file that already exists, select replace  |  It is detected that another file exists with the same name, replace| | |
+| 14.        | Short              | Anonymous upload            | File size |  It is shown the file size on MB| | |
+| 14.        | Short              | Anonymous upload            |  Upload a 1GB file| An alerert message should be shown  | | |
+| 14.        | Short              | Anonymous upload            |  Upload a file whose size is larger than the maximum available size| An alerert message is shown "Not enought storage available" | | |
+| 14.        | Short              | Anonymous upload            | Shared a file and enable "Allow public upload" | You shouldnt enable "Allow public upload" in a file  | | |  
+| 14.        | Short              | Anonymous upload            | Upload a file using "Password protect"   |  Files get upload | | |
+| 14.        | Short              | Anonymous upload            | Check the uploads are visible from the desktop client |  The files are visible from the desktop client| | |  
+| 14.        | Short              | Anonymous upload            |  Shared a file and enable "Allow public upload" via email| The file is shared | | |
+| 14.        | Short              | Anonymous upload            | 1.Shared a folder via link 
+2. Rename the folder 
+3. Go to link adrress 
+4. Checked the alert message is correct
+ |  The properly alert message is shown| | |  
+| 14.        | Short              | Anonymous upload            | 1.Shared a folder via link 
+2. Move the folder to another folder 
+3. Go to link adrress 
+4. Checked the alert message is correct | The properly alert message is shown | | |
+| 14.        | Short              | Anonymous upload            | 1.Shared a folder via link 
+2. Remove the folder to another folder 
+3. Go to link adrress  | The web is not found  | | |  
