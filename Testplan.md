@@ -149,11 +149,7 @@
 | 14.        | Short              | Anonymous upload            | Upload a file using "Password protect"   |  Files get upload | | |
 | 14.        | Short              | Anonymous upload            | Check the uploads are visible from the desktop client |  The files are visible from the desktop client| | |  
 | 14.        | Short              | Anonymous upload            |  Shared a file and enable "Allow public upload" via email| The file is shared | | |
-| 14.        | Short              | Anonymous upload            | 1.Shared a folder via link 
-2. Rename the folder 
-3. Go to link adrress 
-4. Checked the alert message is correct
- |  The properly alert message is shown| | |  
+| 14.        | Short              | Anonymous upload            | 1.Shared a folder via link  2. Rename the folder  3. Go to link adrress  4. Checked the alert message is correct |  The properly alert message is shown| | |  
 | 14.        | Short              | Anonymous upload            | 1.Shared a folder via link 
 2. Move the folder to another folder 
 3. Go to link adrress 
