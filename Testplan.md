@@ -6,27 +6,28 @@
 | 1.4             | Short         | Login             |Passwords that include special characters |We can log in | | |
 | 2.1             | Short         | Upload            | Upload a file     | File gets uploaded to OC        | | |
 | 2.2             | Short         | Upload            | Drag and drop     | File gets uploaded to OC        | | |
-| 2.3             | Short         | Upload            | Upload more than 1 | Files get uploaded to OC       | | |
-| 2.4             | Short         | Upload            | Upload a file that already exists | An alert message is displayed | | |
-|2.5              | Short         | Upload            | Upload a file that already exists, select suggest name |The file gets upload with a new name | | |
-| 2.6             | Short         | Upload            | Upload a file that already exists, selec cancel | The file is not upload | | |
-| 2.7            | Short         | Upload            | Upload a file taht already exists, select replace | The file available on the server is replaced with the new one | | |
-| 2.8            | Short         | Upload            | File size        | After uploading a new file, its size is shown on MB | | |
-| 2.9            | Short         | Upload            | Files whose names include special characters | Files get uploaded | | |
-| 2.10           | Short          | Upload            | Upload files to a subfolder | Files get uploaded | | |
-| 2.11           | Short          | Upload            | Progress bar is visible | When uploading files, progress bar is visible | | |
-| 2.12           | Short          | Upload            | Upload finishes     | When an upload finishes, the loading icon disappears | | |
-| 2.13           | Short          | Upload            | Create a folder     | It is automatically displayed | | |
-| 2.14           | Short          | Upload            | Cancel upload       | The upload stops              | | |
-| 2.15           | Short          | Upload            | Cancel the creation of a new file/folder | By clicking the outside the submenu, the file/folder is not created | | |
-| 2.16           | Short          | Upload             | Upload a single document with a long name (100 characters) | File gets uploaded | | |
-| 2.17           | Short          | Upload            | Create a folder with a long name (100 characters) | Folder is created | | |
-| 2.18           | Short          | Upload            | Create a folder whose name is Shared | Not possible, an alert message is shown | | |
-| 2.19           | Short          | Upload            | Having reached the maximum storage capacity, upload a file | An alert message is shown | | |
-| 2.20           | Short          | Upload            | Upload a file whose size is larger than the maximum available size | An alert message is shown | | |
-| 2.21           | Short           | Upload          |  Set maximum upload to 1 Gb | upload a file of 1 Gb| | |
-| 2.22           | Short           | Upload        | Lots of documents | Upload 100 documents, 1 G | | |
-| 2.23           | Short           | Upload        | Create a folder whose name is the same as one document |Create a file whose name is "a", Create a folder whose is "a", The folder is created | | |
+| 2.3             | Short         | Upload            | Drag and drop     | Folders gets uploaded to OC        | | |
+| 2.4             | Short         | Upload            | Upload more than 1 | Files get uploaded to OC       | | |
+| 2.5             | Short         | Upload            | Upload a file that already exists | An alert message is displayed | | |
+| 2.6              | Short         | Upload            | Upload a file that already exists, select suggest name |The file gets upload with a new name | | |
+| 2.7             | Short         | Upload            | Upload a file that already exists, selec cancel | The file is not upload | | |
+| 2.8            | Short         | Upload            | Upload a file taht already exists, select replace | The file available on the server is replaced with the new one | | |
+| 2.9            | Short         | Upload            | File size        | After uploading a new file, its size is shown on MB | | |
+| 2.10            | Short         | Upload            | Files whose names include special characters | Files get uploaded | | |
+| 2.11           | Short          | Upload            | Upload files to a subfolder | Files get uploaded | | |
+| 2.12           | Short          | Upload            | Progress bar is visible | When uploading files, progress bar is visible | | |
+| 2.13           | Short          | Upload            | Upload finishes     | When an upload finishes, the loading icon disappears | | |
+| 2.14           | Short          | Upload            | Create a folder     | It is automatically displayed | | |
+| 2.15           | Short          | Upload            | Cancel upload       | The upload stops              | | |
+| 2.16           | Short          | Upload            | Cancel the creation of a new file/folder | By clicking the outside the submenu, the file/folder is not created | | |
+| 2.17           | Short          | Upload             | Upload a single document with a long name (100 characters) | File gets uploaded | | |
+| 2.18           | Short          | Upload            | Create a folder with a long name (100 characters) | Folder is created | | |
+| 2.19           | Short          | Upload            | Create a folder whose name is Shared | Not possible, an alert message is shown | | |
+| 2.20           | Short          | Upload            | Having reached the maximum storage capacity, upload a file | An alert message is shown | | |
+| 2.21           | Short          | Upload            | Upload a file whose size is larger than the maximum available size | An alert message is shown | | |
+| 2.22           | Short           | Upload          |  Set maximum upload to 1 Gb | upload a file of 1 Gb| | |
+| 2.23           | Short           | Upload        | Lots of documents | Upload 100 documents, 1 G | | |
+| 2.24           | Short           | Upload        | Create a folder whose name is the same as one document |Create a file whose name is "a", Create a folder whose is "a", The folder is created | | |
 | 3.1           | Short           | Txt           | Create a txt       | The new txt file is shown on the file directory | | |
 | 3.2           | Short           | Txt           | Edit a txt         | It is possible to edit a txt within ownCloud web | | |
 | 3.3           | Short           | Txt           | Changes are saved  | After editting a file and saving the changes, we check that changes are correctly saved, special care with spaces and special characters |  | |
