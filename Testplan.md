@@ -4,6 +4,7 @@
 | 1.2             | Short         | Login             | Wrong credentials| An alert message is displayed  | | |
 | 1.3             | Short         | Login             |Change of passwords|We can log in with the new one | | |
 | 1.4             | Short         | Login             |Passwords that include special characters |We can log in | | |
+| 1.5             | Short         | Login             |Change the storage using the different options | The storage is changed | |
 | 2.1             | Short         | Upload            | Upload a file     | File gets uploaded to OC        | | |
 | 2.2             | Short         | Upload            | Drag and drop     | File gets uploaded to OC        | | |
 | 2.3             | Short         | Upload            | Drag and drop     | Folders gets uploaded to OC        | | |
