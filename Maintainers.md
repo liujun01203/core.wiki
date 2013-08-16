@@ -72,7 +72,7 @@
 | /[appframework] | appframework | [@Raydiation]
 | /[apptemplateadvanced] | apptemplateadvanced | [@Raydiation]
 | /[mail] | mail | *Jakob, Bart, Tom* [@DeepDiver1975]
-| /[media] | media | [@kabum]
+| /[music] | music | [@kabum]
 | /[news] | news | [@zimba12], [@Raydiation], [@jancborchardt]
 | /[notes] | notes | [@icewind1991], [@jancborchardt], [@caco3]
 | /[apps-playground] | movies | [@karlitschek]
@@ -85,7 +85,7 @@
 [appframework]: https://github.com/owncloud/appframework
 [apptemplateadvanced]: https://github.com/owncloud/apptemplateadvanced
 [mail]: https://github.com/owncloud/mail
-[media]: https://github.com/owncloud/media
+[music]: https://github.com/owncloud/music
 [news]: https://github.com/owncloud/news
 [notes]: https://github.com/owncloud/notes
 [apps-playground]: https://github.com/owncloud/apps-playground
