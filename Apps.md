@@ -15,10 +15,4 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 * **[Bookmarks](http://github.com/owncloud/bookmarks)** (API?) has an app for [Android](https://play.google.com/store/apps/details?id=cz.nethar.owncloudbookmarks) and an extension for [Chrome](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc).
 
 
-Find ownCloud apps
-* [iOS App Store](http://uquery.com/search?locale=en&q=ownCloud&commit=Search)
-* [Google Play](https://play.google.com/store/search?q=ownCloud)
-* [Chrome Web Store](https://chrome.google.com/webstore/search/ownCloud)
-* [Firefox Marketplace](https://marketplace.firefox.com/search?q=ownCloud)
-* [Firefox Addons](https://addons.mozilla.org/en-US/firefox/search/?q=ownCloud&appver=&platform=)
-* [BlackBerry World](http://appworld.blackberry.com/webstore/search/owncloud/)
+Find ownCloud apps fo [iOS](http://uquery.com/search?locale=en&q=ownCloud&commit=Search), [Android](https://play.google.com/store/search?q=ownCloud), [Chrome](https://chrome.google.com/webstore/search/ownCloud), [Firefox OS](https://marketplace.firefox.com/search?q=ownCloud), [Firefox](https://addons.mozilla.org/en-US/firefox/search/?q=ownCloud&appver=&platform=) and [BlackBerry](http://appworld.blackberry.com/webstore/search/owncloud/)
