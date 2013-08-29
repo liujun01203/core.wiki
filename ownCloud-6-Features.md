@@ -17,3 +17,6 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * Add MB indicator to size heading
 
 And many more
+
+### Shipped apps
+* [Contacts](https://github.com/owncloud/contacts/wiki/Changes-in-ownCloud-6-Contacts) (WiP)
