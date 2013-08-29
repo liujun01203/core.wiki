@@ -15,6 +15,7 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * New design for the login and installation screen
 * More whitespace in the user-list and the app-menu
 * Add MB indicator to size heading
+* Google Drive external storage uses a new library - requires new authentication setup: https://github.com/owncloud/documentation/blob/stable5/admin_manual/configuration/custom_mount_config_gui.rst#google-drive
 
 And many more
 
