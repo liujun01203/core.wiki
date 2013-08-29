@@ -22,3 +22,15 @@ And many more
 
 ### Shipped apps
 * [Contacts](https://github.com/owncloud/contacts/wiki/Changes-in-ownCloud-6-Contacts) (WiP)
+
+### Schedule
+* Sep. 20th Feature freeze. All new features has to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform me as soon as possible.
+* Sep. 23th Release ownCloud 6 alpha 1
+* Sep. 30th Release ownCloud 6 alpha 2
+* Oct. 7th Release ownCloud 6 beta 1 Only important bugfixes are allowed from now on.
+* Oct. 14th Release ownCloud 6 RC 1 Only showstopper bugfixes are allowed from now on.
+* Oct. 22th Release ownCloud 6 final.
+
+The final release date might be moved depending on the quality that we reached until then.
+
+
