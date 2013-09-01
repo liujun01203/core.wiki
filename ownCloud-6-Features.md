@@ -11,6 +11,7 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * Show a summary as the last filelist entry
 * Improve app-management (more verbose error-messages)
 * Users Management in Settings, Rewrite.
+* Avatars
 * Show 'More apps' link to app administration directly in app navigation
 * templates for newly created files
 * New design for the login and installation screen
