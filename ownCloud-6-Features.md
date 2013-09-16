@@ -20,6 +20,7 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * Add MB indicator to size column
 * Google Drive external storage uses a new library - requires new authentication setup: https://github.com/owncloud/documentation/blob/stable5/admin_manual/configuration/custom_mount_config_gui.rst#google-drive
 * New icons for shared and external folders
+* Overviewpage for all shared files/folders
 
 And many more
 
