@@ -33,7 +33,6 @@
 | impress | [@karlitschek]
 | impressionist | [@raghunayyar]
 | imprint | [@arkascha], **New maintainer needed**
-| mozilla_sync | [@jaskoola]
 | notify | [@CBiX]
 | ownpad_lite | [@VicDeo]
 | reader | [@priyanka-m]
@@ -72,6 +71,7 @@
 | /[appframework] | appframework | [@Raydiation]
 | /[apptemplateadvanced] | apptemplateadvanced | [@Raydiation]
 | /[mail] | mail | *Jakob, Bart, Tom* [@DeepDiver1975]
+| /[mozilla_sync] | mozilla_sync | [@ogasser]
 | /[music] | music | [@kabum]
 | /[news] | news | [@zimba12], [@Raydiation], [@jancborchardt]
 | /[notes] | notes | [@icewind1991], [@jancborchardt], [@caco3]
@@ -85,6 +85,7 @@
 [appframework]: https://github.com/owncloud/appframework
 [apptemplateadvanced]: https://github.com/owncloud/apptemplateadvanced
 [mail]: https://github.com/owncloud/mail
+[mozilla_sync]: https://github.com/owncloud/mozilla_sync
 [music]: https://github.com/owncloud/music
 [news]: https://github.com/owncloud/news
 [notes]: https://github.com/owncloud/notes
@@ -107,7 +108,6 @@
 [@georgehrke]: https://github.com/georgehrke
 [@icewind1991]: https://github.com/icewind1991
 [@jancborchardt]: https://github.com/jancborchardt
-[@jaskoola]: https://github.com/jaskoola
 [@kabum]: https://github.com/kabum
 [@karlitschek]: https://github.com/karlitschek
 [@ldidry]: https://github.com/ldidry
@@ -115,6 +115,7 @@
 [@michielbdejong]: https://github.com/michielbdejong
 [@MTGap]: https://github.com/MTGap
 [@nilsja]: https://github.com/nilsja
+[@ogasser]: https://github.com/ogasser
 [@pitbulk]: https://github.com/pitbulk
 [@priyanka-m]: https://github.com/priyanka-m
 [@raghunayyar]: https://github.com/raghunayyar
