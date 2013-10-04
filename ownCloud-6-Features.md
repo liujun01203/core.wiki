@@ -12,7 +12,6 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * Update jquery to 1.10.0 and add jquery-migrate 1.2.1
 * Show a summary as the last filelist entry
 * Improve app-management (more verbose error-messages)
-* Users Management in Settings, Rewrite.
 * Show 'More apps' link to app administration directly in app navigation
 * templates for newly created files
 * New design for the login and installation screen
