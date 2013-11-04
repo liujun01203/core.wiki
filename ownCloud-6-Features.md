@@ -32,7 +32,8 @@ And many more
 * Oct. 7th Release ownCloud 6 alpha 1
 * Oct. 14th Release ownCloud 6 alpha 2
 * Oct. 21th Release ownCloud 6 beta 1 Only important bugfixes are allowed from now on.
-* Oct. 28th Release ownCloud 6 RC 1 Only showstopper bugfixes are allowed from now on.
-* Nov. 5th Release ownCloud 6 final.
-
+* Oct. 28th Release ownCloud 6 beta 2
+* Nov. 6th Release ownCloud 6 beta 3
+* ?? Release ownCloud 6 RC 1 Only showstopper bugfixes are allowed from now on.
+* ?? Release ownCloud 6 final.
 
