@@ -4,6 +4,7 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * New Doctrine based database layer
 * User Avatars
 * Previews in files app and other places
+* Updated design, less clutter and more whitespace
 
 ### Minor Features
 * Plural translations
@@ -14,8 +15,6 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * Improve app-management (more verbose error-messages)
 * Show 'More apps' link to app administration directly in app navigation
 * templates for newly created files
-* New design for the login and installation screen
-* More whitespace in the user-list and the app-menu
 * Add MB indicator to size column
 * Google Drive external storage uses a new library - requires new authentication setup: https://github.com/owncloud/documentation/blob/stable5/admin_manual/configuration/custom_mount_config_gui.rst#google-drive
 * New icons for shared and external folders
