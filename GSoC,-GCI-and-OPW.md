@@ -1,10 +1,10 @@
-GSoC = [Google Summer of Code](https://developers.google.com/open-source/soc/), GCI = [Google Code-In](https://developers.google.com/open-source/gci/)
+GSoC = [Google Summer of Code](https://developers.google.com/open-source/soc/), GCI = [Google Code-In](https://developers.google.com/open-source/gci/), OPW = [Outreach Program for Women](http://gnome.org/opw/)
 
 Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/).
 
 # Project ideas
 
-## GSoC
+## GSoC/OPW
 
 ### Title_of_the_project here ###
 
