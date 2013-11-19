@@ -4,7 +4,7 @@ Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-
 
 # Project ideas
 
-## GSoC/OPW
+## GSoC, OPW
 
 ### Title_of_the_project here ###
 
