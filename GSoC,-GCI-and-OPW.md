@@ -4,7 +4,9 @@ Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-
 
 # Project ideas
 
-## GSoC, OPW
+## GSoC 
+
+Projects are limited to *coding*.
 
 ### Title_of_the_project here ###
 
@@ -13,6 +15,10 @@ Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-
 * Expected results:
 
 * Knowledge Prerequisite:
+
+## OPW
+
+Projects are *not* limited to coding, but include user experience design, graphic design, documentation, web development, marketing, translation, etc. .
 
 ## GCI
 
