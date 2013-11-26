@@ -33,6 +33,9 @@ And many more
 * Oct. 21th Release ownCloud 6 beta 1 Only important bugfixes are allowed from now on.
 * Oct. 28th Release ownCloud 6 beta 2
 * Nov. 6th Release ownCloud 6 beta 3
-* ?? Release ownCloud 6 RC 1 Only showstopper bugfixes are allowed from now on.
-* ?? Release ownCloud 6 final.
+* Nov. 27th Release ownCloud 6 RC 1 Only showstopper bugfixes are allowed from now on.
+* Nov. 29th Branching of master to stable6
+* Dec. 4th Release ownCloud 6 RC 2
+* Dec. 6th Final packages
+* Dec. 11th Announcement and public availability
 
