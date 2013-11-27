@@ -21,8 +21,12 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * New icons for shared and external folders
 * File uploads conflicts dialog
 * Possibility to prepopulate a new users home with a skeleton
-* public upload with encryption enabled
-* decrypt files if encryption app was disabled
+* Public upload with encryption enabled
+* Decrypt files if encryption app was disabled
+* Many quota related fixes
+* Total used space (with quota) now only counts user's own files (see http://doc.owncloud.org/server/6.0/user_manual/files/quota.html for details)
+* Many external storage fixes, improved performance
+* Improved file navigation performance by using Ajax calls (no full page reload for each folder)
 
 And many more
 
