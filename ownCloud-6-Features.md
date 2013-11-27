@@ -5,6 +5,7 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * User Avatars
 * Previews in files app and other places
 * Updated design, less clutter and more whitespace
+* Public gallery sharing
 
 ### Minor Features
 * Plural translations
@@ -20,6 +21,8 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * New icons for shared and external folders
 * File uploads conflicts dialog
 * Possibility to prepopulate a new users home with a skeleton
+* public upload with encryption enabled
+* decrypt files if encryption app was disabled
 
 And many more
 
