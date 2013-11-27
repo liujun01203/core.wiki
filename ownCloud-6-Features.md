@@ -27,6 +27,7 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * Total used space (with quota) now only counts user's own files (see http://doc.owncloud.org/server/6.0/user_manual/files/quota.html for details)
 * Many external storage fixes, improved performance
 * Improved file navigation performance by using Ajax calls (no full page reload for each folder)
+* The file owner can now also restore deleted shared files
 
 And many more
 
