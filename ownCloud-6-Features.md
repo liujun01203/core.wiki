@@ -28,6 +28,7 @@ This collects all the new features of ownCloud 6. This will be used for the rele
 * Many external storage fixes, improved performance
 * Improved file navigation performance by using Ajax calls (no full page reload for each folder)
 * The file owner can now also restore deleted shared files
+* New version drop-down with previews and the ability to download versions directly
 
 And many more
 
