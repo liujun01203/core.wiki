@@ -1,13 +1,20 @@
 This collects all the new features of ownCloud 6. This will be used for the release announcement.
 
 ### Main Features
-* New Doctrine based database layer
+* ownCloud Documents
 * User Avatars
 * Previews in files app and other places
 * Updated design, less clutter and more whitespace
 * Public gallery sharing
+* Activities
+* Better file conflict handling dialog
+* Improved public App API
+* Sharing API
+* Example Files
+* Share Email Notifications
 
 ### Minor Features
+* New Doctrine based database layer
 * Plural translations
 * Refactored OC.dialogs (both code and design wise)
 * Priorize often used languages in personal-settings language selection
