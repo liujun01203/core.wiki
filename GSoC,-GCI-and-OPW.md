@@ -6,15 +6,29 @@ Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-
 
 ## GSoC 
 
-Projects are limited to *coding*.
+Note: The scope of GSoC projects is limited to *coding*.
 
 ### Title_of_the_project here ###
 
-* Brief explanation: 
-
-* Expected results:
-
+* Brief description:
+* Expected results: 
 * Knowledge Prerequisite:
+* Mentors:
+
+
+### Reference Management App (Zotero-like) ###
+
+* Brief description: A [reference management software](https://en.wikipedia.org/wiki/Reference_management_software) helps researcher to keep their personal libraries organized 
+One of the most used reference manager is [Zotero](https://www.zotero.org/).
+Whereas it is already possible to keep the files stored by Zotero synced through ownCloud via webDAV, the sync of metadata requires an Zotero server.
+For details see [this page](https://www.zotero.org/support/sync) the Zotero and [this discussion](https://mail.kde.org/pipermail/owncloud/2012-April/002838.html) on the ownCloud mailing list.
+
+* Expected results: The project consists of implementing an ownCloud app to store metadata from research articles and, if time permits, a browser (Firefox/Chrome) plugin that interfaces the app.
+
+* Knowledge Prerequisite: _minimal_: PHP and Javascript, _preferred_: AngularJS
+
+* Mentors: Alessandro Cosentino
+
 
 ## OPW
 
