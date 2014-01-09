@@ -2,6 +2,9 @@ GSoC = [Google Summer of Code](https://developers.google.com/open-source/soc/), 
 
 Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/).
 
+# Useful links
+* [Contribution guidelines](http://doc.owncloud.org/server/5.0/developer_manual/)
+
 # Project ideas
 
 ## GSoC 
@@ -27,7 +30,7 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 * Knowledge Prerequisite: _minimal_: PHP and Javascript, _preferred_: AngularJS
 
-* Mentors: Alessandro Cosentino
+* Mentors: Alessandro Cosentino (`cosenal` or `zimba12` on IRC, https://cs.uwaterloo.ca/~acosenti/) 
 
 
 ## OPW
