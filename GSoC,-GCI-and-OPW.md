@@ -80,7 +80,7 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Expected results: Full coverage of the most important core use cases
 
-* Knowledge Prerequisite: Basic Ruby. Capybara, Gherkin and Cucumber would also be nice but are not required, they are easy to learn and your mentor will support you if you have problems.
+* Knowledge Prerequisite: Basic Ruby. [Capybara](https://github.com/jnicklas/capybara), [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) and [Cucumber](https://github.com/cucumber/cucumber/wiki) would also be nice but are not required, they are easy to learn and your mentor will support you if you have problems.
 
 * Mentors: @Raydiation
 
