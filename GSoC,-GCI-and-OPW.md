@@ -66,6 +66,24 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Mentors: @DeepDiver1975
 
+### Acceptance tests ###
+
+* Brief description: The acceptance test suite which tests the ownCloud UI is currently very slim. To improve quality and prevent regressions, the acceptance test suite is to be extended to cover the following features:
+
+  * Sharing
+  * Trashbin
+  * Calendar
+  * Contacts
+  * Admin interface
+  * User management
+  * Profile interface
+
+* Expected results: Full coverage of the most important core use cases
+
+* Knowledge Prerequisite: Basic Ruby. Capybara, Gherkin and Cucumber would also be nice but are not required, they are easy to learn and your mentor will support you if you have problems.
+
+* Mentors: @Raydiation
+
 ### Calendar app ###
 
 * Brief description: The ownCloud calendar app is one of the most used apps we have. We need support there. https://github.com/owncloud/calendar
