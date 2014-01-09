@@ -44,6 +44,51 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 * Mentors: (somebody from openphoto?), 
 
+### Task app ###
+
+* Brief description: The app shall allow management of tasks and task lists. Task lists and tasks are to be synchronized via CalDAV. Basic ideas are written together on the github repo: https://github.com/owncloud/tasks/issues - the code in the is more or less playground and to be wiped out.
+ 
+* Expected results: The tasks app on the app store at http://app.owncloud.com :wink:
+
+* Knowledge Prerequisite: PHP on server side and AngularJS on client side 
+
+* Mentors: @DeepDiver1975
+
+### Mail app ###
+
+* Brief description: The ownCloud mail app shall be an IMAP client supporting multiple accounts. We have a rudimentary starting point here https://github.com/owncloud/mail 
+
+Due to the amount of work it would be great to have two students on this: one on the server and another one on the client side if possible.
+
+* Expected results: The tasks app on the app store at http://app.owncloud.com :wink:
+
+* Knowledge Prerequisite: PHP on server side and AngularJS on client side 
+
+* Mentors: @DeepDiver1975
+
+### Calendar app ###
+
+* Brief description: The ownCloud calendar app is one of the most used apps we have. We need support there. https://github.com/owncloud/calendar
+
+
+* Expected results: 
+
+* Knowledge Prerequisite: PHP on server side and AngularJS on client side 
+
+* Mentors: @georgehrke
+
+
+### Collaborative editing of spreadsheets ###
+
+* Brief description: OC6 introduced collaborative editing of ODF text documents. Spreadsheet support has been requested as well by users. Maybe we can join forces on this project with the guys of http://webodf.org/
+
+* Expected results: 
+
+* Knowledge Prerequisite: JavaScript
+
+* Mentors: @kossebau
+
+
 ## OPW
 
 Projects are *not* limited to coding, but include user experience design, graphic design, documentation, web development, marketing, translation, etc. .
