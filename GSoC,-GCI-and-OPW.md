@@ -68,7 +68,7 @@ Due to the amount of work it would be great to have two students on this: one on
 
 ### Acceptance tests ###
 
-* Brief description: The acceptance test suite which tests the ownCloud UI is currently very slim. To improve quality and prevent regressions, the acceptance test suite is to be extended to cover the following features:
+* Brief description: The [acceptance test suite](https://github.com/owncloud/acceptance-testing) which tests the ownCloud UI is currently very slim. To improve quality and prevent regressions, the acceptance test suite is to be extended to cover the following features:
 
   * Sharing
   * Trashbin
