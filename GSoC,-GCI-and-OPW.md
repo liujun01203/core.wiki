@@ -4,6 +4,8 @@ Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-
 
 # Useful links
 * [Contribution guidelines](http://doc.owncloud.org/server/5.0/developer_manual/)
+* Junior Jobs: [core](https://github.com/owncloud/core/issues?labels=Junior+Job&page=1&state=open), [news app](https://github.com/owncloud/news/issues?labels=Junior+Job&page=1&state=open),
+[calendar](https://github.com/owncloud/calendar/issues?labels=Junior+Job&page=1&state=open), ...
 
 # Project ideas
 
