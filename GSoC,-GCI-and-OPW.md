@@ -34,15 +34,15 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 * Mentors: Alessandro Cosentino (`cosenal` or `zimba12` on IRC, https://github.com/zimba12) 
 
-### Openphoto integration ###
+### Openphoto+remoteStorage+ownCloud ###
 
-* Brief description: 
+* Brief description: [Openphoto](http://theopenphotoproject.org/overview) 
 
 * Expected results: 
 
 * Knowledge Prerequisite: _minimal_: PHP/Javascript, HTML5 and localStorage
 
-* Mentors:
+* Mentors: (somebody from openphoto?), 
 
 ## OPW
 
