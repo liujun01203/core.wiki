@@ -106,6 +106,17 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Mentors: @kossebau
 
+
+### Mobile theme for core app frontend###
+
+* Brief description:
+
+* Expected results: 
+
+* Knowledge Prerequisite: JavaScript
+
+* Mentors: jancborchardt, Raydiation 
+
 ***
 
 ### KDE Akonadi ownCloud RSS resource ###
