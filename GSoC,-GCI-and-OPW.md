@@ -106,6 +106,20 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Mentors: @kossebau
 
+***
+
+### KDE Akonadi ownCloud RSS resource ###
+
+_maybe more a KDE project?_
+
+* Brief description: http://techbase.kde.org/Projects/PIM/Akregator_port
+
+* Expected results: 
+
+* Knowledge Prerequisite: C++, Qt
+
+* Mentors: Alessandro Cosentino, Frank Osterfeld (double check with him) 
+
 
 ## OPW
 
