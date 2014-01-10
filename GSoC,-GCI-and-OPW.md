@@ -107,15 +107,15 @@ Due to the amount of work it would be great to have two students on this: one on
 * Mentors: @kossebau
 
 
-### Mobile theme for core app frontend###
+### Mobile style for core app frontend
 
-* Brief description:
+* Brief description: The ownCloud web interface currently is targeted for desktop use. While it is also quite usable on tablets, it definitely is not on smartphones. We need to improve that so people can use the ownCloud web interface even when they don’t have the mobile app – or when they are on a smartphone system without ownCloud app. This should be realized using CSS media queries which adapt to the screen size. Also see the issue: https://github.com/owncloud/core/issues/176
 
-* Expected results: 
+* Expected results: The ownCloud web interface should be usable on mobile devices such as smartphones and tablets. Ideally this includes the core app styles so that apps such as Contacts, News and more are readily usable as well.
 
-* Knowledge Prerequisite: JavaScript
+* Knowledge Prerequisite: CSS media queries, responsive design, JavaScript, HTML
 
-* Mentors: jancborchardt, Raydiation 
+* Mentors: [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt), [Bernhard Posselt (@Raydiation)](http://github.com/Raydiation)
 
 ***
 
