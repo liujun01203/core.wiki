@@ -64,7 +64,7 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
-* Mentors: @DeepDiver1975
+* Mentors: @DeepDiver1975 @Raydiation
 
 ### Acceptance tests ###
 
@@ -135,6 +135,16 @@ _maybe more a KDE project?_
 ## OPW
 
 Projects are *not* limited to coding, but include user experience design, graphic design, documentation, web development, marketing, translation, etc. .
+
+### Update developer documentation ###
+
+* Brief description: The current [app documentation](http://doc.owncloud.org/server/5.0/developer_manual/app/index.html) is not not up to date for ownCloud 6.0 yet. Since the App Framework has been merged into 6.0 it needs to be updated to include the newest namespace and naming changes. It would also be nice if the documentation could be improved in terms of size and readability so it's even easier to understand and get started. Feedback and other improvements in general are also appreciated.
+
+* Expected results: Up to date app development documentation
+
+* Knowledge Prerequisite: PHP, everything regarding app developement will be taught by the mentor, work will be done in tight collaboration
+
+* Mentors: @Raydiation
 
 ## GCI
 
