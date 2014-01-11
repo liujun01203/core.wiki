@@ -32,7 +32,7 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 * Knowledge Prerequisite: _minimal_: PHP and Javascript, _preferred_: AngularJS
 
-* Mentors: Alessandro Cosentino (`cosenal` or `zimba12` on IRC, https://github.com/zimba12) 
+* Mentors: Alessandro Cosentino (`cosenal` or `zimba12` on IRC, https://github.com/cosenal) 
 
 ### Openphoto+remoteStorage+ownCloud ###
 
@@ -48,7 +48,7 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 * Brief description: The app shall allow management of tasks and task lists. Task lists and tasks are to be synchronized via CalDAV. Basic ideas are written together on the github repo: https://github.com/owncloud/tasks/issues - the code in the is more or less playground and to be wiped out.
  
-* Expected results: The tasks app on the app store at http://app.owncloud.com :wink:
+* Expected results: The tasks app on the app store at http://apps.owncloud.com :wink:
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
@@ -60,7 +60,7 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 Due to the amount of work it would be great to have two students on this: one on the server and another one on the client side if possible.
 
-* Expected results: The tasks app on the app store at http://app.owncloud.com :wink:
+* Expected results: The tasks app on the app store at http://apps.owncloud.com :wink:
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
