@@ -131,6 +131,18 @@ _maybe more a KDE project?_
 
 * Mentors: Alessandro Cosentino, Frank Osterfeld (double check with him) 
 
+### KDE Akonadi ownCloud notes sync resource ###
+
+_maybe more a KDE project?_
+
+* Brief description: The ownCloud Notes application provides an API which has been used in several stand alone notes applications for Android and Sailfish OS. However, there seems to be no desktop integration (KDE Plasma Workspaces or otherwise) with ownCloud Notes. Developing an akonadi / ownCloud notes synchronization resource will immediately provide desktop/tablet integration for the notes app via applications used in KDE Plasma Workspaces including KJots and KNotes. A side benefit of such a resource is mobile device notes synchronization via akonadi/syncevolution.
+
+* Expected results: Be able to sync ownCloud Notes app with akonadi / KJots
+
+* Knowledge Prerequisite: C++, Qt
+
+* Mentors: 
+
 
 ## OPW
 
