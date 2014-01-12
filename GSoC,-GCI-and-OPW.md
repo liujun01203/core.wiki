@@ -117,7 +117,7 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Mentors: [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt), [Bernhard Posselt (@Raydiation)](http://github.com/Raydiation)
 
-### Database Migration Script
+### Database Migration App/Script ###
 
 * Brief description: People often start with the most easiest database backend for ownCloud to evaluate if ownCloud in general fits their needs. Later, when they used ownCloud a bit, it would be good if it was easy to migrate to another database which better scales, for example from SQLite to MySQL/MariaDB. This propject is about providing a convenient and secure way to migrate for administrators.
 
