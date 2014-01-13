@@ -126,5 +126,5 @@
 [@tomneedham]: https://github.com/tomneedham
 [@valarauco]: https://github.com/valarauco
 [@VicDeo]: https://github.com/VicDeo]
-[@zimba12]: https://github.com/zimba12
+[@cosenal]: https://github.com/cosenal
 [@ZUNbado]: https://github.com/ZUNbado
