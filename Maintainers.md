@@ -73,7 +73,7 @@
 | /[mail] | mail | *Jakob, Bart, Tom* [@DeepDiver1975]
 | /[mozilla_sync] | mozilla_sync | [@ogasser]
 | /[music] | music | [@kabum]
-| /[news] | news | [@zimba12], [@Raydiation], [@jancborchardt]
+| /[news] | news | [@cosenal], [@Raydiation], [@jancborchardt]
 | /[notes] | notes | [@icewind1991], [@jancborchardt], [@caco3]
 | /[apps-playground] | movies | [@karlitschek]
 | /[shorty] | shorty | [@arkascha], **New maintainer needed**
