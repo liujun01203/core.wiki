@@ -52,7 +52,7 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
-* Mentors: @DeepDiver1975
+* Mentors: @DeepDiver1975, @jancborchardt (design)
 
 ### Mail app ###
 
@@ -64,7 +64,7 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
-* Mentors: @DeepDiver1975 @Raydiation
+* Mentors: @DeepDiver1975, @Raydiation, @jancborchardt (design)
 
 ### Acceptance tests ###
 
@@ -127,6 +127,18 @@ Due to the amount of work it would be great to have two students on this: one on
 * Knowledge Prerequisite: Databases, a suitable script language or ownCloud App programming.
 
 * Mentors: [Klaas Freitag (@dragotin)](http://github.com/dragotin), others?
+
+
+### Read later app (similar to Pocket / Instapaper / Readability)
+
+* Brief description: A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This could ideally be integrated with the already existing Bookmarks app, or supersede it.
+
+* Expected results: A web interface and mobile app to view the notes, also offline. Also a browser extension and mobile capability to save current websites for reading later. Since there are many parts involved in this, everything should be kept super-simple. It’s more important that all works good together.
+
+* Knowledge Prerequisite: Javascript, AngularJS, browser local storage, ideally Android and/or iOS development and extension development for Firefox and/or Chrome
+
+* Mentors: @jancborchardt (design), need code mentor
+
 
 ***
 
