@@ -34,15 +34,6 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 * Mentors: [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), others? 
 
-### Openphoto+remoteStorage+ownCloud ###
-
-* Brief description: [Openphoto](http://theopenphotoproject.org/overview) 
-
-* Expected results: 
-
-* Knowledge Prerequisite: _minimal_: PHP/Javascript, HTML5 and localStorage
-
-* Mentors: (somebody from openphoto?), 
 
 ### Task app ###
 
@@ -52,7 +43,7 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
-* Mentors: @DeepDiver1975, @jancborchardt (design)
+* Mentors: @DeepDiver1975, [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
 
 ### Mail app ###
 
@@ -64,7 +55,7 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
-* Mentors: @DeepDiver1975, @Raydiation, @jancborchardt (design)
+* Mentors: @DeepDiver1975, @Raydiation, [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
 
 ### Acceptance tests ###
 
@@ -115,7 +106,7 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Knowledge Prerequisite: CSS media queries, responsive design, JavaScript, HTML
 
-* Mentors: [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt), [Bernhard Posselt (@Raydiation)](http://github.com/Raydiation)
+* Mentors: [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Bernhard Posselt (@Raydiation)](http://github.com/Raydiation)
 
 
 ### Database Migration App/Script ###
@@ -137,7 +128,7 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Knowledge Prerequisite: Javascript, AngularJS, browser local storage, ideally Android and/or iOS development and extension development for Firefox and/or Chrome
 
-* Mentors: @jancborchardt (design), need code mentor
+* Mentors: [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal)
 
 
 ***
