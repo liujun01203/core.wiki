@@ -131,7 +131,7 @@ Due to the amount of work it would be great to have two students on this: one on
 
 ### Read later app (similar to Pocket / Instapaper / Readability)
 
-* Brief description: A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This could ideally be integrated with the already existing Bookmarks app, or supersede it.
+* Brief description: A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This could ideally be integrated with the already existing Bookmarks app, or supersede it. While there already exists [Poche](https://github.com/inthepoche/poche), an open source PHP read-later app, it would be better for integration and simplicity to do our own solution.
 
 * Expected results: A web interface and mobile app to view the notes, also offline. Also a browser extension and mobile capability to save current websites for reading later. Since there are many parts involved in this, everything should be kept super-simple. It’s more important that all works good together.
 
