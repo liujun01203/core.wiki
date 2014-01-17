@@ -1,3 +1,5 @@
+We recommend to enable encryption before running the tests. The encryption app works transparently for all the test cases. By enabling it you make sure that the encryption app gets testes quite will without any extra efforts.
+
 | Test#         | Short/Long    |  Action           |  Test            |  Expected Result               | Acceptance Test | Unit Test |
 | ------------- |:-------------:| -----------------:|:-----------------|:-------------------------------|:----------------|:----------|
 | 1.1             | Short         | Login             | Case sensitive   | It is possible to login        | [login.feature](https://github.com/owncloud/acceptance-testing/blob/master/features/login.feature) | |
