@@ -131,7 +131,7 @@ Due to the amount of work it would be great to have two students on this: one on
 
 ### Read later app (similar to Pocket / Instapaper / Readability)
 
-* Brief description: A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This could ideally be integrated with the already existing Bookmarks app, or supersede it. While there already exists [Poche](https://github.com/inthepoche/poche), an open source PHP read-later app, it would be better for integration and simplicity to do our own solution.
+A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This could ideally be integrated with the already existing Bookmarks app, or supersede it. While there already exists [Poche](https://github.com/inthepoche/poche), an open source PHP read-later app, it would be better for integration and simplicity to do our own solution.
 
 * Expected results: A web interface and mobile app to view the notes, also offline. Also a browser extension and mobile capability to save current websites for reading later. Since there are many parts involved in this, everything should be kept super-simple. It’s more important that all works good together.
 
@@ -139,6 +139,23 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Mentors: [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal)
 
+### SabreDAV upgrades ###
+
+* Brief description: SabreDAV is an important component for owncloud. I (@evert) had the idea to ask you guys (owncloud) to roll SabreDAV into your GSoC. I was asked to write down my ideas here. I'd certainly be interested in mentoring for these ideas, but, it's important for me that these changes are beneficial for the larger sabredav audience, and thus also end up integrating into the sabredav source. 
+  Here's a bunch of suggestions, let me know if I can elaborate on them further:
+
+1. CalDAV scheduling integrating [rfc6638](http://tools.ietf.org/html/rfc6638) (currently already work in progress, but it's been taking a lot of time)
+2. Refactoring of the principals system, to provide default implementations for things like Groups, Users and Resources (resources can be used for scheduling and can be things like beamers, rooms, etc).
+3. Default implementation in SabreDAV for [caldav-sharing](http://svn.calendarserver.org/repository/calendarserver/CalendarServer/trunk/doc/Extensions/caldav-sharing.txt). Allows for sharing of individual calendars as well as publishing public calendars in a bunch of CalDAV clients.
+4. Freebusy endpoints, allowing people to push their freebusy calendars for apps that understand this.
+5. MongoDB or other NoSQL backends.
+6. Logging plugin, based on [PSR-3](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md).
+7. Rewrite of the XML parsing / generating system. This is a WIP, but the project has halted a bit. This will make all the xml-related stuff a lot more elegant to work with.
+8. Bring the DAV Client to a 1.0 version (https://github.com/fruux/sabre-davclient)
+
+* Expected results: N/A
+* Knowledge Prerequisite: Decent PHP and OOP background.
+* Mentors: [Evert Pot (@evert)](http://github.com/evert)
 
 ***
 
