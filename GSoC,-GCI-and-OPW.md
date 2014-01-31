@@ -129,13 +129,13 @@ Due to the amount of work it would be great to have two students on this: one on
 * Mentors: [Klaas Freitag (@dragotin)](http://github.com/dragotin), others?
 
 
-### Read later app (similar to Pocket / Instapaper / Readability)
+### Read later app (similar to Pocket / Instapaper / Readability), collaboration with [Wallabag](http://www.wallabag.org/)
 
-A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This could ideally be integrated with the already existing Bookmarks app, or supersede it. While there already exists [Poche](https://github.com/inthepoche/poche), an open source PHP read-later app, it would be better for integration and simplicity to do our own solution.
+A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This should integrate with the already existing Bookmarks app, or supersede it. Also it should use the same API as the already existing open source [Wallabag](https://github.com/wallabag/wallabag/) – then we can also use their already existing Android app and browser extensions.
 
-* Expected results: A web interface and mobile app to view the notes, also offline. Also a browser extension and mobile capability to save current websites for reading later. Since there are many parts involved in this, everything should be kept super-simple. It’s more important that all works good together.
+* Expected results: Modification of the Bookmarks app to also save and be able to view the content of webpages. Expose the same [API as Wallabag](https://github.com/wallabag/wallabag/issues/414) so that their apps can be reused.
 
-* Knowledge Prerequisite: Javascript, AngularJS, browser local storage, ideally Android and/or iOS development and extension development for Firefox and/or Chrome
+* Knowledge Prerequisite: Javascript, AngularJS, databases
 
 * Mentors: [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal)
 
