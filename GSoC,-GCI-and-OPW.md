@@ -98,11 +98,11 @@ Due to the amount of work it would be great to have two students on this: one on
 
 ### Collaborative editing of spreadsheets ###
 
-* Brief description: OC6 introduced collaborative editing of ODF text documents. Spreadsheet support has been requested as well by users. Maybe we can join forces on this project with the guys of http://webodf.org/
+* Brief description: OC6 introduced collaborative editing of ODF text documents. Spreadsheet support has been requested as well by users. Maybe we can join forces on this project with the guys of http://webodf.org/ or http://phpoffice.github.io (https://github.com/PHPOffice/PHPExcel)
 
 * Expected results: 
 
-* Knowledge Prerequisite: JavaScript
+* Knowledge Prerequisite: JavaScript, PHP
 
 * Mentors: @kossebau
 
