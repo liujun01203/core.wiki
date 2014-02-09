@@ -66,6 +66,20 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Mentors: @DeepDiver1975, @Raydiation, [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
 
+### Music app: add external sources ###
+
+* Brief description: The music app uses the music files of your ownCloud account. Nowadays there are more sources for music than just your local files. Maybe we can include those external sources (YouTube, Soundcloud, Jamendo, Spotify, Rdio, TuneUp, LastFM, ...) into the music app to have a radio like user experience. The user just specify what to hear (Party, Chill-Out, Rock, ...) and the music app searches across multiple external sources for content to play (like http://youtify.com where you can make a playlist of youtube videos right from a search).
+* Expected results: Integration of external music providers - included into music or maybe as a separate app **Radio** (needs to be discussed)
+* Knowledge Prerequisite: PHP, JavaScript, Useful: AngularJS
+* Mentors: [Morris Jobke (@kabum)](https://github.com/kabum)
+
+### Music app: playlist functionality ###
+
+* Brief description: The music app currently just displays your whole music collection. It would be usefull to organize this into playlists. 
+* Expected results: Management of playlist inside music app 
+* Knowledge Prerequisite: PHP, JavaScript, Useful: AngularJS
+* Mentors: [Morris Jobke (@kabum)](https://github.com/kabum)
+
 ### Acceptance tests ###
 
 * Brief description: The [acceptance test suite](https://github.com/owncloud/acceptance-testing) which tests the ownCloud UI is currently very slim. To improve quality and prevent regressions, the acceptance test suite is to be extended to cover the following features:
