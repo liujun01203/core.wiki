@@ -19,6 +19,7 @@ Note: The scope of GSoC projects is limited to *coding*.
 * Expected results: 
 * Knowledge Prerequisite:
 * Mentors:
+* Skill level: (easy/medium/difficult) -- difficult tasks can be split among two or more students
 
 ### Make ownCloud's API accessible cross-origin, from (unhosted) JavaScript applications ###
 
