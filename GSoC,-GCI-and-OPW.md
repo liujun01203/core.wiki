@@ -102,12 +102,15 @@ Due to the amount of work it would be great to have two students on this: one on
 
 * Brief description: The ownCloud calendar app is one of the most used apps we have. We need support there. https://github.com/owncloud/calendar
 
-
 * Expected results: 
+  * rewrite calendar webinterface in angularJS (for events as well as calendars itself)
+  * use JSON REST API
+  * make things like attendees, reminders, timezone, etc. available for editing in the webinterface
+  * better handling of recurring events (make it possible to edit only one of a series of events)
 
-* Knowledge Prerequisite: PHP on server side and AngularJS on client side 
+* Knowledge Prerequisite: PHP on server side and AngularJS on client side
 
-* Mentors: @georgehrke
+* Mentors: [Georg Ehrke (@georgehrke)](https://github.com/georgehrke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
 
 
 ### Collaborative editing of spreadsheets ###
