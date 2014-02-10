@@ -19,7 +19,7 @@ Note: The scope of GSoC projects is limited to *coding*.
 * Expected results: 
 * Knowledge Prerequisite:
 * Mentors:
-* Skill level: (easy/medium/difficult) -- difficult tasks can be split among two or more students
+* Skill level: (easy | medium | difficult) -- difficult tasks may be split among two or more students
 
 ### Make ownCloud's API accessible cross-origin, from (unhosted) JavaScript applications ###
 
@@ -30,6 +30,7 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 * Expected results: Support for cross-origin API access in ownCloud, a small JavaScript library, and some documentation, aimed at html5 app developers, describing how to use it. With this, it will be possible to "log in" to a website with your ownCloud instance as your personal data storage, and all user data on this website will come from, and be saved to, your ownCloud account.
 * Knowledge Prerequisite: JavaScript, PHP, basic understanding of HTTP debugging (browser developer tools as well as WireShark or similar), capacity to understand the complex request flows of both CORS and OAuth.
 * Mentors: [@michielbdejong](https://github.com/michielbdejong), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), design mentor: [Jan-Christoph Borchardt (@jancborchardt)](https://github.com/jancborchardt/)
+* Skill level: medium/difficult
 
 ### Reference Management App (Zotero-like) ###
 
@@ -42,8 +43,8 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 * Knowledge Prerequisite: _minimal_: PHP and Javascript, _preferred_: AngularJS
 
-* Mentors: [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), others? 
-
+* Mentors: [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), others?
+* Skill level: medium
 
 ### Task app ###
 
@@ -54,6 +55,8 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
 * Mentors: @DeepDiver1975, [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
+
+* Skill level: medium
 
 ### Mail app ###
 
@@ -66,6 +69,8 @@ Due to the amount of work it would be great to have two students on this: one on
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
 * Mentors: @DeepDiver1975, @Raydiation, [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
+
+* Skill level: medium
 
 ### Music app: add external sources ###
 
@@ -98,8 +103,9 @@ Due to the amount of work it would be great to have two students on this: one on
 * Knowledge Prerequisite: Basic Ruby. [Capybara](https://github.com/jnicklas/capybara), [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) and [Cucumber](https://github.com/cucumber/cucumber/wiki) would also be nice but are not required, they are easy to learn and your mentor will support you if you have problems.
 
 * Mentors: @Raydiation
+* Skill level: difficult
 
-### Calendar app ###
+### Rewrite Calendar app in angularJS ###
 
 * Brief description: The ownCloud calendar app is one of the most used apps we have. We need support there. https://github.com/owncloud/calendar
 
@@ -134,6 +140,9 @@ Due to the amount of work it would be great to have two students on this: one on
 * Knowledge Prerequisite: CSS media queries, responsive design, JavaScript, HTML
 
 * Mentors: [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Bernhard Posselt (@Raydiation)](http://github.com/Raydiation)
+
+* Skill level: medium
+
 
 
 ### Database Migration App/Script ###
@@ -175,32 +184,6 @@ A combination of web and mobile apps which allow people to save websites and art
 * Knowledge Prerequisite: Decent PHP and OOP background.
 * Mentors: [Evert Pot (@evert)](http://github.com/evert)
 
-***
-
-### KDE Akonadi ownCloud RSS resource ###
-
-_maybe more a KDE project?_
-
-* Brief description: http://techbase.kde.org/Projects/PIM/Akregator_port
-
-* Expected results: 
-
-* Knowledge Prerequisite: C++, Qt
-
-* Mentors: Alessandro Cosentino, Frank Osterfeld (double check with him) 
-
-### KDE Akonadi ownCloud notes sync resource ###
-
-_maybe more a KDE project?_
-
-* Brief description: The ownCloud Notes application provides an API which has been used in several stand alone notes applications for Android and Sailfish OS. However, there seems to be no desktop integration (KDE Plasma Workspaces or otherwise) with ownCloud Notes. Developing an akonadi / ownCloud notes synchronization resource will immediately provide desktop/tablet integration for the notes app via applications used in KDE Plasma Workspaces including KJots and KNotes. A side benefit of such a resource is mobile device notes synchronization via akonadi/syncevolution.
-
-* Expected results: Be able to sync ownCloud Notes app with akonadi / KJots
-
-* Knowledge Prerequisite: C++, Qt
-
-* Mentors: 
-
 ### Camera Backup Mobile App ###
 
 _maybe more a Mozilla project?_
@@ -213,6 +196,32 @@ https://marketplace.firefox.com/app/bitcasa-1
 * Knowledge Prerequisite:
 
 * Mentors: [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt)
+
+
+***
+(collaboration with other FOSS organizations)
+
+
+### [KDE] Akonadi ownCloud RSS resource ###
+
+* Brief description: http://techbase.kde.org/Projects/PIM/Akregator_port
+
+* Expected results: 
+
+* Knowledge Prerequisite: C++, Qt
+
+* Mentors: Alessandro Cosentino, Frank Osterfeld 
+
+### [KDE] Akonadi ownCloud notes sync resource ###
+
+* Brief description: The ownCloud Notes application provides an API which has been used in several stand alone notes applications for Android and Sailfish OS. However, there seems to be no desktop integration (KDE Plasma Workspaces or otherwise) with ownCloud Notes. Developing an akonadi / ownCloud notes synchronization resource will immediately provide desktop/tablet integration for the notes app via applications used in KDE Plasma Workspaces including KJots and KNotes. A side benefit of such a resource is mobile device notes synchronization via akonadi/syncevolution.
+
+* Expected results: Be able to sync ownCloud Notes app with akonadi / KJots
+
+* Knowledge Prerequisite: C++, Qt
+
+* Mentors: 
+
 
 ## OPW
 
