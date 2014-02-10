@@ -9,6 +9,9 @@ Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-
 
 # Project ideas
 
+If you are a student interested in any of the ideas below, please contact the mentor assigned to the idea.
+If there is no mentor assigned, or you have a generic question, please send an email to the mailing list (user@owncloud.org) or pop by our IRC channel (#owncloud-dev on Freenode).
+
 ## GSoC 
 
 Note: The scope of GSoC projects is limited to *coding*.
