@@ -50,7 +50,7 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 * Brief description: The app shall allow management of tasks and task lists. Task lists and tasks are to be synchronized via CalDAV. Basic ideas are written together on the github repo: https://github.com/owncloud/tasks/issues - the code in the is more or less playground and to be wiped out.
  
-* Expected results: The tasks app on the app store at http://apps.owncloud.com :wink:
+* Expected results: The Tasks app on the ownCloud app store at http://apps.owncloud.com :wink:
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
@@ -64,27 +64,37 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 Due to the amount of work it would be great to have two students on this: one on the server and another one on the client side if possible.
 
-* Expected results: The tasks app on the app store at http://apps.owncloud.com :wink:
+* Expected results: The mail app on the ownCloud app store at http://apps.owncloud.com :wink:
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
 * Mentors: @DeepDiver1975, @Raydiation, [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
 
-* Skill level: medium
+* Skill level: difficult
 
 ### Music app: add external sources ###
 
-* Brief description: The music app uses the music files of your ownCloud account. Nowadays there are more sources for music than just your local files. Maybe we can include those external sources (YouTube, Soundcloud, Jamendo, Spotify, Rdio, TuneUp, LastFM, ...) into the music app to have a radio like user experience. The user just specify what to hear (Party, Chill-Out, Rock, ...) and the music app searches across multiple external sources for content to play (like http://youtify.com where you can make a playlist of youtube videos right from a search).
+* Brief description: The [Music app](https://github.com/owncloud/music) allows the user to play audio files stored in his ownCloud account. Nowadays there are more sources for music than just your local files. The idea is to include those external sources (YouTube, Soundcloud, Jamendo, Spotify, Rdio, TuneUp, LastFM, ...) into the Music app in order to have a radio-like user experience. The user just specifies what to hear (Party, Chill-Out, Rock, ...) and the music app searches across multiple external sources for content to play (like http://youtify.com where you can make a playlist of youtube videos right from a search).
+
 * Expected results: Integration of external music providers - included into music or maybe as a separate app **Radio** (needs to be discussed)
+
 * Knowledge Prerequisite: PHP, JavaScript, Useful: AngularJS
+
 * Mentors: [Morris Jobke (@kabum)](https://github.com/kabum)
+
+* Skill level: easy
 
 ### Music app: playlist functionality ###
 
-* Brief description: The music app currently just displays your whole music collection. It would be usefull to organize this into playlists. 
-* Expected results: Management of playlist inside music app 
+* Brief description: The [Music app](https://github.com/owncloud/music) currently just displays your whole music collection. It would be useful to organize this into playlists. 
+
+* Expected results: Management of playlist inside the Music app 
+
 * Knowledge Prerequisite: PHP, JavaScript, Useful: AngularJS
+
 * Mentors: [Morris Jobke (@kabum)](https://github.com/kabum)
+
+* Skill level: easy
 
 ### Acceptance tests ###
 
@@ -103,6 +113,7 @@ Due to the amount of work it would be great to have two students on this: one on
 * Knowledge Prerequisite: Basic Ruby. [Capybara](https://github.com/jnicklas/capybara), [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) and [Cucumber](https://github.com/cucumber/cucumber/wiki) would also be nice but are not required, they are easy to learn and your mentor will support you if you have problems.
 
 * Mentors: @Raydiation
+
 * Skill level: difficult
 
 ### Rewrite Calendar app in angularJS ###
