@@ -3,7 +3,7 @@ GSoC = [Google Summer of Code](https://developers.google.com/open-source/soc/), 
 Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/).
 
 # Useful links
-* [Contribution guidelines](http://doc.owncloud.org/server/5.0/developer_manual/)
+* [Contribution guidelines](http://owncloud.org/contribute/)
 * Junior Jobs: [core](https://github.com/owncloud/core/issues?labels=Junior+Job&page=1&state=open), [news app](https://github.com/owncloud/news/issues?labels=Junior+Job&page=1&state=open),
 [calendar](https://github.com/owncloud/calendar/issues?labels=Junior+Job&page=1&state=open), ...
 
