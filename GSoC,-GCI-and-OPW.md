@@ -44,7 +44,10 @@ For details see [this page](https://www.zotero.org/support/sync) the Zotero and 
 
 * Expected results: The project consists of implementing an ownCloud app to store metadata from research articles and, if time permits, a browser (Firefox/Chrome) plugin that interfaces the app.
 
+* Future development: Interface this apps with other existing reference manager both desktop and mobile
+
 * Knowledge Prerequisite: _minimal_: PHP and Javascript, _preferred_: AngularJS
+it's definitely a plus if the student has experience with reference management software.
 
 * Mentors: [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), others?
 * Skill level: medium
