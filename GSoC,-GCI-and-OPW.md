@@ -68,7 +68,7 @@ GSoC project.
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
-* Mentors: [Thomas Müller, @DeepDiver1975](http://github.com/DeepDiver1975), [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
+* Mentors: [Thomas Müller (@DeepDiver1975)](http://github.com/DeepDiver1975), [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
 
 * Skill level: medium
 
@@ -79,6 +79,21 @@ GSoC project.
 Due to the amount of work it would be great to have two students on this: one on the server and another one on the client side if possible.
 
 * Expected results: The mail app on the ownCloud app store at http://apps.owncloud.com :wink:
+On the server side the interaction with the imap servers will be handled using the Horde IMAP client(http://dev.horde.org/imap_client/). We have enough knowledge about this library to give a smooth starting point to the student. 
+We will establish some REST interfaces to access the IMAP accounts which can then be consumed by the client side.
+Within the scope of this GSoC project a basic functionality to manage multiple accounts shall be delivered together with browsing the IMAP folders, displaying the mails and basic interaction with ownCloud core like:
+ - add email to existing contact
+ - get contact information for an email (avatar, full name ...) 
+ - save attachments to the file storage
+
+On composing of an email message the integration with ownCloud should be like:
+ - read email addresses from the contacts app
+ - generate a public link for sharing a file/folder and inject this information into the body
+
+Out of scope will be:
+ - threaded mail view
+ - html messages (reading and composing)
+ - calendar integration
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
