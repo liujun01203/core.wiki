@@ -62,10 +62,13 @@ it's definitely a plus if the student has experience with reference management s
 * Brief description: The app shall allow management of tasks and task lists. Task lists and tasks are to be synchronized via CalDAV. Basic ideas are written together on the github repo: https://github.com/owncloud/tasks/issues - the code in the is more or less playground and to be wiped out.
  
 * Expected results: The Tasks app on the ownCloud app store at http://apps.owncloud.com :wink:
+The user shall have the capability to create new task lists and create new tasks within these lists.
+On the server side implementation a task list should be implemented as a Calendar which will allow synchronization via CalDAV. Sharing of task lists would be awesome - but most probably out of scope for the
+GSoC project.
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
-* Mentors: @DeepDiver1975, [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
+* Mentors: [Thomas Müller, @DeepDiver1975](http://github.com/DeepDiver1975), [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
 
 * Skill level: medium
 
