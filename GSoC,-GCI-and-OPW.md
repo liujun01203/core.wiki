@@ -209,10 +209,35 @@ https://marketplace.firefox.com/app/bitcasa-1
 
 * Expected results: a Firefox OS app
 
-* Knowledge Prerequisite:
+* Knowledge Prerequisite: It's sufficient 
 
 * Mentors: [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt)
 
+*Skill level: easy
+
+### User registration app ###
+
+* Brief description:
+
+based on https://github.com/Takuto88/owncloud-app-invite
+
+Registration flow:
+- new user enters his/her email
+- sends verification link to that email address (to verify that it is valid)
+- new user clicks on link, sets up display name, password, etc
+- ownCloud creates new account
+
+Additional features that can be added:
+- user must enter email address with specific domain in order to receive verification link
+- admin panel to view/approve/deny registration requests
+
+* Expected results:
+
+* Knowledge Prerequisite: PHP
+
+* Mentors: @DeepDiver1975
+
+* Skill level: easy
 
 ***
 (collaboration with other FOSS organizations)
