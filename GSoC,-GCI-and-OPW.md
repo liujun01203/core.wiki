@@ -229,11 +229,11 @@ A combination of web and mobile apps which allow people to save websites and art
 ### Camera Backup Mobile App ###
 
 * Brief description:
-The app that automatically uploads 
+The aim of the project is to create a Firefox OS app that automatically uploads pictures and video taken by a Firefox OS device to ownCloud using the protocol WebDAV.
 
-The [Bitcasa Camera Backup app](https://marketplace.firefox.com/app/bitcasa-1)
+The [Bitcasa Camera Backup app](https://marketplace.firefox.com/app/bitcasa-1) does a similar thing, but it's not open-source and it only allows to upload to the Bitcasa cloud. 
 
-* Expected results: A Firefox OS app that uploads 
+* Expected results: 
 
 Note: the student doesn't need to own a Firefox OS device. Everything can be implemented by using the [Firefox OS simulator plug-in](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/)
 
