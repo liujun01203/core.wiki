@@ -103,15 +103,15 @@ Out of scope will be:
 
 ### Music app: add external sources ###
 
-* Brief description: The [Music app](https://github.com/owncloud/music) allows the user to play audio files stored in his ownCloud account. Nowadays there are more sources for music than just your local files. The idea is to include those external sources (YouTube, Soundcloud, Jamendo, Spotify, Rdio, TuneUp, LastFM, ...) into the Music app in order to have a radio-like user experience. The user just specifies what to hear (Party, Chill-Out, Rock, ...) and the music app searches across multiple external sources for content to play (like http://youtify.com where you can make a playlist of youtube videos right from a search).
+* Brief description: The [Music app](https://github.com/owncloud/music) allows the user to play audio files stored in his ownCloud account. Nowadays there are more sources for music than just your local files. The idea is to include those external sources (YouTube, Soundcloud, Jamendo, Spotify, Rdio, TuneUp, LastFM, ...) into the Music app in order to be able to play artists and songs coming from these external sources. Like http://youtify.com where you can make a playlist of youtube videos right from a search.
 
-* Expected results: Integration of external music providers - included into music or maybe as a separate app **Radio** (needs to be discussed)
+* Expected results: Integration of external music providers. Seamlessly so searching through the music app also searches through these providers. Ideally it should be possible to also add individual songs to playlists which include songs on the ownCloud. (See also the task about playlists)
 
 * Knowledge Prerequisite: PHP, JavaScript, Useful: AngularJS
 
 * Mentors: [Morris Jobke (@kabum)](https://github.com/kabum)
 
-* Skill level: easy
+* Skill level: medium
 
 ### Music app: playlist functionality ###
 
@@ -229,11 +229,11 @@ A combination of web and mobile apps which allow people to save websites and art
 ### Camera Backup Mobile App ###
 
 * Brief description:
-The aim of the project is to create a Firefox OS app that automatically uploads pictures and video taken by a Firefox OS device to ownCloud using the protocol WebDAV.
+The aim of the project is to create a Firefox OS app that automatically uploads pictures and video taken by a Firefox OS device to ownCloud using the protocol WebDAV. This would be similar to the »Instant upload« feature on the Android ownCloud app.
 
-The [Bitcasa Camera Backup app](https://marketplace.firefox.com/app/bitcasa-1) does a similar thing, but it's not open-source and it only allows to upload to the Bitcasa cloud. 
+The [Bitcasa Camera Backup app](https://marketplace.firefox.com/app/bitcasa-1) does a similar thing, but it's not open-source and it only allows to upload to the Bitcasa cloud. But it showcases how the automatic upload could work.
 
-* Expected results: 
+* Expected results: Enable people with a Firefox OS device to instantly upload their taken pictures. This should be fully automatic after the initial connection to the ownCloud server.
 
 Note: the student doesn't need to own a Firefox OS device. Everything can be implemented by using the [Firefox OS simulator plug-in](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/)
 
