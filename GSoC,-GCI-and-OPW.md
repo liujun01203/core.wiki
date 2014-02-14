@@ -247,7 +247,7 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 
 * Brief description:
 
-based on https://github.com/Takuto88/owncloud-app-invite
+Based on https://github.com/Takuto88/owncloud-app-invite , which is an invitation app. Reuse its structure and partial code to achieve registration feature.
 
 Registration flow:
 - new user enters his/her email
@@ -259,8 +259,9 @@ Additional features that can be added:
 - user must enter email address with specific domain in order to receive verification link
 - admin panel to view/approve/deny registration requests
 
-* Expected results:
 
+* Expected results:
+Fully working user registration feature implemented as an app.
 * Knowledge Prerequisite: PHP
 
 * Mentors: @DeepDiver1975
