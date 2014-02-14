@@ -245,7 +245,7 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 
 ### User registration app ###
 
-* Brief description:
+* Brief description: User registration. New users will be able to sign up, verify their email address, then enter account credentials and information by themselves.
 
 Based on https://github.com/Takuto88/owncloud-app-invite , which is an invitation app. Reuse its structure and partial code to achieve registration feature.
 
@@ -260,8 +260,7 @@ Additional features that can be added:
 - admin panel to view/approve/deny registration requests
 
 
-* Expected results:
-Fully working user registration feature implemented as an app.
+* Expected results: Enable new users to create account by themselves, without having to be added manually by admins.
 * Knowledge Prerequisite: PHP
 
 * Mentors: @DeepDiver1975
