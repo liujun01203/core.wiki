@@ -245,7 +245,7 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 
 ### User registration app ###
 
-* Brief description: User registration. New users will be able to sign up, verify their email address, then enter account credentials and information by themselves.
+* Brief description: User registration. New user will be able to sign up, verify his/her email address, enter account credentials and information by himself/herself. Then the new account will be created by the system.
 
 Based on https://github.com/Takuto88/owncloud-app-invite , which is an invitation app. Reuse its structure and partial code to achieve registration feature.
 
