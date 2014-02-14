@@ -117,13 +117,13 @@ Out of scope will be:
 
 * Brief description: The [Music app](https://github.com/owncloud/music) currently just displays your whole music collection. It would be useful to organize this into playlists. 
 
-* Expected results: Management of playlist inside the Music app 
+* Expected results: Management of playlist inside the Music app. The playlists should be displayed in a sidebar. Playlists consist of songs and need to have a list-like layout (similar to the Files app).
 
 * Knowledge Prerequisite: PHP, JavaScript, Useful: AngularJS
 
-* Mentors: [Morris Jobke (@kabum)](https://github.com/kabum)
+* Mentors: [Morris Jobke (@kabum)](https://github.com/kabum), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
 
-* Skill level: easy
+* Skill level: medium
 
 ### Acceptance tests ###
 
