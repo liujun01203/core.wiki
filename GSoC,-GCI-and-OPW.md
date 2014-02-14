@@ -228,14 +228,16 @@ A combination of web and mobile apps which allow people to save websites and art
 
 ### Camera Backup Mobile App ###
 
-_maybe more a Mozilla project?_
-
 * Brief description:
-https://marketplace.firefox.com/app/bitcasa-1
+The app that automatically uploads 
 
-* Expected results: a Firefox OS app
+The [Bitcasa Camera Backup app](https://marketplace.firefox.com/app/bitcasa-1)
 
-* Knowledge Prerequisite: It's sufficient 
+* Expected results: A Firefox OS app that uploads 
+
+Note: the student doesn't need to own a Firefox OS device. Everything can be implemented by using the [Firefox OS simulator plug-in](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/)
+
+* Knowledge Prerequisite: We don't require familiarity with Firefox OS or any other mobile platform, but the students needs to have a good knowledge of Javascript and ideally of some JS MVC framework like AngularJS.
 
 * Mentors: [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt)
 
@@ -272,6 +274,7 @@ Additional features that can be added:
 ### [KDE] Akonadi ownCloud RSS resource ###
 
 * Brief description: http://techbase.kde.org/Projects/PIM/Akregator_port
+[Frank is not willing to mentor this year, let's propose this next year]
 
 * Expected results: 
 
