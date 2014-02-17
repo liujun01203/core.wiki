@@ -104,6 +104,7 @@ Out of scope will be:
 ### Music app: add external sources ###
 
 * Brief description: The [Music app](https://github.com/owncloud/music) allows the user to play audio files stored in his ownCloud account. Nowadays there are more sources for music than just your local files. The idea is to include those external sources (YouTube, Soundcloud, Jamendo, Spotify, Rdio, TuneUp, LastFM, ...) into the Music app in order to be able to play artists and songs coming from these external sources. Like http://youtify.com where you can make a playlist of youtube videos right from a search.
+Maybe it makes sense to collaborate with the open source project [Tomahawk](http://www.tomahawk-player.org/) here.
 
 * Expected results: Integration of external music providers. Seamlessly so searching through the music app also searches through these providers. Ideally it should be possible to also add individual songs to playlists which include songs on the ownCloud. (See also the task about playlists)
 
@@ -169,19 +170,6 @@ Out of scope will be:
 * Knowledge Prerequisite: JavaScript, PHP
 
 * Mentors: @kossebau
-
-
-### Mobile style for core app frontend
-
-* Brief description: The ownCloud web interface currently is targeted for desktop use. While it is also quite usable on tablets, it definitely is not on smartphones. We need to improve that so people can use the ownCloud web interface even when they don’t have the mobile app – or when they are on a smartphone system without ownCloud app. This should be realized using CSS media queries which adapt to the screen size. Also see the issue: https://github.com/owncloud/core/issues/176
-
-* Expected results: The ownCloud web interface should be usable on mobile devices such as smartphones and tablets. Ideally this includes the core app styles so that apps such as Contacts, News and more are readily usable as well.
-
-* Knowledge Prerequisite: CSS media queries, responsive design, JavaScript, HTML
-
-* Mentors: [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Bernhard Posselt (@Raydiation)](http://github.com/Raydiation)
-
-* Skill level: medium
 
 
 
