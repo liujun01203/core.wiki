@@ -110,7 +110,7 @@ Maybe it makes sense to collaborate with the open source project [Tomahawk](http
 
 * Knowledge Prerequisite: PHP, JavaScript, Useful: AngularJS
 
-* Mentors: [Morris Jobke (@kabum)](https://github.com/kabum)
+* Mentors: [Morris Jobke (@MorrisJobke)](https://github.com/MorrisJobke)
 
 * Skill level: medium
 
@@ -122,7 +122,7 @@ Maybe it makes sense to collaborate with the open source project [Tomahawk](http
 
 * Knowledge Prerequisite: PHP, JavaScript, Useful: AngularJS
 
-* Mentors: [Morris Jobke (@kabum)](https://github.com/kabum), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
+* Mentors: [Morris Jobke (@MorrisJobke)](https://github.com/MorrisJobke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
 
 * Skill level: medium
 
