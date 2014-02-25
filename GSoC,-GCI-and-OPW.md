@@ -97,7 +97,7 @@ Out of scope will be:
 
 * Knowledge Prerequisite: PHP on server side and AngularJS on client side 
 
-* Mentors: @DeepDiver1975, @Raydiation, [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
+* Mentors: @DeepDiver1975, [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt)
 
 * Skill level: difficult
 
@@ -142,7 +142,7 @@ Maybe it makes sense to collaborate with the open source project [Tomahawk](http
 
 * Knowledge Prerequisite: Basic Ruby. [Capybara](https://github.com/jnicklas/capybara), [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) and [Cucumber](https://github.com/cucumber/cucumber/wiki) would also be nice but are not required, they are easy to learn and your mentor will support you if you have problems.
 
-* Mentors: @Raydiation
+* Mentors: None yet
 
 * Skill level: difficult
 
@@ -293,7 +293,7 @@ Projects are *not* limited to coding, but include user experience design, graphi
 
 * Knowledge Prerequisite: PHP, everything regarding app developement will be taught by the mentor, work will be done in tight collaboration
 
-* Mentors: @Raydiation
+* Mentors: None
 
 ## GCI
 
