@@ -2,11 +2,15 @@ This page contains all the information about the opportunities with the ownCloud
 
 See the [program page](https://wiki.gnome.org/OutreachProgramForWomen/2014/MayAugust) for the schedule and more information on how to apply.
 
-## Introduction
-
 ownCloud program coordinators:
 * Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
 * Alessandro Cosentino ([@cosenal](https://github.com/cosenal))
+
+## Project Ideas
+Here is a list of projects we suggest: 
+[Project ideas](Project ideas)
+
+However, interns are encouraged to come up with their own project ideas and discuss them with potential mentors.
 
 ## Contact information
 We have two main mailing lists: 
