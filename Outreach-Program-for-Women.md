@@ -11,9 +11,8 @@ And the same goes for our IRC Channels on [Freenode](http://freenode.net/):
 - #owncloud -- user support and discussion 
 - #owncloud-dev -- developer discussion
 
-If you have a more specific question, feel free to ask it in our more specialized channels:
-- #owncloud-design --
-- #owncloud-testing -- 
+If you have a more specific question, feel free to ask it in our more specialized channels: #owncloud-design
+and #owncloud-testing
 
 ## General contribute guidelines
 How to contribute: http://owncloud.org/contribute/
