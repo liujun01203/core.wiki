@@ -2,6 +2,10 @@ This page contains all the information about the opportunities with the ownCloud
 
 ## Introduction
 
+ownCloud program coordinator:
+- Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
+- Alessandro Cosentino ([@cosenal](https://github.com/cosenal))
+
 ## Contact information
 We have two main mailing list: 
 - user@owncloud.org -- user feedback and support --  http://mailman.owncloud.org/mailman/listinfo/user
