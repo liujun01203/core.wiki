@@ -43,3 +43,16 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 * **Mentors**: [Morris Jobke (@MorrisJobke)](https://github.com/MorrisJobke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
 
+# Camera Backup Mobile App #
+* **Brief description**:
+The aim of the project is to create a Firefox OS app that automatically uploads pictures and video taken by a Firefox OS device to ownCloud using the protocol WebDAV. This would be similar to the »Instant upload« feature on the Android ownCloud app.
+The [Bitcasa Camera Backup app](https://marketplace.firefox.com/app/bitcasa-1) does a similar thing, but it's not open-source and it only allows to upload to the Bitcasa cloud. But it showcases how the automatic upload could work.
+
+* **Expected results**: Enable people with a Firefox OS device to instantly upload their taken pictures. This should be fully automatic after the initial connection to the ownCloud server.
+Note: the student doesn't need to own a Firefox OS device. Everything can be implemented by using the [Firefox OS simulator plug-in](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/)
+
+* **Knowledge Prerequisite**: We don't require familiarity with Firefox OS or any other mobile platform, but the students needs to have a good knowledge of Javascript and ideally of some JS MVC framework like AngularJS.
+
+* **Skill level**: easy
+
+* **Mentors**: [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt)
