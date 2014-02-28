@@ -1,5 +1,7 @@
 This page contains all the information about the opportunities with the ownCloud community for round 8 of the [Outreach Program for Women (OPW)](https://gnome.org/opw/) internships that will take place from May 19 through August 18, 2014.
 
+See the [program page](https://wiki.gnome.org/OutreachProgramForWomen/2014/MayAugust) for the schedule and more information on how to apply.
+
 ## Introduction
 
 ownCloud program coordinators:
