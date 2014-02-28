@@ -2,7 +2,7 @@ This page contains all the information about the opportunities with the ownCloud
 
 ## Introduction
 
-ownCloud program coordinator:
+ownCloud program coordinators:
 - Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
 - Alessandro Cosentino ([@cosenal](https://github.com/cosenal))
 
