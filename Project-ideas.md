@@ -1,3 +1,15 @@
+### Read later app (similar to Pocket / Instapaper / Readability), collaboration with [Wallabag](http://www.wallabag.org/)
+
+* **Brief description:** A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This should integrate with the already existing Bookmarks app, or supersede it. Also it should use the same API as the already existing open source [Wallabag](https://github.com/wallabag/wallabag/) – then we can also use their already existing Android app and browser extensions.
+
+* **Expected results:** Modification of the Bookmarks app to also save and be able to view the content of webpages. Expose the same [API as Wallabag](https://github.com/wallabag/wallabag/issues/414) so that their apps can be reused.
+
+* **Knowledge prerequisite:** Javascript, AngularJS, databases, APIs
+
+* **Mentors:** [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal)
+
+
+
 # Reference Management App (Zotero-like)
 
 * **Brief description:** [Reference management software](https://en.wikipedia.org/wiki/Reference_management_software) helps researchers to keep their personal libraries organized.
