@@ -30,3 +30,16 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 * **Skill level:** medium/difficult
 
 * **Mentors:** [@michielbdejong](https://github.com/michielbdejong), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt/)
+
+# Music app: playlist functionality #
+
+* **Brief description**: The [Music app](https://github.com/owncloud/music) currently just displays your whole music collection. It would be useful to organize this into playlists. 
+
+* **Expected results**: Management of playlist inside the Music app. The playlists should be displayed in a sidebar. Playlists consist of songs and need to have a list-like layout (similar to the Files app).
+
+* **Knowledge Prerequisite**: PHP, JavaScript, Useful: AngularJS
+
+* **Skill level**: medium
+
+* **Mentors**: [Morris Jobke (@MorrisJobke)](https://github.com/MorrisJobke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
+
