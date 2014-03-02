@@ -1,3 +1,5 @@
+Note: you are welcome to email the mentors of the projects for more information, but please add in cc the full list of mentors and do not send distinct emails to each of them. 
+
 # Read later app (similar to [Pocket](http://getpocket.com)/[Instapaper](http://instapaper.com))
 
 * **Brief description:** A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This should integrate with the already existing Bookmarks app, or supersede it. Also it should use the same API as the already existing open source [Wallabag](https://github.com/wallabag/wallabag/) – then we can also use their already existing Android app and browser extensions.
