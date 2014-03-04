@@ -1,3 +1,5 @@
+# **[!!! This page is outdated. For OPW, refer to [this page](https://github.com/owncloud/core/wiki/Outreach-Program-for-Women) !!!]**
+
 GSoC = [Google Summer of Code](https://developers.google.com/open-source/soc/), GCI = [Google Code-In](https://developers.google.com/open-source/gci/), OPW = [Outreach Program for Women](http://gnome.org/opw/)
 
 Why this page? Read [this](http://en.flossmanuals.net/GSoCMentoring/making-your-ideas-page/).
