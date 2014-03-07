@@ -42,22 +42,7 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 ### Reference Management App (Zotero-like) ###
 
-* Brief description: [Reference management software](https://en.wikipedia.org/wiki/Reference_management_software) helps researchers to keep their personal libraries organized.
-One of the most used reference manager is [Zotero](https://www.zotero.org/).
-Whereas it is already possible to keep the files stored by Zotero synced through ownCloud via webDAV, the sync of meta-data requires an Zotero server.
-The ownCloud reference app will help the users to collect, handle and sync metadata of papers that are uploaded to ownCloud storage.
-
-For details see [this page](https://www.zotero.org/support/sync) the Zotero and [this discussion](https://mail.kde.org/pipermail/owncloud/2012-April/002838.html) on the ownCloud mailing list.
-
-* Expected results: The project consists of implementing an ownCloud app to store metadata from research articles and, if time permits, a browser (Firefox/Chrome) plugin that interfaces the app.
-
-* Future development: Interfacing this app with other existing reference manager (both desktop and mobile)
-
-* Knowledge Prerequisite: _minimal_: PHP and Javascript, _preferred_: AngularJS
-it's definitely a plus if the student has experience with reference management software.
-
-* Mentors: [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), others?
-* Skill level: medium
+[Moved to Project Ideas Page](https://github.com/owncloud/core/wiki/Project%20ideas#wiki-reference-management-app-similar-to-zotero)
 
 ### Task app ###
 
@@ -118,15 +103,7 @@ Maybe it makes sense to collaborate with the open source project [Tomahawk](http
 
 ### Music app: playlist functionality ###
 
-* Brief description: The [Music app](https://github.com/owncloud/music) currently just displays your whole music collection. It would be useful to organize this into playlists. 
-
-* Expected results: Management of playlist inside the Music app. The playlists should be displayed in a sidebar. Playlists consist of songs and need to have a list-like layout (similar to the Files app).
-
-* Knowledge Prerequisite: PHP, JavaScript, Useful: AngularJS
-
-* Mentors: [Morris Jobke (@MorrisJobke)](https://github.com/MorrisJobke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
-
-* Skill level: medium
+[Moved to Project Ideas page](https://github.com/owncloud/core/wiki/Project%20ideas#wiki-music-app-playlist-functionality)
 
 ### Acceptance tests ###
 
@@ -188,13 +165,7 @@ Maybe it makes sense to collaborate with the open source project [Tomahawk](http
 
 ### Read later app (similar to Pocket / Instapaper / Readability), collaboration with [Wallabag](http://www.wallabag.org/)
 
-A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This should integrate with the already existing Bookmarks app, or supersede it. Also it should use the same API as the already existing open source [Wallabag](https://github.com/wallabag/wallabag/) – then we can also use their already existing Android app and browser extensions.
-
-* Expected results: Modification of the Bookmarks app to also save and be able to view the content of webpages. Expose the same [API as Wallabag](https://github.com/wallabag/wallabag/issues/414) so that their apps can be reused.
-
-* Knowledge Prerequisite: Javascript, AngularJS, databases
-
-* Mentors: [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal)
+[Moved to Project Ideas page](https://github.com/owncloud/core/wiki/Project%20ideas#wiki-read-later-app-similar-to-pocketinstapaper)
 
 ### Integrate CalDAV scheduling into SabreDAV ###
 
@@ -218,20 +189,7 @@ A combination of web and mobile apps which allow people to save websites and art
 
 ### Camera Backup Mobile App ###
 
-* Brief description:
-The aim of the project is to create a Firefox OS app that automatically uploads pictures and video taken by a Firefox OS device to ownCloud using the protocol WebDAV. This would be similar to the »Instant upload« feature on the Android ownCloud app.
-
-The [Bitcasa Camera Backup app](https://marketplace.firefox.com/app/bitcasa-1) does a similar thing, but it's not open-source and it only allows to upload to the Bitcasa cloud. But it showcases how the automatic upload could work.
-
-* Expected results: Enable people with a Firefox OS device to instantly upload their taken pictures. This should be fully automatic after the initial connection to the ownCloud server.
-
-Note: the student doesn't need to own a Firefox OS device. Everything can be implemented by using the [Firefox OS simulator plug-in](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/)
-
-* Knowledge Prerequisite: We don't require familiarity with Firefox OS or any other mobile platform, but the students needs to have a good knowledge of Javascript and ideally of some JS MVC framework like AngularJS.
-
-* Mentors: [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt)
-
-*Skill level: easy
+[Moved to Project Ideas page](https://github.com/owncloud/core/wiki/Project%20ideas#wiki-camera-backup-mobile-app)
 
 ### User registration app ###
 
