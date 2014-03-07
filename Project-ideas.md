@@ -6,15 +6,6 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Music app: playlist functionality](#wiki-music-app-playlist-functionality)
 * [Camera Backup Mobile App](#wiki-camera-backup-mobile-app)
 
-| Table of contents								|
-|-------------------------------------------------------------------------------|
-| [Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)		|
-| [Reference Management App](#wiki-reference-management-app-similar-to-zotero)	|
-| [ownCloud as backend for web apps](#wiki-owncloud-as-backend-for-web-apps)	|
-| [Music app: playlist functionality](#wiki-music-app-playlist-functionality)	|
-| [Camera Backup Mobile App](#wiki-camera-backup-mobile-app)			|
-
-
 # Read later app (similar to [Pocket](http://getpocket.com)/[Instapaper](http://instapaper.com))
 
 * **Brief description:** A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This should integrate with the already existing Bookmarks app, or supersede it. Also it should use the same API as the already existing open source [Wallabag](https://github.com/wallabag/wallabag/) – then we can also use their already existing Android app and browser extensions.
