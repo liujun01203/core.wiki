@@ -6,6 +6,14 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Music app: playlist functionality](#wiki-music-app-playlist-functionality)
 * [Camera Backup Mobile App](#wiki-camera-backup-mobile-app)
 
+| Table of contents								|
+|-------------------------------------------------------------------------------|
+| [Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)		|
+| [Reference Management App](#wiki-reference-management-app-similar-to-zotero)	|
+| [ownCloud as backend for web apps](#wiki-owncloud-as-backend-for-web-apps)	|
+| [Music app: playlist functionality](#wiki-music-app-playlist-functionality)	|
+| [Camera Backup Mobile App](#wiki-camera-backup-mobile-app)			|
+
 
 # Read later app (similar to [Pocket](http://getpocket.com)/[Instapaper](http://instapaper.com))
 
