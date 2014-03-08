@@ -1,10 +1,15 @@
 Note: you are welcome to email the mentors of the projects for more information, but please add in cc the full list of mentors and do not send distinct emails to each of them. 
 
+## Coding
 * [Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)
 * [Reference Management App](#wiki-reference-management-app-similar-to-zotero)
 * [ownCloud as backend for web apps](#wiki-owncloud-as-backend-for-web-apps)
 * [Music app: playlist functionality](#wiki-music-app-playlist-functionality)
 * [Camera Backup Mobile App](#wiki-camera-backup-mobile-app)
+
+## Design
+
+## Documentation
 
 # Read later app (similar to [Pocket](http://getpocket.com)/[Instapaper](http://instapaper.com))
 
