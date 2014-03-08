@@ -1,7 +1,5 @@
 # Past Projects
 
-## GSoC 
-
 ### 2013 (openSUSE)
 * [Morris Jobke](http://kabum.github.io/)
   * [Media app replacement - introduce a RESTful API for music.](https://google-melange.appspot.com/gsoc/proposal/review/google/gsoc2013/kabum/9001)
