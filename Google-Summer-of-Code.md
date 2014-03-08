@@ -2,7 +2,7 @@ Check the [offical GSoC](https://www.google-melange.com/gsoc/homepage/google/gso
 
 # 2014 (current)
 
-We are participating under openSUSE's umbrella this year. Check their [GSoC Portal](https://en.opensuse.org/Portal:GSOC) for details on how to apply and other openSUSE projects.
+We are participating under openSUSE's umbrella this year (big thanks to openSUSE!). Check their [GSoC Portal](https://en.opensuse.org/Portal:GSOC) for details on how to apply and other openSUSE projects.
 
 ## Project Ideas
 Here is a list of projects we suggest: 
