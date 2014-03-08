@@ -6,6 +6,7 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [ownCloud as backend for web apps](#wiki-owncloud-as-backend-for-web-apps)
 * [Music app: playlist functionality](#wiki-music-app-playlist-functionality)
 * [Camera Backup Mobile App](#wiki-camera-backup-mobile-app)
+* [Calendar app in angularJS](#wiki-calendar-app-in-angularjs)
 
 ## Design
 
@@ -85,3 +86,19 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 * **Difficulty:** easy
 
 * **Mentors:** [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt)
+
+# Calendar app in angularJS
+
+* **Brief description**: The ownCloud [Calendar app](https://github.com/owncloud/calendar) is one of the most used apps we have.
+
+* **Expected results**: 
+  * rewrite calendar webinterface in angularJS (for events as well as calendars itself)
+  * use JSON REST API
+  * make things like attendees, reminders, timezone, etc. available for editing in the webinterface
+  * better handling of recurring events (make it possible to edit only one of a series of events)
+
+* **Knowledge Prerequisite**: PHP on server side and AngularJS on client side
+
+* **Difficulty:** medium
+
+* **Mentors**: [Georg Ehrke (@georgehrke)](https://github.com/georgehrke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
