@@ -10,6 +10,11 @@ Here is a list of projects we suggest:
 
 However, students are encouraged to come up with their own project ideas and discuss them with potential mentors.
 
+## ownCloud coordinators
+* Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
+* Alessandro Cosentino ([@cosenal](https://github.com/cosenal))
+* Thomas Müller ([@DeepDiver](https://github.com/DeepDiver1975))
+
 # Past Projects
 
 ### 2013 (*under openSUSE*)
