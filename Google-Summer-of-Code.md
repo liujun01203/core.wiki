@@ -1,6 +1,18 @@
+Check the [offical GSoC](https://www.google-melange.com/gsoc/homepage/google/gsoc2014) page for general information such as schedule and requirement to participate in the program.
+
+## 2014 (current)
+
+We are participating under openSUSE's umbrella this year. Check their [GSoC Portal](https://en.opensuse.org/Portal:GSOC) for details on how to apply and other openSUSE projects.
+
+### Project Ideas
+Here is a list of projects we suggest: 
+[Project ideas](Project ideas)
+
+However, students are encouraged to come up with their own project ideas and discuss them with potential mentors.
+
 # Past Projects
 
-### 2013 (openSUSE)
+### 2013 (*under openSUSE*)
 * [Morris Jobke](http://kabum.github.io/)
   * [Media app replacement - introduce a RESTful API for music.](https://google-melange.appspot.com/gsoc/proposal/review/google/gsoc2013/kabum/9001)
   * Mentor: [Jörn Friedrich Dreyer](http://www.butonic.de/)
@@ -8,12 +20,12 @@
   * [Improving the User Interface for the Files and User Management modules in ownCloud.](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/raghunayyar/1)
   * Mentor: [Jan-Christoph Borchardt](http://jancborchardt.net)
 
-### 2012 (KDE)
+### 2012 (*under KDE*)
 * [Alessandro Cosentino](http://algorithmsforthekitchen.com/)
   * [A feed aggregator for ownCloud.](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/cosenal/1)
   * Mentors: Jakob Sack (ownCloud), Frank Osterfeld (KDE)
 
-### 2011 (KDE)
+### 2011 (*under KDE*)
 * [Michael Gapczynski](http://gapinthecloud.com/)
   * [ownCloud Sharing.](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2011/mtgap/3001)
   * Mentor: Robin Appelman
