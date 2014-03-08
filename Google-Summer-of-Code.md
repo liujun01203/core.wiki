@@ -6,7 +6,7 @@ We are participating under openSUSE's umbrella this year (big thanks to openSUSE
 Check their [GSoC Portal](https://en.opensuse.org/Portal:GSOC) for details on how to apply and other openSUSE projects.
 
 ## Project Ideas
-Here is a list of projects we suggest: 
+Here is a list of projects we suggest (GSoC projects are restricted to coding): 
 [**Project ideas**](Project-ideas#wiki-coding)
 
 However, students are encouraged to come up with their own project ideas and discuss them with potential mentors.
