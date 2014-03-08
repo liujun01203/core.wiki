@@ -27,3 +27,8 @@ and #owncloud-testing
 ## General contribution guidelines
 * How to contribute: http://owncloud.org/contribute/
 * Getting started with design: http://owncloud.org/developer/design/
+
+## Sponsor
+[![owncloud inc. logo](https://owncloud.com/wp-content/themes/owncloud/img/logo.png)](https://owncloud.com/)
+
+[ownCloud Inc.](https://owncloud.com/) sponsors two ownCloud interns for the round 8 (May-August 20014) of OPW.
