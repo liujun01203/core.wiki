@@ -1,12 +1,12 @@
 Check the [offical GSoC](https://www.google-melange.com/gsoc/homepage/google/gsoc2014) page for general information such as schedule and requirement to participate in the program.
 
-## 2014 (current)
+# 2014 (current)
 
 We are participating under openSUSE's umbrella this year. Check their [GSoC Portal](https://en.opensuse.org/Portal:GSOC) for details on how to apply and other openSUSE projects.
 
-### Project Ideas
+## Project Ideas
 Here is a list of projects we suggest: 
-[Project ideas](Project ideas)
+[**Project ideas**](Project-ideas#wiki-coding)
 
 However, students are encouraged to come up with their own project ideas and discuss them with potential mentors.
 
