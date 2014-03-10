@@ -102,3 +102,14 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 * **Difficulty:** medium
 
 * **Mentors**: [Georg Ehrke (@georgehrke)](https://github.com/georgehrke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
+
+### Database Migration App/Script ###
+
+* Brief description: People often start with the easiest database backend for ownCloud to evaluate if ownCloud in general fits their needs. Later, when they used ownCloud a bit, it would be good if it was easy to migrate to another database which better scales, for example from SQLite to MySQL/MariaDB. This project is about providing a convenient and secure way to migrate for administrators.
+
+* Expected results: There should be a way to automatically migrate an existing ownCloud database to one of the other database types supported by ownCloud. There should be a suitable way to provide the needed information such as database names, passwords and such. Furthermore, before the program starts to modify anything, it should check that no existing data is deleted. It should do an automatic migration and after that is finished, the database should be verified if everything is fine. It would be nice to migrate from each of the ownCloud database types to each other, but a good start would already be to migrate from SQLite to MySQL and Postgres. In the best case, this is realised as ownCloud app, but a commandline script would also be feasible.
+
+* Knowledge Prerequisite: Databases, a suitable script language or ownCloud App programming.
+
+* Mentors: [Klaas Freitag (@dragotin)](http://github.com/dragotin), others?
+
