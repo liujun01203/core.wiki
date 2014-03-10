@@ -89,7 +89,7 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 
 # Calendar app in angularJS
 
-* **Brief description**: The ownCloud [Calendar app](https://github.com/owncloud/calendar) is one of the most used apps we have.
+* **Brief description**: The ownCloud [Calendar app](https://github.com/owncloud/calendar) is one of the most used apps we have. We need to rewrite the calendar app in angularJS in order to achieve a much better extensibility and maintainability. Combined with the JSON API, it will provide rich and full-featured easy to use interface for our users.
 
 * **Expected results**: 
   * rewrite calendar webinterface in angularJS (for events as well as calendars itself)
