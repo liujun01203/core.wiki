@@ -31,4 +31,4 @@ and #owncloud-testing
 ## Sponsor
 [![owncloud inc. logo](https://owncloud.com/wp-content/themes/owncloud/img/logo.png)](https://owncloud.com/)
 
-[ownCloud Inc.](https://owncloud.com/) sponsors two ownCloud interns for the round 8 (May-August 20014) of OPW.
+[ownCloud Inc.](https://owncloud.com/) sponsors two ownCloud interns for round 8 (May-August 2014) of OPW.
