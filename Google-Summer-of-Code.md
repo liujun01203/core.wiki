@@ -28,7 +28,7 @@ However, students are encouraged to come up with their own project ideas and dis
 
 ### 2012 (*under KDE*)
 * [Alessandro Cosentino](http://algorithmsforthekitchen.com/)
-  * [A feed aggregator for ownCloud.](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2012/cosenal/1)
+  * [A feed aggregator for ownCloud.](http://www.google-melange.com/gsoc/proposal/public/google/gsoc2012/cosenal/5649050225344512)
   * Mentors: Jakob Sack (ownCloud), Frank Osterfeld (KDE)
 
 ### 2011 (*under KDE*)
