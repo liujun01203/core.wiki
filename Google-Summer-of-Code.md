@@ -20,7 +20,7 @@ However, students are encouraged to come up with their own project ideas and dis
 
 ### 2013 (*under openSUSE*)
 * [Morris Jobke](http://kabum.github.io/)
-  * [Media app replacement - introduce a RESTful API for music.](https://google-melange.appspot.com/gsoc/proposal/review/google/gsoc2013/kabum/9001)
+  * [Media app replacement - introduce a RESTful API for music.](https://www.google-melange.com/gsoc/proposal/review/student/google/gsoc2013/kabum/5727390428823552)
   * Mentor: [Jörn Friedrich Dreyer](http://www.butonic.de/)
 * [Raghu Nayyar](http://raghunayyar.com)
   * [Improving the User Interface for the Files and User Management modules in ownCloud.](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/raghunayyar/1)
