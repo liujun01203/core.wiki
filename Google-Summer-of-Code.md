@@ -23,7 +23,7 @@ However, students are encouraged to come up with their own project ideas and dis
   * [Media app replacement - introduce a RESTful API for music.](https://www.google-melange.com/gsoc/proposal/public/google/gsoc2013/kabum/5727390428823552)
   * Mentor: [Jörn Friedrich Dreyer](http://www.butonic.de/)
 * [Raghu Nayyar](http://raghunayyar.com)
-  * [Improving the User Interface for the Files and User Management modules in ownCloud.](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/raghunayyar/1)
+  * [Improving the User Interface for the Files and User Management modules in ownCloud.](http://www.google-melange.com/gsoc/proposal/public/google/gsoc2013/raghunayyar/5747559595245568)
   * Mentor: [Jan-Christoph Borchardt](http://jancborchardt.net)
 
 ### 2012 (*under KDE*)
