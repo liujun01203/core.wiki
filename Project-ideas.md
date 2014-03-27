@@ -33,6 +33,8 @@ One of the most used reference manager is [Zotero](https://www.zotero.org/).
 Whereas it is already possible to keep the files stored by Zotero synced through ownCloud via webDAV, the sync of meta-data requires an Zotero server.
 The ownCloud reference app will help the users to collect, handle and sync metadata of papers that are uploaded to ownCloud storage. For details see [this page](https://www.zotero.org/support/sync) the Zotero and [this discussion](https://mail.kde.org/pipermail/owncloud/2012-April/002838.html) on the ownCloud mailing list.
 
+More practically, this is what the app needs to do: 1) scan ownCloud filesystem (or a selected folder) for PDF files; 2) extract metadata from these files using some PHP library, such as [pdfparser](https://github.com/smalot/pdfparser); 3) allow the user to annotate pdf files and store annotations (the format of which needs to be decided). 
+
 * **Expected results:** The project consists of implementing an ownCloud app to store metadata from research articles and, if time permits, a browser (Firefox/Chrome) plugin that interfaces the app.
 
 * **Future development:** Interfacing this app with other existing reference manager (both desktop and mobile)
