@@ -8,7 +8,7 @@ Below is a list of the functionality offered by Ubuntu One vs ownCloud.
 | ---------------------------------------- |:-------------:
 | provider hosted                          | [your choice of providers](http://owncloud.org/providers/)
 | File syncing clients                     | [desktop and mobile clients](http://owncloud.org/install/)
-| Music                                    | Browser based video player
+| Music                                    | Browser based music player
 | Video                                    | Browser based video player
 | Contacts syncing                         | Contact and calendar apps with syncing
 | Webdav access                            | Webdav access
