@@ -2,10 +2,10 @@
 
 ownCloud faces problems with syncing files between various operating system platforms because each system has specific requirements regarding
 
-1. Case sensitivity versus case preservance versus case insensitivity. Case _sensitivity_ means that the system is able to destinguish between the file named TODO.txt and Todo.txt, for example Linux. On _case preserving_ platforms, both files could be created individually, but if one exists, the other can not be added because the system can not destinguish between these two. This is the default on MacOSX and Windows.
-2. The length of an absolute file name: Even if there is a physical limit of 32k chars, there are also APIs on Windows which support far less path lengths (260 chars).
+1. Case sensitivity versus case preservation versus case insensitivity. Case _sensitivity_ means that a file system is able to distinguish between the file named TODO.txt and Todo.txt, for example most file systems Linux. On _case preserving_ file systems, both files could be created individually, but if one exists, the other can not be added because the system can not distinguish between these two. This is the default on Mac OS X's HFS+ and Windows' NTFS/VFAT.
+2. The length of an absolute file name: Even if there is a physical limit of 32k chars, there are also APIs on Windows which support far less path lengths (255 chars).
 3. The character set which are allowed within a file- or directory name, think Umlauts, symbols and stuff, but also common chars forbidden for file names like the colon.
-4. Other very platform specific problems like the encoding of drive letters on Windows or filenames with a trailing space.
+4. Other very platform specific problems like the encoding of drive letters on Windows or file names with a trailing space.
 
 Solutions:
 
@@ -49,7 +49,7 @@ The process of mapping the Full Name on the Platform Name is very much depending
 Things still to sort out:
 
 * Should we limit the utf8 namespace in Full Names?
-
+* Document or correctly deal with Fringe cases resulting from file systems that differently from the rest of the platform, like HFS+ file systems with case sensitivity enabled or JFS without case sensitivity
 
 ## Interesting Links:
 * [1] http://msdn.microsoft.com/en-us/library/aa365247.aspx
