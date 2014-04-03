@@ -56,3 +56,4 @@ Things still to sort out:
 * [2] http://support.grouplogic.com/?p=1607
 * [3] https://dl.getdropbox.com/u/228121/checkfile.php
 * [4] http://tokyoimage.wordpress.com/2011/06/10/enable-a-windows-fileserver-to-support-linux-filenames-with-invalid-characters/
+* [5] http://wiki.apache.org/subversion/NonNormalizingUnicodeCompositionAwareness
