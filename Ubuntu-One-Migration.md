@@ -14,6 +14,7 @@ Below is a list of the functionality offered by Ubuntu One vs ownCloud.
 | Video                                    | Browser based video player
 | WebDAV access                            | WebDAV access
 | Bookmarks sync                           | [Mozilla Sync app](http://apps.owncloud.com/content/show.php/Mozilla+Sync?content=161793)
+| Notes                                    | [notes app](https://github.com/owncloud/notes) no sync atm
 | More                                     | Please add...
 
 | Not in Ubuntu One
