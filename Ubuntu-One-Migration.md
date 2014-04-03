@@ -10,7 +10,7 @@ Below is a list of the functionality offered by Ubuntu One vs ownCloud.
 | File syncing clients                     | [desktop and mobile clients](http://owncloud.org/install/)
 | Calendar syncing                         | Calendar app with syncing
 | Contacts syncing                         | Contact app with syncing
-| Music                                    | Browser based [music app](http://apps.owncloud.com/content/show.php/Music?content=160485)
+| Music                                    | Browser based [music app](http://apps.owncloud.com/content/show.php/Music?content=160485) with ampache API support
 | Video                                    | Browser based video player
 | WebDAV access                            | WebDAV access
 | Bookmarks sync                           | [Mozilla Sync app](http://apps.owncloud.com/content/show.php/Mozilla+Sync?content=161793)
