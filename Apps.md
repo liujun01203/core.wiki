@@ -9,10 +9,18 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 * **[Contacts](http://github.com/owncloud/contacts)** (CardDAV) works with native Contacts app on iOS. Android needs [CardDAV-Sync](https://play.google.com/store/apps/details?id=org.dmfs.carddav.Sync).
 * **[Calendar](http://github.com/owncloud/calendar)** (CalDAV) works with native Calendar apps on iOS and Firefox OS. Android needs [CalDAV-Sync](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib).
 * **[Tasks](http://github.com/owncloud/tasks)** (CalDAV) works with the native iOS Reminders app. For Android, use [Tasks](https://play.google.com/store/apps/details?id=org.dmfs.tasks).
-* **[Notes](http://github.com/owncloud/notes)** (WebDAV, [API](https://github.com/owncloud/notes/wiki/API-0.2)) is probably compatible with some Notes apps using WebDAV. App for Windows 8 in development.
+* **[Notes](http://github.com/owncloud/notes)** (WebDAV, [API](https://github.com/owncloud/notes/wiki/API-0.2)): [CloudNotes (iOS)](https://itunes.apple.com/app/cloudnotes-owncloud-notes/id813973264). App for Windows 8 in development.
 * **[Maps](http://github.com/owncloud/maps)** (geojson?) will sync with Marble and GNOME Maps. We should talk to OsmAnd as well.
-* **[News](http://github.com/owncloud/news)** ([API](https://github.com/owncloud/news/wiki/API-1.2)) has apps for [Android](https://play.google.com/store/apps/details?id=de.luhmer.owncloudnewsreader), [iOS](https://itunes.apple.com/us/app/iocnews/id683859706) and [BlackBerry](http://appworld.blackberry.com/webstore/content/32767887/) as well as a notification extension for [Chrome](https://chrome.google.com/webstore/detail/owncloud-news-checker/hnmagnmdnfdhabdlicankfbfhcdgbfhe). An app for Windows 8 is in development.
-* **[Bookmarks](http://github.com/owncloud/bookmarks)** (API?) has an app for [Android](https://play.google.com/store/apps/details?id=cz.nethar.owncloudbookmarks) and an extension for [Chrome](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc).
+* **[News](http://github.com/owncloud/news)** ([API](https://github.com/owncloud/news/wiki/API-1.2))
+  * [ownCloud News Reader (Android)](https://play.google.com/store/apps/details?id=de.luhmer.owncloudnewsreader) ([open source](https://github.com/owncloud/news-android-app))
+  * [CloudNews (iOS)](https://itunes.apple.com/app/cloudnews-owncloud-news-reader/id683859706) ([open source](https://github.com/owncloud/news-ios-app))
+  * [own News (BlackBerry)](http://appworld.blackberry.com/webstore/content/32767887/)
+  * [News Checker (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-news-checker/hnmagnmdnfdhabdlicankfbfhcdgbfhe)
+  * [News](https://marketplace.firefox.com/app/owncloudnews) and [FeedMonkey](https://marketplace.firefox.com/app/feedmonkey) for Firefox OS
+  * a Windows 8 app is in development
+* **[Bookmarks](http://github.com/owncloud/bookmarks)** (API?)
+  * [ownCloud Bookmarks (Android)](https://play.google.com/store/apps/details?id=cz.nethar.owncloudbookmarks) – development seems stalled and source not available
+  * [ownCloud Bookmarks (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc) – development seems stalled and source not available
 
 
 Find ownCloud apps fo [iOS](http://uquery.com/search?locale=en&q=ownCloud&commit=Search), [Android](https://play.google.com/store/search?q=ownCloud), [Chrome](https://chrome.google.com/webstore/search/ownCloud), [Firefox OS](https://marketplace.firefox.com/search?q=ownCloud), [Firefox](https://addons.mozilla.org/en-US/firefox/search/?q=ownCloud&appver=&platform=) and [BlackBerry](http://appworld.blackberry.com/webstore/search/owncloud/)
