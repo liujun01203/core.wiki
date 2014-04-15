@@ -44,3 +44,4 @@ We should enable other apps (web and desktop) to sync with ownCloud. It’s best
 * **[Zed](http://zedapp.org/)**: code editor, offline-capable, packaged as [Chrome app](https://chrome.google.com/webstore/detail/zed-code-editor/pfmjnmeipppmcebplngmhfkleiinphhp). Currently possible to open folders from local machine and from Dropbox. Tracked at https://github.com/zedapp/zed/issues/298
 * **[Liferea](http://lzone.de/liferea/)**: feed reader for Linux. Currently syncs with The Old Reader and Tiny Tiny RSS. Tracked at https://github.com/lwindolf/liferea/issues/18
 * **[Nitro](http://nitrotasks.com/)**: tasks app for Ubuntu and Chrome. Currently syncs with Dropbox and Ubuntu One. Tracked at https://github.com/CaffeinatedCode/nitro/issues/62
+* **[Springseed](http://getspringseed.com/)**: notes app for Ubuntu. Currently syncs with Dropbox. Tracked at https://github.com/michealharker/springseed/issues/7
