@@ -17,6 +17,12 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 
 Find ownCloud apps fo [iOS](http://uquery.com/search?locale=en&q=ownCloud&commit=Search), [Android](https://play.google.com/store/search?q=ownCloud), [Chrome](https://chrome.google.com/webstore/search/ownCloud), [Firefox OS](https://marketplace.firefox.com/search?q=ownCloud), [Firefox](https://addons.mozilla.org/en-US/firefox/search/?q=ownCloud&appver=&platform=) and [BlackBerry](http://appworld.blackberry.com/webstore/search/owncloud/)
 
+## Integration efforts
+* We should make ownCloud / any API be accessible cross-origin (use [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)) so other web apps can more easily access it. Like [Dropbox.js](https://www.dropbox.com/developers/datastore/sdks/js). See https://github.com/owncloud/core/wiki/Project-ideas#owncloud-as-backend-for-web-apps
+* Provide a »Save to ownCloud« button. Similar to »Save to Dropbox«: https://www.dropbox.com/developers/dropins/saver
+* Provide a »Choose from ownCloud« function. Similar to »Choose from Dropbox«: https://www.dropbox.com/developers/dropins/chooser/js
+
 ## External apps to integrate with
 * **[Litewrite](http://litewrite.net)**: simple [open source](http://github.com/litewrite/litewrite) writing and notes app. Works offline and mobile. Currently uses [remoteStorage](http://remotestorage.io) for sync. Tracked at https://github.com/litewrite/litewrite/issues/184
+* **[Wallabag](https://wallabag.org)**: read-later project, [open source](https://github.com/wallabag/wallabag/), has apps for Android, browsers. Tracked at https://github.com/wallabag/wallabag/issues/408
 * **[StackEdit](https://stackedit.io/)**: Markdown editor, [open source](https://github.com/benweet/stackedit/), [Chrome app](https://chrome.google.com/webstore/detail/stackedit/iiooodelglhkcpgbajoejffhijaclcdg) used by many. Currently syncs with Dropbox and Google Drive. Tracked at https://github.com/benweet/stackedit/issues/122
