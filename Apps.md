@@ -22,7 +22,8 @@ Find ownCloud apps fo [iOS](http://uquery.com/search?locale=en&q=ownCloud&commit
 * Provide a »Save to ownCloud« button. Similar to »Save to Dropbox«: https://www.dropbox.com/developers/dropins/saver
 * Provide a »Choose from ownCloud« function. Similar to »Choose from Dropbox«: https://www.dropbox.com/developers/dropins/chooser/js
 
-## External apps to integrate with
-* **[Litewrite](http://litewrite.net)**: simple [open source](http://github.com/litewrite/litewrite) writing and notes app. Works offline and mobile. Currently uses [remoteStorage](http://remotestorage.io) for sync. Tracked at https://github.com/litewrite/litewrite/issues/184
-* **[Wallabag](https://wallabag.org)**: read-later project, [open source](https://github.com/wallabag/wallabag/), has apps for Android, browsers. Tracked at https://github.com/wallabag/wallabag/issues/408
-* **[StackEdit](https://stackedit.io/)**: Markdown editor, [open source](https://github.com/benweet/stackedit/), [Chrome app](https://chrome.google.com/webstore/detail/stackedit/iiooodelglhkcpgbajoejffhijaclcdg) used by many. Currently syncs with Dropbox and Google Drive. Tracked at https://github.com/benweet/stackedit/issues/122
+## External apps to integrate with (all open source)
+* **[Litewrite](http://litewrite.net)**: simple writing and notes app. Works offline and mobile. Currently uses [remoteStorage](http://remotestorage.io) for sync. Tracked at https://github.com/litewrite/litewrite/issues/184
+* **[Wallabag](https://wallabag.org)**: read-later project, has apps for Android, browsers. Currently only works with dedicated Wallabag server. Tracked at https://github.com/wallabag/wallabag/issues/408
+* **[StackEdit](https://stackedit.io/)**: Markdown editor, [Chrome app](https://chrome.google.com/webstore/detail/stackedit/iiooodelglhkcpgbajoejffhijaclcdg) used by many. Currently syncs with Dropbox and Google Drive. Tracked at https://github.com/benweet/stackedit/issues/122
+* **[Zed](http://zedapp.org/)**: code editor, offline-capable, packaged as [Chrome app](https://chrome.google.com/webstore/detail/zed-code-editor/pfmjnmeipppmcebplngmhfkleiinphhp). Currently possible to open folders from local machine and from Dropbox. Tracked at https://github.com/zedapp/zed/issues/298
