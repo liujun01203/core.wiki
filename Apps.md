@@ -17,6 +17,8 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 
 Find ownCloud apps fo [iOS](http://uquery.com/search?locale=en&q=ownCloud&commit=Search), [Android](https://play.google.com/store/search?q=ownCloud), [Chrome](https://chrome.google.com/webstore/search/ownCloud), [Firefox OS](https://marketplace.firefox.com/search?q=ownCloud), [Firefox](https://addons.mozilla.org/en-US/firefox/search/?q=ownCloud&appver=&platform=) and [BlackBerry](http://appworld.blackberry.com/webstore/search/owncloud/)
 
+[GNOME](https://www.gnome.org/) offers [ownCloud in their Online Accounts](https://debarshiray.wordpress.com/2013/03/04/gnome-owncloud/). That makes it possible for people to easily sync their Calendar and Contacts, as well as access their Files via WebDAV. More integration like Bookmarks, Music, Documents, Photos etc is possible: https://wiki.gnome.org/ThreePointSeven/Features/Owncloud
+
 ## Integration efforts
 * Better docs for how web app developers can interact with Files using WebDAV than the user manual https://github.com/owncloud/documentation/blob/stable6/user_manual/files/files.rst
 * Share API: https://github.com/owncloud/documentation/blob/stable6/developer_manual/core/ocs-share-api.rst
