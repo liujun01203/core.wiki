@@ -11,7 +11,6 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 * **[Tasks](http://github.com/owncloud/tasks)** (CalDAV) works with the native iOS Reminders app. For Android, use [Tasks](https://play.google.com/store/apps/details?id=org.dmfs.tasks).
 * **[Notes](http://github.com/owncloud/notes)** (WebDAV, [API](https://github.com/owncloud/notes/wiki/API-0.2)): [CloudNotes (iOS)](https://itunes.apple.com/app/cloudnotes-owncloud-notes/id813973264). App for Windows 8 in development.
 * **[Maps](http://github.com/owncloud/maps)** (geojson?) will sync with Marble and GNOME Maps. We should talk to OsmAnd as well.
-
 * **[News](http://github.com/owncloud/news)** ([API](https://github.com/owncloud/news/wiki/API-1.2))
   * [ownCloud News Reader (Android)](https://play.google.com/store/apps/details?id=de.luhmer.owncloudnewsreader), [open source](https://github.com/owncloud/news-android-app)
   * [CloudNews (iOS)](https://itunes.apple.com/app/cloudnews-owncloud-news-reader/id683859706), [open source](https://github.com/owncloud/news-ios-app)
@@ -21,7 +20,6 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [News](https://marketplace.firefox.com/app/owncloudnews), [open source](https://github.com/owncloud/news-mobile) and [FeedMonkey](https://marketplace.firefox.com/app/feedmonkey), [open source](https://github.com/jeena/feedmonkey) for Firefox OS
   * a Windows 8 app is in development
   * no desktop apps yet, discussion at https://github.com/owncloud/news/issues/509
-
 * **[Bookmarks](http://github.com/owncloud/bookmarks)** (API?)
   * [ownCloud Bookmarks (Android)](https://play.google.com/store/apps/details?id=cz.nethar.owncloudbookmarks) – development seems stalled and source not available
   * [ownCloud Bookmarks (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc) – development seems stalled and source not available
