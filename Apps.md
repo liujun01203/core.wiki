@@ -47,3 +47,4 @@ We should enable other apps (web and desktop) to sync with ownCloud. It’s best
 * **[Liferea](http://lzone.de/liferea/)**: feed reader for Linux. Currently syncs with The Old Reader and Tiny Tiny RSS. Tracked at https://github.com/lwindolf/liferea/issues/18
 * **[Nitro](http://nitrotasks.com/)**: tasks app for Ubuntu and Chrome. Currently syncs with Dropbox and Ubuntu One. Tracked at https://github.com/CaffeinatedCode/nitro/issues/62
 * **[Springseed](http://getspringseed.com/)**: notes app for Ubuntu. Currently syncs with Dropbox. Tracked at https://github.com/michealharker/springseed/issues/7
+* **[Tagspaces](http://www.tagspaces.org/)**: file manager with tagging support. Currently usable with local files. Tracked at https://github.com/uggrock/tagspaces/issues/52
