@@ -1,16 +1,37 @@
 One of the great things about ownCloud is that it’s cross-platform, and more and more apps support it. Much of this is achieved through being open source and using open standards or defining open APIs.
 
 
-* **[Files](http://github.com/owncloud/core)** (WebDAV) has native apps for [iOS](https://itunes.apple.com/us/app/owncloud/id543672169), [Android](https://play.google.com/store/apps/details?id=com.owncloud.android) and [desktop](http://owncloud.org/sync-clients/).
-* **[Pictures](http://github.com/owncloud/apps)** (WebDAV) can be accessed through the Files clients as well.
-* **[Music](http://github.com/owncloud/music)** (WebDAV, Shiva, Ampache) can be accessed through the Files clients as well.
-* **[Videos](http://github.com/owncloud/apps)** (WebDAV) can be accessed through the Files clients as well.
-* **[Mail](http://github.com/owncloud/mail)** (IMAP) is only a client itself, we plan to integrate [Mailpile](http://mailpile.is) instead.
-* **[Contacts](http://github.com/owncloud/contacts)** (CardDAV) works with native Contacts app on iOS. Android needs [CardDAV-Sync](https://play.google.com/store/apps/details?id=org.dmfs.carddav.Sync).
-* **[Calendar](http://github.com/owncloud/calendar)** (CalDAV) works with native Calendar apps on iOS and Firefox OS. Android needs [CalDAV-Sync](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib).
-* **[Tasks](http://github.com/owncloud/tasks)** (CalDAV) works with the native iOS Reminders app. For Android, use [Tasks](https://play.google.com/store/apps/details?id=org.dmfs.tasks).
-* **[Notes](http://github.com/owncloud/notes)** (WebDAV, [API](https://github.com/owncloud/notes/wiki/API-0.2)): [CloudNotes (iOS)](https://itunes.apple.com/app/cloudnotes-owncloud-notes/id813973264). App for Windows 8 in development.
-* **[Maps](http://github.com/owncloud/maps)** (geojson?) will sync with Marble and GNOME Maps. We should talk to OsmAnd as well.
+* **[Files](http://github.com/owncloud/core)** (WebDAV)
+  * [ownCloud iOS app](https://itunes.apple.com/us/app/owncloud/id543672169)
+  * [ownCloud Android app](https://play.google.com/store/apps/details?id=com.owncloud.android)
+  * [ownCloud desktop client](http://owncloud.org/sync-clients/)
+* **[Pictures](http://github.com/owncloud/apps)** (WebDAV)
+  * can be accessed through the Files clients as well
+* **[Music](http://github.com/owncloud/music)** (WebDAV, Shiva, Ampache)
+  * can be accessed through the Files clients as well
+  * Ampache apps
+* **[Videos](http://github.com/owncloud/apps)** (WebDAV)
+  * can be accessed through the Files clients as well
+* **[Mail](http://github.com/owncloud/mail)** (IMAP)
+  * is only a client itself
+  * we plan to also integrate [Mailpile](http://mailpile.is)
+* **[Contacts](http://github.com/owncloud/contacts)** (CardDAV)
+  * works with native Contacts app on iOS
+  * [CardDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.carddav.Sync)
+  * Davdroid (Android)
+* **[Calendar](http://github.com/owncloud/calendar)** (CalDAV)
+  * works with native Calendar apps on iOS and Firefox OS
+  * [CalDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib)
+  * Davdroid (Android)
+* **[Tasks](http://github.com/owncloud/tasks)** (CalDAV)
+  * works with the native iOS Reminders app
+  * [Tasks (Android)](https://play.google.com/store/apps/details?id=org.dmfs.tasks)
+* **[Notes](http://github.com/owncloud/notes)** (WebDAV, [API](https://github.com/owncloud/notes/wiki/API-0.2))
+  * [CloudNotes (iOS)](https://itunes.apple.com/app/cloudnotes-owncloud-notes/id813973264)
+  * App for Windows 8 in development.
+* **[Maps](http://github.com/owncloud/maps)** (geojson?)
+  * sync favorites, history
+  * talk to GNOME Maps, Marble, OsmAnd
 * **[News](http://github.com/owncloud/news)** ([API](https://github.com/owncloud/news/wiki/API-1.2))
   * [ownCloud News Reader (Android)](https://play.google.com/store/apps/details?id=de.luhmer.owncloudnewsreader), [open source](https://github.com/owncloud/news-android-app)
   * [CloudNews (iOS)](https://itunes.apple.com/app/cloudnews-owncloud-news-reader/id683859706), [open source](https://github.com/owncloud/news-ios-app)
@@ -25,16 +46,16 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [ownCloud Bookmarks (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc) – development seems stalled and source not available
 
 
-Find ownCloud apps fo [iOS](http://uquery.com/search?locale=en&q=ownCloud&commit=Search), [Android](https://play.google.com/store/search?q=ownCloud), [Chrome](https://chrome.google.com/webstore/search/ownCloud), [Firefox OS](https://marketplace.firefox.com/search?q=ownCloud), [Firefox](https://addons.mozilla.org/en-US/firefox/search/?q=ownCloud&appver=&platform=) and [BlackBerry](http://appworld.blackberry.com/webstore/search/owncloud/)
+Find ownCloud apps for [iOS](http://uquery.com/search?locale=en&q=ownCloud&commit=Search), [Android](https://play.google.com/store/search?q=ownCloud), [Chrome](https://chrome.google.com/webstore/search/ownCloud), [Firefox OS](https://marketplace.firefox.com/search?q=ownCloud), [Firefox](https://addons.mozilla.org/en-US/firefox/search/?q=ownCloud&appver=&platform=) and [BlackBerry](http://appworld.blackberry.com/webstore/search/owncloud/)
 
 [GNOME](https://www.gnome.org/) offers [ownCloud in their Online Accounts](https://debarshiray.wordpress.com/2013/03/04/gnome-owncloud/). That makes it possible for people to easily sync their Calendar and Contacts, as well as access their Files via WebDAV. More integration like Bookmarks, Music, Documents, Photos etc is possible: https://wiki.gnome.org/ThreePointSeven/Features/Owncloud
 
 ## Integration efforts
-* Better docs for how web app developers can interact with Files using WebDAV than the user manual https://github.com/owncloud/documentation/blob/stable6/user_manual/files/files.rst
-* Share API: https://github.com/owncloud/documentation/blob/stable6/developer_manual/core/ocs-share-api.rst
-* We should make ownCloud / any API be accessible cross-origin (use [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)) so other web apps can more easily access it. Like [Dropbox.js](https://www.dropbox.com/developers/datastore/sdks/js). See https://github.com/owncloud/core/wiki/Project-ideas#owncloud-as-backend-for-web-apps
-* Provide a »Save to ownCloud« button. Similar to »[Save to Dropbox](https://www.dropbox.com/developers/dropins/saver)«
-* Provide a »Choose from ownCloud« function. Similar to »[Choose from Dropbox](https://www.dropbox.com/developers/dropins/chooser/js)«
+* **Better docs** for how web app developers can interact with Files using WebDAV than the user manual https://github.com/owncloud/documentation/blob/stable6/user_manual/files/files.rst
+* **Share API**: https://github.com/owncloud/documentation/blob/stable6/developer_manual/core/ocs-share-api.rst
+* **Make ownCloud be accessible cross-origin** (use [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)) so other web apps can more easily access it. Like [Dropbox.js](https://www.dropbox.com/developers/datastore/sdks/js). See https://github.com/owncloud/core/wiki/Project-ideas#owncloud-as-backend-for-web-apps
+* **Provide a »Save to ownCloud« button.** Similar to »[Save to Dropbox](https://www.dropbox.com/developers/dropins/saver)«
+* **Provide a »Choose from ownCloud« function.** Similar to »[Choose from Dropbox](https://www.dropbox.com/developers/dropins/chooser/js)«
 
 ## External apps to integrate with
 
