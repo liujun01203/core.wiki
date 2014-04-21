@@ -7,7 +7,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [ownCloud desktop client](http://owncloud.org/sync-clients/)
 * **[Pictures](http://github.com/owncloud/apps)** (WebDAV)
   * can be accessed through the Files clients as well
-* **[Music](http://github.com/owncloud/music)** (WebDAV, Shiva, Ampache)
+* **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
   * can be accessed through the Files clients as well
   * Ampache apps
 * **[Videos](http://github.com/owncloud/apps)** (WebDAV)
