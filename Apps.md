@@ -30,6 +30,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * Notes are stored in the »Notes« subfolder, so you can simply use the sync apps to access and edit them on mobile and desktop
   * [CloudNotes (OS X)](http://peterandlinda.com/cloudnotes/), [open source](https://github.com/owncloud/notes-OSX-App)
   * [CloudNotes (iOS)](https://itunes.apple.com/app/cloudnotes-owncloud-notes/id813973264), [open source](https://github.com/owncloud/notes-iOS-App)
+  * [Notes/Bijiben (GNOME)](https://wiki.gnome.org/Apps/Bijiben), [does not work offline yet](http://worldofgnome.org/bijiben-3-11-5-and-owncloud/)
   * [Sticky Notes View (GNOME)](https://extensions.gnome.org/extension/568/notes/)
   * App for Windows 8 in development.
 * **[Maps](http://github.com/owncloud/maps)** (geojson?)
