@@ -22,7 +22,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 * **[Calendar](http://github.com/owncloud/calendar)** (CalDAV)
   * works with native Calendar apps on iOS and Firefox OS
   * [CalDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib)
-  * Davdroid (Android)
+  * [Davdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid)
 * **[Tasks](http://github.com/owncloud/tasks)** (CalDAV)
   * works with the native iOS Reminders app
   * [Tasks (Android)](https://play.google.com/store/apps/details?id=org.dmfs.tasks)
