@@ -18,7 +18,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 * **[Contacts](http://github.com/owncloud/contacts)** (CardDAV)
   * works with native Contacts app on iOS
   * [CardDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.carddav.Sync)
-  * Davdroid (Android)
+  * [Davdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid)
 * **[Calendar](http://github.com/owncloud/calendar)** (CalDAV)
   * works with native Calendar apps on iOS and Firefox OS
   * [CalDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib)
