@@ -5,6 +5,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [ownCloud iOS app](https://itunes.apple.com/us/app/owncloud/id543672169)
   * [ownCloud Android app](https://play.google.com/store/apps/details?id=com.owncloud.android)
   * [ownCloud desktop client](http://owncloud.org/sync-clients/)
+  * [ShiftEdit](https://shiftedit.net/) (proprietary) is an online IDE which can connect to your files via WebDAV
 * **[Pictures](http://github.com/owncloud/apps)** (WebDAV)
   * can be accessed through the Files clients as well
 * **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
