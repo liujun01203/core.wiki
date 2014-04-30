@@ -5,12 +5,11 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [ownCloud iOS app](https://itunes.apple.com/us/app/owncloud/id543672169)
   * [ownCloud Android app](https://play.google.com/store/apps/details?id=com.owncloud.android)
   * [ownCloud desktop client](http://owncloud.org/sync-clients/)
-  * [ShiftEdit](https://shiftedit.net/) (proprietary) is an online IDE which can connect to your files via WebDAV
 * **[Pictures](http://github.com/owncloud/apps)** (WebDAV)
   * can be accessed through the Files clients as well
 * **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
   * can be accessed through the Files clients as well
-  * Ampache apps
+  * or using Ampache apps
 * **[Videos](http://github.com/owncloud/apps)** (WebDAV)
   * can be accessed through the Files clients as well
 * **[Mail](http://github.com/owncloud/mail)** (IMAP)
@@ -19,18 +18,19 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 * **[Contacts](http://github.com/owncloud/contacts)** (CardDAV)
   * works with native Contacts app on iOS
   * [CardDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.carddav.Sync)
-  * [Davdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid)
+  * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://github.com/rfc2822/davdroid)
 * **[Calendar](http://github.com/owncloud/calendar)** (CalDAV)
   * works with native Calendar apps on iOS and Firefox OS
   * [CalDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib)
-  * [Davdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid)
+  * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://github.com/rfc2822/davdroid)
 * **[Tasks](http://github.com/owncloud/tasks)** (CalDAV)
   * works with the native iOS Reminders app
-  * [Tasks (Android)](https://play.google.com/store/apps/details?id=org.dmfs.tasks)
+  * [Tasks (Android)](https://play.google.com/store/apps/details?id=org.dmfs.tasks) (works with CalDAV-Sync)
 * **[Notes](http://github.com/owncloud/notes)** (WebDAV, [API](https://github.com/owncloud/notes/wiki/API-0.2))
   * Notes are stored in the »Notes« subfolder, so you can simply use the sync apps to access and edit them on mobile and desktop
   * [CloudNotes (OS X)](http://peterandlinda.com/cloudnotes/), [open source](https://github.com/owncloud/notes-OSX-App)
   * [CloudNotes (iOS)](https://itunes.apple.com/app/cloudnotes-owncloud-notes/id813973264), [open source](https://github.com/owncloud/notes-iOS-App)
+  * [Denkzettel (Android)](https://play.google.com/store/apps/details?id=com.silli.notizen)
   * [Notes/Bijiben (GNOME)](https://wiki.gnome.org/Apps/Bijiben), [does not work offline yet](http://worldofgnome.org/bijiben-3-11-5-and-owncloud/)
   * [Sticky Notes View (GNOME)](https://extensions.gnome.org/extension/568/notes/)
   * App for Windows 8 in development.
@@ -49,6 +49,9 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 * **[Bookmarks](http://github.com/owncloud/bookmarks)** (API?)
   * [ownCloud Bookmarks (Android)](https://play.google.com/store/apps/details?id=cz.nethar.owncloudbookmarks) – development seems stalled and source not available
   * [ownCloud Bookmarks (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc) – development seems stalled and source not available
+* **Other**
+  * [ShiftEdit](https://shiftedit.net/) (proprietary) is an online IDE which can connect to your files via WebDAV
+  * [AWD (Android)](https://play.google.com/store/apps/details?id=org.kidinov.awd) (proprietary) is an Android IDE which can also connect to your files via WebDAV
 
 
 Find ownCloud apps for [iOS](http://uquery.com/search?locale=en&q=ownCloud&commit=Search), [Android](https://play.google.com/store/search?q=ownCloud), [Chrome](https://chrome.google.com/webstore/search/ownCloud), [Firefox OS](https://marketplace.firefox.com/search?q=ownCloud), [Firefox](https://addons.mozilla.org/en-US/firefox/search/?q=ownCloud&appver=&platform=) and [BlackBerry](http://appworld.blackberry.com/webstore/search/owncloud/)
