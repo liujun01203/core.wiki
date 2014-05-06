@@ -50,6 +50,7 @@ Things still to sort out:
 
 * Should we limit the utf8 namespace in Full Names?
 * Document or correctly deal with Fringe cases resulting from file systems that differently from the rest of the platform, like HFS+ file systems with case sensitivity enabled or JFS without case sensitivity
+* PHP has a hard limit on path length as defined by the constant PHP_MAXPATHLEN which depends on the operating system (Windows 260 characters, Unix: as specified in the c-runtime - on Linux this is PATH_MAX in limits.h being 4096 on my Debian)
 
 ## Interesting Links:
 * [1] http://msdn.microsoft.com/en-us/library/aa365247.aspx
