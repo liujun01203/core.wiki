@@ -79,3 +79,4 @@ We should enable other apps (web and desktop) to sync with ownCloud. It’s best
 * **[Tagspaces](http://www.tagspaces.org/)**: file manager with tagging support. Currently usable with local files. Tracked at https://github.com/uggrock/tagspaces/issues/52
 * **[MindMup](http://www.mindmup.com/)**: mind mapping app. Currently syncs with MindMup storage or Google Drive. You can [vote for ownCloud sync](https://mindmup.uservoice.com/forums/200447-what-should-we-focus-on-next/suggestions/4288847-i-d-like-to-store-my-mindmaps-in-owncloud).
 * **[Jolicloud (proprietary)](http://www.jolicloud.com/)**: integrating all cloud services into one platform. They did support Ubuntu One. Asked them via Twitter https://twitter.com/ownClouders/status/464065448535789568
+* **[CatchApp/Hojoki (proprietary)](https://getcatchapp.com/hojoki/)**: not asked yet
