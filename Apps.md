@@ -17,15 +17,18 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * we plan to also integrate [Mailpile](http://mailpile.is)
 * **[Contacts](http://github.com/owncloud/contacts)** (CardDAV)
   * works with native Contacts app on iOS
-  * [CardDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.carddav.Sync)
+  * [CardDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.carddav.Sync), proprietary
   * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://github.com/rfc2822/davdroid)
+  * [SurGATE Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
 * **[Calendar](http://github.com/owncloud/calendar)** (CalDAV)
   * works with native Calendar apps on iOS and Firefox OS
-  * [CalDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib)
+  * [CalDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib), proprietary
   * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://github.com/rfc2822/davdroid)
+  * [SurGATE Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
 * **[Tasks](http://github.com/owncloud/tasks)** (CalDAV)
   * works with the native iOS Reminders app
   * [Tasks (Android)](https://play.google.com/store/apps/details?id=org.dmfs.tasks) (works with CalDAV-Sync)
+  * [SurGATE Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
 * **[Notes](http://github.com/owncloud/notes)** (WebDAV, [API](https://github.com/owncloud/notes/wiki/API-0.2))
   * Notes are stored in the »Notes« subfolder, so you can simply use the sync apps to access and edit them on mobile and desktop
   * [CloudNotes (OS X)](http://peterandlinda.com/cloudnotes/), [open source](https://github.com/owncloud/notes-OSX-App)
