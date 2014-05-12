@@ -44,7 +44,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [own News (BlackBerry)](http://appworld.blackberry.com/webstore/content/32767887/)
   * [ocNews (Sailfish OS)](http://www.buschmann23.de/entwicklung/anwendungen/ocnews/), [open source](https://github.com/Buschtrommel/ocNews)
   * [MyWebRSS (Firefox OS)](https://marketplace.firefox.com/app/mywebrss), [open source](https://github.com/ybulach/MyWebRSS), also works as [web app](http://html5.mywebrss.net/)
-  * [News (Firefox OS](https://marketplace.firefox.com/app/owncloudnews), [open source](https://github.com/owncloud/news-mobile)
+  * [News (Firefox OS)](https://marketplace.firefox.com/app/owncloudnews), [open source](https://github.com/owncloud/news-mobile)
   * [FeedMonkey (Firefox OS)](https://marketplace.firefox.com/app/feedmonkey), [open source](https://github.com/jeena/feedmonkey)
   * a Windows 8 app is in development
   * no desktop apps yet, discussion at https://github.com/owncloud/news/issues/509
