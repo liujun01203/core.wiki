@@ -8,8 +8,8 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 * **[Pictures](http://github.com/owncloud/apps)** (WebDAV)
   * can be accessed through the Files clients as well
 * **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
-  * can be accessed through the Files clients as well
-  * or using Ampache apps
+  * can be accessed through the Files clients as well, or using Ampache apps
+  * [Just Player (Android)](https://play.google.com/store/apps/details?id=jp.co.kayo.android.localplayer) ([open source](https://bitbucket.org/yokmama/just-player/wiki/Home)) is a music player which has an Ampache extension to connect to ownCloud
 * **[Videos](http://github.com/owncloud/apps)** (WebDAV)
   * can be accessed through the Files clients as well
 * **[Mail](http://github.com/owncloud/mail)** (IMAP)
@@ -55,6 +55,9 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [ownCloud Bookmarks (Android)](https://play.google.com/store/apps/details?id=cz.nethar.owncloudbookmarks) – development seems stalled and source not available
   * [ownCloud Bookmarks (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc) – development seems stalled and source not available
 * **Other**
+  * [Calibre Cloud (Android)](https://play.google.com/store/apps/details?id=com.intrepidlogic.calibrecloud) can sync your Calibre ebook library with ownCloud
+  * [File Explorer (Android)](https://play.google.com/store/apps/details?id=nextapp.fx) (proprietary) is a file manager for multiple cloud services
+  * [Cloudii (Android)](https://play.google.com/store/apps/details?id=com.getcloudii.android) (proprietary) is also a file manager for multiple cloud services
   * [ShiftEdit](https://shiftedit.net/) (proprietary) is an online IDE which can connect to your files via WebDAV
   * [AWD (Android)](https://play.google.com/store/apps/details?id=org.kidinov.awd) (proprietary) is an Android IDE which can also connect to your files via WebDAV
 
@@ -83,5 +86,6 @@ We should enable other apps (web and desktop) to sync with ownCloud. It’s best
 * **[Springseed](http://getspringseed.com/)**: notes app for Ubuntu. Currently syncs with Dropbox. Tracked at https://github.com/michealharker/springseed/issues/7
 * **[Tagspaces](http://www.tagspaces.org/)**: file manager with tagging support. Currently usable with local files. Tracked at https://github.com/uggrock/tagspaces/issues/52
 * **[MindMup](http://www.mindmup.com/)**: mind mapping app. Currently syncs with MindMup storage or Google Drive. You can [vote for ownCloud sync](https://mindmup.uservoice.com/forums/200447-what-should-we-focus-on-next/suggestions/4288847-i-d-like-to-store-my-mindmaps-in-owncloud).
+* **[Open Explorer (Android)](https://play.google.com/store/apps/details?id=org.brandroid.openmanager)**: [open source](https://github.com/BrandroidTools/OpenExplorer), a multi-cloud file manager. Tracked at https://github.com/BrandroidTools/OpenExplorer/issues/113
 * **[Jolicloud (proprietary)](http://www.jolicloud.com/)**: integrating all cloud services into one platform. They did support Ubuntu One. Asked them via Twitter https://twitter.com/ownClouders/status/464065448535789568
 * **[CatchApp/Hojoki (proprietary)](https://getcatchapp.com/hojoki/)**: not asked yet
