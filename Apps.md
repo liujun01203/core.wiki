@@ -72,7 +72,7 @@ Find ownCloud apps for [iOS](http://uquery.com/search?locale=en&q=ownCloud&commi
 [GNOME](https://www.gnome.org/) offers [ownCloud in their Online Accounts](https://debarshiray.wordpress.com/2013/03/04/gnome-owncloud/). That makes it possible for people to easily sync their Calendar and Contacts, as well as access their Files via WebDAV. More integration like Bookmarks, Music, Documents, Photos etc is possible: https://wiki.gnome.org/ThreePointSeven/Features/Owncloud
 
 ## Integration efforts
-* **Better docs** for how web app developers can interact with Files using WebDAV than the user manual https://github.com/owncloud/documentation/blob/stable6/user_manual/files/files.rst
+* **Better docs** for how web app developers can interact with Files using WebDAV than the user manual https://github.com/owncloud/documentation/blob/stable6/user_manual/files/files.rst – there is a [JS WebDAV library](https://github.com/sara-nl/js-webdav-client) for example
 * **Share API**: https://github.com/owncloud/documentation/blob/stable6/developer_manual/core/ocs-share-api.rst
 * **Make ownCloud be accessible cross-origin** (use [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)) so other web apps can more easily access it. Like [Dropbox.js](https://www.dropbox.com/developers/datastore/sdks/js). See https://github.com/owncloud/core/wiki/Project-ideas#owncloud-as-backend-for-web-apps
 * **Provide a »Save to ownCloud« button.** Similar to »[Save to Dropbox](https://www.dropbox.com/developers/dropins/saver)«
