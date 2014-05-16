@@ -9,7 +9,7 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * ownCloud Documents get annotation and MS Word support
 * Syncing speed improvements
 * Server to server sharing
-* Improved Activity app layout
+* Improved activity app including a new design
 * Send activity notification emails
 * Support for SWIFT based object stored as primary storage
 
