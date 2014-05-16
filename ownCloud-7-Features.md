@@ -3,15 +3,16 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 ### Main Features
 * Improved user-interface including a new sidebar
 * Files list supports sorting and infinite scrolling
-* Removal of the "Shared" Folder
+* Removal of the "Shared" Folder – shares can now be moved anywhere
 * Better Display of sharing information including new sharing overview pages
-* New user-management interface
+* New user-management interface with better group management
 * ownCloud Documents get annotation and MS Word support
 * Syncing speed improvements
-* Server to server sharing
+* First version of server to server sharing
 * Improved activity app including a new design
 * Send activity notification emails
 * Support for SWIFT based object stored as primary storage
+* Responsive design to work better on tablets and smartphones
 
 ### Minor Features
 * Password strength indicator
@@ -21,7 +22,6 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * Force users to set a sharing password
 * LDAP improvements
 * Antivirus app offers more options if a virus is detected
-* The user interface is mobile optimized and support smaller form-factors
 * New web hooks system
 * Overlay icon API for clients
 * A migration script can migrate between different databases
