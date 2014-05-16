@@ -14,15 +14,15 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * Support for SWIFT based object stored as primary storage
 
 ### Minor Features
-* Password Strength indicator
-* Enable/Disable sharing by group
+* Password strength indicator
+* enable/disable sharing by group
 * enable apps by group 
 * Default share expire
 * Force users to set a sharing password
 * LDAP improvements
 * Antivirus app offers more options if a virus is detected
 * The user interface is mobile optimized and support smaller form-factors
-* New web hooks support
+* New web hooks system
 * Overlay icon API for clients
 * A migration script can migrate between different databases
 * Improved ownCloud upgrade process
