@@ -5,11 +5,12 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [ownCloud iOS app](https://itunes.apple.com/us/app/owncloud/id543672169)
   * [ownCloud Android app](https://play.google.com/store/apps/details?id=com.owncloud.android)
   * [ownCloud desktop client](http://owncloud.org/sync-clients/)
+  * [pyOwnCloud](https://github.com/csawyerYumaed/pyOwnCloud) for the command line
 * **[Pictures](http://github.com/owncloud/apps)** (WebDAV)
   * can be accessed through the Files clients as well
 * **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
   * can be accessed through the Files clients as well, or using Ampache apps
-  * [Tomahawk (desktop)](http://www.tomahawk-player.org/) ([open source](https://github.com/tomahawk-player) has resolvers for Ampache/ownCloud
+  * [Tomahawk (desktop)](http://www.tomahawk-player.org/) ([open source](https://github.com/tomahawk-player)) has resolvers for Ampache/ownCloud
   * [Just Player (Android)](https://play.google.com/store/apps/details?id=jp.co.kayo.android.localplayer) ([open source](https://bitbucket.org/yokmama/just-player/wiki/Home)) is a music player which has an Ampache extension to connect to ownCloud
 * **[Videos](http://github.com/owncloud/apps)** (WebDAV)
   * can be accessed through the Files clients as well
@@ -18,11 +19,13 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * we plan to also integrate [Mailpile](http://mailpile.is)
 * **[Contacts](http://github.com/owncloud/contacts)** (CardDAV)
   * works with native Contacts app on iOS
+  * Thunderbird needs [SoGo connector](http://www.sogo.nu/english/downloads/frontends.html), follow the [manual](http://doc.owncloud.org/server/6.0/user_manual/pim/sync_thunderbird.html)
   * [CardDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.carddav.Sync), proprietary
   * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://github.com/rfc2822/davdroid)
   * [Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
 * **[Calendar](http://github.com/owncloud/calendar)** (CalDAV)
-  * works with native Calendar apps on iOS and Firefox OS
+  * works with native Calendar apps on iOS, Firefox OS and GNOME
+  * Thunderbird needs the [Lightning calendar addon](https://addons.mozilla.org/en-US/thunderbird/addon/lightning/)
   * [CalDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib), proprietary
   * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://github.com/rfc2822/davdroid)
   * [Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
@@ -56,6 +59,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [ownCloud Bookmarks (Android)](https://play.google.com/store/apps/details?id=cz.nethar.owncloudbookmarks) – development seems stalled and source not available
   * [ownCloud Bookmarks (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc) – development seems stalled and source not available
 * **Other**
+  * [Folder Sync (Android)](https://portknox.net/en/tutorials/use-the-android-app-foldersync-with-owncloud) can keep complete folders in sync
   * [Calibre Cloud (Android)](https://play.google.com/store/apps/details?id=com.intrepidlogic.calibrecloud) can sync your Calibre ebook library with ownCloud
   * [File Explorer (Android)](https://play.google.com/store/apps/details?id=nextapp.fx) (proprietary) is a file manager for multiple cloud services
   * [Cloudii (Android)](https://play.google.com/store/apps/details?id=com.getcloudii.android) (proprietary) is also a file manager for multiple cloud services
@@ -88,5 +92,13 @@ We should enable other apps (web and desktop) to sync with ownCloud. It’s best
 * **[Tagspaces](http://www.tagspaces.org/)**: file manager with tagging support. Currently usable with local files. Tracked at https://github.com/uggrock/tagspaces/issues/52
 * **[MindMup](http://www.mindmup.com/)**: mind mapping app. Currently syncs with MindMup storage or Google Drive. You can [vote for ownCloud sync](https://mindmup.uservoice.com/forums/200447-what-should-we-focus-on-next/suggestions/4288847-i-d-like-to-store-my-mindmaps-in-owncloud).
 * **[Open Explorer (Android)](https://play.google.com/store/apps/details?id=org.brandroid.openmanager)**: [open source](https://github.com/BrandroidTools/OpenExplorer), a multi-cloud file manager. Tracked at https://github.com/BrandroidTools/OpenExplorer/issues/113
-* **[Jolicloud (proprietary)](http://www.jolicloud.com/)**: integrating all cloud services into one platform. They did support Ubuntu One. Asked them via Twitter https://twitter.com/ownClouders/status/464065448535789568
-* **[CatchApp/Hojoki (proprietary)](https://getcatchapp.com/hojoki/)**: not asked yet
+* **[Firetext (Firefox OS)](https://marketplace.firefox.com/app/firetext)**: [open source](https://github.com/codexa/firetext) word processor. Tracked at https://github.com/codexa/firetext/issues/169
+
+### Proprietary apps
+
+While we love and prefer open source, it’s also important to connect to the existing apps people use. That enables them to use a cool app while still being in control of their data:
+
+* **[Jolicloud](http://www.jolicloud.com/)**: integrating all cloud services into one platform. They did support Ubuntu One. Asked them via Twitter https://twitter.com/ownClouders/status/464065448535789568
+* **[CatchApp/Hojoki](https://getcatchapp.com/hojoki/)**: not asked yet
+* **[Writer](https://writer.bighugelabs.com/help/support)**: not asked yet
+* **[Writebox](http://www.writeboxapps.com/)**: not asked yet
