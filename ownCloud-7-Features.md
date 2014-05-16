@@ -1,0 +1,45 @@
+This collects all the new features of ownCloud 7. This will be used for the release announcement.
+
+### Main Features
+* Improved user-interface including a new sidebar
+* Files list supports sorting and infinite scrolling
+* Removal of the "Shared" Folder
+* Better Display of sharing information
+* Sharing overview pages
+* New user-management
+* ownCloud Documents get annotation and MS Word support
+* Syncing speed improvements
+* Server to server sharing
+* Improved Activity app layout
+* Send activity notification emails
+
+### Minor Features
+* Password Strength indicator
+* Enable/Disable sharing by group
+* enable apps by group 
+* Default share expire
+* Force users to set a sharing password
+* LDAP improvements
+* Antivirus app offers more options if a virus is detected
+* The user interface is mobile optimized and support smaller form-factors
+* New web hooks support
+* Overlay icon API for clients
+* A migration script can migrate between different databases
+* Improved ownCloud upgrade process
+* Improved apps management
+* Mailserver configuration wizard
+* Email template editor
+
+
+And many more
+
+
+### Schedule
+* June 6th Feature freeze. All new features has to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
+* June 9th Release ownCloud 7 alpha 1
+* June 16th Release ownCloud 7 beta 1 Only important bugfixes are allowed from now on.
+* June 23th Release ownCloud 7 beta 2 
+* June 30th Release ownCloud 7 RC 1 Only showstopper bugfixes are allowed from now on. 
+* July 7th Release ownCloud 7 RC 2
+* July 14th Final packages
+* July 16th Announcement and public availability
