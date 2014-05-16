@@ -9,6 +9,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * can be accessed through the Files clients as well
 * **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
   * can be accessed through the Files clients as well, or using Ampache apps
+  * [Tomahawk (desktop)](http://www.tomahawk-player.org/) ([open source](https://github.com/tomahawk-player) has resolvers for Ampache/ownCloud
   * [Just Player (Android)](https://play.google.com/store/apps/details?id=jp.co.kayo.android.localplayer) ([open source](https://bitbucket.org/yokmama/just-player/wiki/Home)) is a music player which has an Ampache extension to connect to ownCloud
 * **[Videos](http://github.com/owncloud/apps)** (WebDAV)
   * can be accessed through the Files clients as well
