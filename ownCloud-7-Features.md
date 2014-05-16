@@ -12,6 +12,7 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * Server to server sharing
 * Improved Activity app layout
 * Send activity notification emails
+* Support for SWIFT based object stored as primary storage
 
 ### Minor Features
 * Password Strength indicator
