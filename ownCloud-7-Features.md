@@ -8,6 +8,7 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * New user-management interface with better group management
 * ownCloud Documents get annotation and MS Word support
 * Syncing speed improvements
+* Big web-interface speed improvements because of static css/js files and more AJAX
 * First version of server to server sharing
 * Improved activity app including a new design
 * Send activity notification emails
