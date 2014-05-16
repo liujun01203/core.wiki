@@ -35,7 +35,7 @@ And many more
 
 
 ### Schedule
-* June 6th Feature freeze. All new features has to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
+* June 6th Feature freeze. All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
 * June 9th Release ownCloud 7 alpha 1
 * June 16th Release ownCloud 7 beta 1 Only important bugfixes are allowed from now on.
 * June 23th Release ownCloud 7 beta 2 
