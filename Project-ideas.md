@@ -1,12 +1,12 @@
 Note: you are welcome to email the mentors of the projects for more information, but please add in cc the full list of mentors and do not send distinct emails to each of them. 
 
 ## Coding
-* [Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)
+* ~~[Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)~~ **(accepted as OPW 2014 project)**
 * [Reference Management App](#wiki-reference-management-app-similar-to-zotero)
 * [ownCloud as backend for web apps](#wiki-owncloud-as-backend-for-web-apps)
-* [Music app: playlist functionality](#wiki-music-app-playlist-functionality)
-* [Camera Backup Mobile App](#wiki-camera-backup-mobile-app)
-* [Calendar app in angularJS](#wiki-calendar-app-in-angularjs)
+* ~~[Music app: playlist functionality](#wiki-music-app-playlist-functionality)~~ **(accepted as GSoC 2014 project)**
+* ~~[Camera Backup Mobile App](#wiki-camera-backup-mobile-app)~~ **(accepted as OPW 2014 project)**
+* ~~[Calendar app in angularJS](#wiki-calendar-app-in-angularjs)~~ **(accepted as GSoC 2014 project)**
 
 ## Design
 
