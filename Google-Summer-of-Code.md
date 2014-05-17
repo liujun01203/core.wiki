@@ -1,10 +1,5 @@
 Check the [offical GSoC](https://www.google-melange.com/gsoc/homepage/google/gsoc2014) page for general information such as schedule and requirement to participate in the program.
 
-# 2014 (current)
-
-We are participating under openSUSE's umbrella this year (big thanks to openSUSE!). 
-Check their [GSoC Portal](https://en.opensuse.org/Portal:GSOC) for details on how to apply and other openSUSE projects.
-
 ## Project Ideas
 Here is a list of projects we suggest (GSoC projects are restricted to coding): 
 [**Project ideas**](Project-ideas#wiki-coding)
@@ -15,6 +10,21 @@ However, students are encouraged to come up with their own project ideas and dis
 * Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
 * Alessandro Cosentino ([@cosenal](https://github.com/cosenal))
 * Thomas Müller ([@DeepDiver](https://github.com/DeepDiver1975))
+
+# 2014 (current)
+
+We are participating under openSUSE's umbrella this year (big thanks to openSUSE!).
+
+### Accepted Proposals  
+* [Volkan Gezer](http://volkangezerr.scienceontheweb.net/)
+  * Playlist Functionality for ownCloud Music App.
+  * Mentor: [Morris Jobke](http://kabum.github.io/)
+
+* [Raghu Nayyar](http://raghunayyar.com)
+  * ownCloud Calendar Application in angularJS.
+  * Mentor: [Georg Ehrke](http://georgehrke.com/)
+
+
 
 # Past Projects
 
