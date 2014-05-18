@@ -1,0 +1,35 @@
+Currently in ownCloud 6, changes we should do for ownCloud 7 in (parentheses).
+
+## Files
+* files
+* files_encryption
+* files_external
+* files_pdfviewer
+* files_sharing
+* files_texteditor
+* files_trashbin
+* files_versions
+* files_videoviewer
+
+## Apps (which show up in sidebar)
+* activity
+* bookmarks (this is unmaintained)
+* calendar
+* contacts
+* documents
+* gallery
+* tasks (this is unmaintained, new app at https://github.com/raimund-schluessler/tasks_enhanced)
+* (add music)
+* (add notes)
+
+## Various
+* firstrunwizard
+* search_lucene
+* external (not very polished – should it be in the release?)
+
+## Admin
+* admin_dependencies_chk
+* updater
+* user_external
+* user_ldap
+* user_webdavauth
