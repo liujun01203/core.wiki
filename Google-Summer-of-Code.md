@@ -16,7 +16,7 @@ However, students are encouraged to come up with their own project ideas and dis
 We are participating under openSUSE's umbrella this year (big thanks to openSUSE!).
 
 ### Accepted Proposals  
-* [Volkan Gezer](http://volkangezerr.scienceontheweb.net/)
+* [Volkan Gezer](http://volkangezerr.scienceontheweb.net/?dil=en)
   * Playlist Functionality for ownCloud Music App.
   * Mentor: [Morris Jobke](http://kabum.github.io/)
 
