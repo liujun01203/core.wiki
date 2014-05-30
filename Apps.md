@@ -8,7 +8,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [pyOwnCloud](https://github.com/csawyerYumaed/pyOwnCloud) for the command line
   * [ownDrop (OS X)](http://dev.arvid-g.de/ownDrop/), [open source](https://github.com/Leandros/ownDrop), for quick drag&drop upload and link sharing
   * [Syncany](https://www.syncany.org/), [open source](https://github.com/syncany/syncany), encrypts your files before uploading, works with WebDAV
-* **[Pictures](http://github.com/owncloud/apps)** (WebDAV)
+* **[Pictures](http://github.com/owncloud/gallery)** (WebDAV)
   * can be accessed through the Files clients as well
 * **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
   * can be accessed through the Files clients as well, or using Ampache apps
