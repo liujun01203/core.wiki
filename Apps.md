@@ -6,6 +6,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [ownCloud Android app](https://play.google.com/store/apps/details?id=com.owncloud.android)
   * [ownCloud desktop client](http://owncloud.org/sync-clients/)
   * [pyOwnCloud](https://github.com/csawyerYumaed/pyOwnCloud) for the command line
+  * [DropCloud (OS X)](http://dev.arvid-g.de/DropCloud/), [open source](https://github.com/Leandros/DropCloud), for quick drag&drop upload and link sharing
 * **[Pictures](http://github.com/owncloud/apps)** (WebDAV)
   * can be accessed through the Files clients as well
 * **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
