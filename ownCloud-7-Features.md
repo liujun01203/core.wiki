@@ -5,6 +5,7 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * Files list supports sorting and infinite scrolling
 * Removal of the "Shared" Folder – shares can now be moved anywhere
 * Better Display of sharing information including new sharing overview pages
+* Overview of external storage mounts of the current user
 * New user-management interface with better group management
 * ownCloud Documents get annotation and MS Word support
 * Syncing speed improvements
