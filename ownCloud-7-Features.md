@@ -33,6 +33,7 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * Email template editor
 * Better controllers for App Framework
 * Simple database layer for App Framework
+* Support DB connections via sockets
 * Easy [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) implementation for App Framework
 * Up to date app development documentation
 
