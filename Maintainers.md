@@ -72,7 +72,7 @@
 | /[apptemplateadvanced] | apptemplateadvanced | [@Raydiation]
 | /[mail] | mail | *Jakob, Bart, Tom* [@DeepDiver1975]
 | /[mozilla_sync] | mozilla_sync | [@ogasser]
-| /[music] | music | [@kabum]
+| /[music] | music | [@MorrisJobke]
 | /[news] | news | [@cosenal], [@Raydiation], [@jancborchardt]
 | /[notes] | notes | [@icewind1991], [@jancborchardt], [@caco3]
 | /[apps-playground] | movies | [@karlitschek]
@@ -108,7 +108,7 @@
 [@georgehrke]: https://github.com/georgehrke
 [@icewind1991]: https://github.com/icewind1991
 [@jancborchardt]: https://github.com/jancborchardt
-[@kabum]: https://github.com/kabum
+[@MorrisJobke]: https://github.com/MorrisJobke
 [@karlitschek]: https://github.com/karlitschek
 [@ldidry]: https://github.com/ldidry
 [@LukasReschke]: https://github.com/LukasReschke
