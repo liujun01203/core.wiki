@@ -22,7 +22,7 @@
 | files_archive | [@icewind1991]
 | files_imageviewer | [@icewind1991]
 | files_odfviewer | [@DeepDiver1975], **New maintainer needed**
-| files_pdfviewer | [@DeepDiver1975], [@LukasReschke], **New maintainer needed**
+| files_pdfviewer | [@LukasReschke]
 | files_sgfviewer | [@nilsja]
 | files_svgedit | [@CBiX]
 | files_texteditor | [@tomneedham]
