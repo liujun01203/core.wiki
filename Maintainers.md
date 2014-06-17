@@ -61,9 +61,9 @@
 | Location | App | Maintainer |
 |----------|-----|------------|
 | /[core] | files | [@icewind1991], [@PVince81]
-| /[core] | files_encryption | [@schiesb]
+| /[core] | files_encryption | [@schiesbn]
 | /[core] | files_external | [@icewind1991], [@PVince81]
-| /[core] | files_sharing | [@schiebn]
+| /[core] | files_sharing | [@schiesbn]
 | /[core] | files_trashbin | [@schiesbn]
 | /[core] | files_versions | [@karlitschek], [@schiesbn]
 | /[core] | user_ldap | [@blizzz], [@dschmidt]
