@@ -15,6 +15,7 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * Send activity notification emails
 * Support for SWIFT based object stored as primary storage
 * Responsive design to work better on tablets and smartphones
+* New external storage backend that uses ownCloud credentials to connect to a Samba share
 
 ### Minor Features
 * Password strength indicator
