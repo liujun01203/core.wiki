@@ -15,10 +15,10 @@
 | bookmarks | [@eMerzh]
 | calendar | [@georgehrke], [@bartv2]
 | carddavmate | [@CBiX], *Ján Máté*
-| contacts | [@tanghus]
+| contacts | [@tanghus], **New maintainer needed**
 | django_auth | [@flreinhard]
 | external | [@karlitschek]
-| files_antivirus | [@valarauco], [@bartv2]
+| files_antivirus | [@valarauco], [@bartv2], [@VicDeo]
 | files_archive | [@icewind1991]
 | files_imageviewer | [@icewind1991]
 | files_odfviewer | [@DeepDiver1975], **New maintainer needed**
@@ -60,12 +60,12 @@
 
 | Location | App | Maintainer |
 |----------|-----|------------|
-| /[core] | files | [@icewind1991]
-| /[core] | files_encryption | [@samtuke]
-| /[core] | files_external | [@icewind1991], [@MTGap]
-| /[core] | files_sharing | [@MTGap]
+| /[core] | files | [@icewind1991], [@PVince81]
+| /[core] | files_encryption | [@schiesb]
+| /[core] | files_external | [@icewind1991], [@PVince81]
+| /[core] | files_sharing | [@schiebn]
 | /[core] | files_trashbin | [@schiesbn]
-| /[core] | files_versions | [@karlitschek]
+| /[core] | files_versions | [@karlitschek], [@schiesbn]
 | /[core] | user_ldap | [@blizzz], [@dschmidt]
 | /[core] | user_webdavauth | [@karlitschek]
 | /[appframework] | appframework | [@Raydiation]
@@ -118,6 +118,7 @@
 [@ogasser]: https://github.com/ogasser
 [@pitbulk]: https://github.com/pitbulk
 [@priyanka-m]: https://github.com/priyanka-m
+[@PVince81]: https://github.com/PVince81
 [@raghunayyar]: https://github.com/raghunayyar
 [@Raydiation]: https://github.com/Raydiation
 [@samtuke]: https://github.com/samtuke
