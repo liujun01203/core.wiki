@@ -36,6 +36,7 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * Simple database layer for App Framework
 * Support DB connections via sockets
 * Easy [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) implementation for App Framework
+* PDF viewer for public shared documents
 * Up to date app development documentation
 
 
