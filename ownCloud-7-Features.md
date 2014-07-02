@@ -16,6 +16,7 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * Support for SWIFT based object stored as primary storage
 * Responsive design to work better on tablets and smartphones
 * New external storage backend that uses ownCloud credentials to connect to a Samba share
+* Overlay icon API for clients – now sync status icons can be shown on files directly on the desktop!
 
 ### Minor Features
 * Password strength indicator
@@ -26,10 +27,8 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * LDAP improvements
 * Antivirus app offers more options if a virus is detected
 * New web hooks system
-* Overlay icon API for clients
 * A migration script can migrate between different databases
 * Improved ownCloud upgrade process
-* Improved apps management
 * Mailserver configuration wizard
 * Email template editor
 * Better controllers for App Framework
