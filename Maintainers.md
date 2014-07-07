@@ -42,7 +42,7 @@
 | tasks | [@bartv2]
 | tattoo | [@ldidry]
 | updater | [@VicDeo]
-| user_cas | [@pitbulk]
+| user_cas | [@alysisLeonis]
 | user_external | [@icewind1991]
 | user_migrate | [@tomneedham]
 | user_oauth | [@karlitschek]
@@ -93,6 +93,7 @@
 [shorty]: https://github.com/owncloud/shorty
 
 
+[@alysisLeonis]: https://github.com/alysisLeonis
 [@andrewsbrown]: https://github.com/andrewsbrown
 [@arkascha]: https://github.com/arkascha
 [@bartv2]: https://github.com/bartv2
