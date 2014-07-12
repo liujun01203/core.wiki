@@ -48,6 +48,7 @@ And many more
 * June 21th Release ownCloud 7 alpha 2
 * June 26th Release ownCloud 7 beta 1  Only important bugfixes are allowed from now on. 
 * July 3rd Release ownCloud 7 RC 1 Only showstopper bugfixes are allowed from now on. stable7 branches are created.
-* July 7th Release ownCloud 7 RC 2
-* July 14th Final packages
-* July 16th Announcement and public availability
+* July 13th Release ownCloud 7 RC 2
+* July 17th Release ownCloud 7 RC 3
+* July 21th Final packages
+* July 23th Announcement and public availability
