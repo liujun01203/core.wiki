@@ -11,7 +11,7 @@ Currently in ownCloud 6, changes we should do for ownCloud 7 in (parentheses).
 * files_versions
 * files_videoviewer
 
-## Apps (which show up in sidebar)
+## Apps (which show up in app menu - sidebar for ownCloud 6)
 * activity
 * bookmarks (this is unmaintained)
 * calendar
