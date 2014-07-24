@@ -7,7 +7,7 @@ This collects all the new features of ownCloud 7. This will be used for the rele
 * Better Display of sharing information including new sharing overview pages
 * Overview of external storage mounts of the current user
 * New user-management interface with better group management and search
-* ownCloud Documents get annotation and MS Word support
+* ownCloud Documents gets annotation and MS Word support
 * Syncing speed improvements
 * Big web-interface speed improvements because of static css/js files and more AJAX
 * First version of server to server sharing
