@@ -27,7 +27,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * is only a client itself
   * we plan to also integrate with [Mailpile](http://mailpile.is)
 * **[Contacts](http://github.com/owncloud/contacts)** (CardDAV)
-  * works with native Contacts app on iOS
+  * works with native Contacts app on iOS and GNOME
   * Thunderbird needs [SoGo connector](http://www.sogo.nu/english/downloads/frontends.html), follow the [manual](http://doc.owncloud.org/server/6.0/user_manual/pim/sync_thunderbird.html)
   * [CardDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.carddav.Sync), proprietary
   * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://github.com/rfc2822/davdroid)
@@ -48,13 +48,12 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [CloudNotes (iOS)](https://itunes.apple.com/app/cloudnotes-owncloud-notes/id813973264), [open source](https://github.com/owncloud/notes-iOS-App)
   * [My Own Notes (iOS)](https://itunes.apple.com/us/app/my-own-notes/id860148412), [open source](https://github.com/aykit/myownnotes-ios)
   * [My Own Notes (Android)](https://play.google.com/store/apps/details?id=org.aykit.MyOwnNotes), [open source](https://github.com/aykit/myownnotes-android)
-  * [Denkzettel (Android)](https://play.google.com/store/apps/details?id=com.silli.notizen)
   * [Notes/Bijiben (GNOME)](https://wiki.gnome.org/Apps/Bijiben), [does not work offline yet](http://worldofgnome.org/bijiben-3-11-5-and-owncloud/) but [it’s being worked on](https://bugzilla.gnome.org/show_bug.cgi?id=733906)
   * [Sticky Notes View (GNOME)](https://extensions.gnome.org/extension/568/notes/)
   * App for Windows 8 in development.
 * **[Maps](http://github.com/owncloud/maps)** (geojson?)
   * sync favorites, history
-  * talk to GNOME Maps, Marble, OsmAnd
+  * we’re trying to collaborate with GNOME Maps, Marble, OsmAnd – see [Collaboration of open source maps apps](https://github.com/owncloud/maps/issues)
 * **[News](http://github.com/owncloud/news)** ([API](https://github.com/owncloud/news/wiki/API-1.2))
   * [ownCloud News Reader (Android)](https://play.google.com/store/apps/details?id=de.luhmer.owncloudnewsreader), [open source](https://github.com/owncloud/news-android-app)
   * [CloudNews (iOS)](https://itunes.apple.com/app/cloudnews-owncloud-news-reader/id683859706), [open source](https://github.com/owncloud/news-ios-app)
@@ -81,7 +80,6 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 
 Find ownCloud apps for [iOS](http://uquery.com/search?locale=en&q=ownCloud&commit=Search), [Android](https://play.google.com/store/search?q=ownCloud), [Chrome](https://chrome.google.com/webstore/search/ownCloud), [Firefox OS](https://marketplace.firefox.com/search?q=ownCloud), [Firefox](https://addons.mozilla.org/en-US/firefox/search/?q=ownCloud&appver=&platform=) and [BlackBerry](http://appworld.blackberry.com/webstore/search/owncloud/)
 
-[GNOME](https://www.gnome.org/) offers [ownCloud in their Online Accounts](https://debarshiray.wordpress.com/2013/03/04/gnome-owncloud/). That makes it possible for people to easily sync their Calendar and Contacts, as well as access their Files via WebDAV. More integration like Bookmarks, Music, Documents, Photos etc is possible: https://wiki.gnome.org/ThreePointSeven/Features/Owncloud
 
 ## Integration efforts
 * **Better docs** for how web app developers can interact with Files using WebDAV than the user manual https://github.com/owncloud/documentation/blob/stable6/user_manual/files/files.rst – there is a [JS WebDAV library](https://github.com/sara-nl/js-webdav-client) for example
