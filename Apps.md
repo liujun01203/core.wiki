@@ -11,7 +11,10 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [pyOwnCloud](https://github.com/csawyerYumaed/pyOwnCloud) for the command line
   * [ownDrop (OS X)](http://dev.arvid-g.de/ownDrop/), [open source](https://github.com/Leandros/ownDrop), for quick drag&drop upload and link sharing
   * [Syncany](https://www.syncany.org/), [open source](https://github.com/syncany/syncany), encrypts your files before uploading, works with WebDAV
-* **[Pictures](http://github.com/owncloud/gallery)** (WebDAV)
+* **[Documents](https://github.com/owncloud/documents)** (WebDAV)
+  * can be accessed through the Files clients as well
+  * we’re working on deeper integration with GNOME Documents to allow collaborative editing from the desktop, see [the related issue](https://github.com/owncloud/documents/issues/318)
+* **[Pictures](https://github.com/owncloud/gallery)** (WebDAV)
   * can be accessed through the Files clients as well
 * **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
   * can be accessed through the Files clients as well, or using Ampache apps
@@ -46,7 +49,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [My Own Notes (iOS)](https://itunes.apple.com/us/app/my-own-notes/id860148412), [open source](https://github.com/aykit/myownnotes-ios)
   * [My Own Notes (Android)](https://play.google.com/store/apps/details?id=org.aykit.MyOwnNotes), [open source](https://github.com/aykit/myownnotes-android)
   * [Denkzettel (Android)](https://play.google.com/store/apps/details?id=com.silli.notizen)
-  * [Notes/Bijiben (GNOME)](https://wiki.gnome.org/Apps/Bijiben), [does not work offline yet](http://worldofgnome.org/bijiben-3-11-5-and-owncloud/)
+  * [Notes/Bijiben (GNOME)](https://wiki.gnome.org/Apps/Bijiben), [does not work offline yet](http://worldofgnome.org/bijiben-3-11-5-and-owncloud/) but [it’s being worked on](https://bugzilla.gnome.org/show_bug.cgi?id=733906)
   * [Sticky Notes View (GNOME)](https://extensions.gnome.org/extension/568/notes/)
   * App for Windows 8 in development.
 * **[Maps](http://github.com/owncloud/maps)** (geojson?)
@@ -66,6 +69,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 * **[Bookmarks](http://github.com/owncloud/bookmarks)** (API?)
   * [ownCloud Bookmarks (Android)](https://play.google.com/store/apps/details?id=cz.nethar.owncloudbookmarks) – development seems stalled and source not available
   * [ownCloud Bookmarks (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc) – development seems stalled and source not available
+  * we’re trying to integrate with the GNOME browser (Web/Epiphany), see issue in [their Bugzilla](https://bugzilla.gnome.org/show_bug.cgi?id=708081) and [our Github issues](https://github.com/owncloud/bookmarks/issues/35)
 * **Other**
   * [Folder Sync (Android)](https://portknox.net/en/tutorials/use-the-android-app-foldersync-with-owncloud) can keep complete folders in sync
   * [Calibre Cloud (Android)](https://play.google.com/store/apps/details?id=com.intrepidlogic.calibrecloud) can sync your Calibre ebook library with ownCloud
