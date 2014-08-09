@@ -1,6 +1,9 @@
 One of the great things about ownCloud is that it’s cross-platform, and more and more apps support it. Much of this is achieved through being open source and using open standards or defining open APIs.
 
-
+* **whole System**
+  * [GNOME Online Accounts](https://wiki.gnome.org/ThreePointSeven/Features/Owncloud) allows you to connect your ownCloud to your GNOME desktop to integrate Files, Contacts, Calendars, Documents and more. See the [blog post by Debarshi](https://debarshiray.wordpress.com/category/gnome/online-accounts/)
+  * [KDE WebAccounts](http://www.afiestas.org/webaccounts-making-socialcloud-easier/) is a similar effort to GNOME Online Accounts (is this already working?)
+  * [Ubuntu Online Accounts](https://wiki.ubuntu.com/OnlineAccounts) same here (does this already support ownCloud?)
 * **[Files](http://github.com/owncloud/core)** (WebDAV)
   * [ownCloud iOS app](https://itunes.apple.com/us/app/owncloud/id543672169)
   * [ownCloud Android app](https://play.google.com/store/apps/details?id=com.owncloud.android)
@@ -14,11 +17,12 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * can be accessed through the Files clients as well, or using Ampache apps
   * [Tomahawk (desktop)](http://www.tomahawk-player.org/) ([open source](https://github.com/tomahawk-player)) has resolvers for Ampache/ownCloud
   * [Just Player (Android)](https://play.google.com/store/apps/details?id=jp.co.kayo.android.localplayer) ([open source](https://bitbucket.org/yokmama/just-player/wiki/Home)) is a music player which has an Ampache extension to connect to ownCloud
+  * GNOME Music is about to support Ampache (related issues in their [Bugzilla](https://bugzilla.gnome.org/show_bug.cgi?id=708937) and [Github](https://github.com/gnome-prototypes-team/gnome-music/issues/204))
 * **[Videos](http://github.com/owncloud/apps)** (WebDAV)
   * can be accessed through the Files clients as well
 * **[Mail](http://github.com/owncloud/mail)** (IMAP)
   * is only a client itself
-  * we plan to also integrate [Mailpile](http://mailpile.is)
+  * we plan to also integrate with [Mailpile](http://mailpile.is)
 * **[Contacts](http://github.com/owncloud/contacts)** (CardDAV)
   * works with native Contacts app on iOS
   * Thunderbird needs [SoGo connector](http://www.sogo.nu/english/downloads/frontends.html), follow the [manual](http://doc.owncloud.org/server/6.0/user_manual/pim/sync_thunderbird.html)
