@@ -40,6 +40,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
 * **[Tasks](http://github.com/owncloud/tasks)** (CalDAV)
   * works with the native iOS Reminders app
+  * [Task Sync - To-Do List (Android)](https://play.google.com/store/apps/details?id=de.luhmer.tasksync)
   * [Tasks (Android)](https://play.google.com/store/apps/details?id=org.dmfs.tasks) (works with CalDAV-Sync)
   * [Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
 * **[Notes](http://github.com/owncloud/notes)** (WebDAV, [API](https://github.com/owncloud/notes/wiki/API-0.2))
