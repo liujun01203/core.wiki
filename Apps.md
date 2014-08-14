@@ -86,7 +86,7 @@ Find ownCloud apps for [iOS](http://uquery.com/search?locale=en&q=ownCloud&commi
 * **Better docs** for how web app developers can interact with Files using WebDAV than the user manual https://github.com/owncloud/documentation/blob/stable6/user_manual/files/files.rst – there is a [JS WebDAV library](https://github.com/sara-nl/js-webdav-client) for example
 * **Share API**: https://github.com/owncloud/documentation/blob/stable6/developer_manual/core/ocs-share-api.rst
 * **OAuth support** so apps can connect to ownCloud without people needing to put in their credentials all the time: https://github.com/owncloud/core/issues/10400
-* **Make ownCloud be accessible cross-origin** (use [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)) so other web apps can more easily access it. Like [Dropbox.js](https://www.dropbox.com/developers/datastore/sdks/js). See https://github.com/owncloud/core/wiki/Project-ideas#owncloud-as-backend-for-web-apps
+* **Make ownCloud be accessible cross-origin** (use [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)) so other web apps can more easily access it. Like [Dropbox.js](https://www.dropbox.com/developers/datastore/sdks/js). See https://github.com/owncloud/core/issues/10415
 * **Provide a »Save to ownCloud« button.** Similar to »[Save to Dropbox](https://www.dropbox.com/developers/dropins/saver)«
 * **Provide a »Choose from ownCloud« function.** Similar to »[Choose from Dropbox](https://www.dropbox.com/developers/dropins/chooser/js)«
 
