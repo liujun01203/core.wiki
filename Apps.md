@@ -52,6 +52,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [My Own Notes (Android)](https://play.google.com/store/apps/details?id=org.aykit.MyOwnNotes), [open source](https://github.com/aykit/myownnotes-android)
   * [Notes/Bijiben (GNOME)](https://wiki.gnome.org/Apps/Bijiben), [does not work offline yet](http://worldofgnome.org/bijiben-3-11-5-and-owncloud/) but [it’s being worked on](https://bugzilla.gnome.org/show_bug.cgi?id=733906)
   * [Sticky Notes View (GNOME)](https://extensions.gnome.org/extension/568/notes/)
+  * [ownNotes (SailfishOS)](https://openrepos.net/content/khertan/ownnotes)
   * App for Windows 8 in development.
 * **[Maps](http://github.com/owncloud/maps)** (geojson?)
   * sync favorites, history
