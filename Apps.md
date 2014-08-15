@@ -33,7 +33,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://github.com/rfc2822/davdroid)
   * [Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
 * **[Calendar](http://github.com/owncloud/calendar)** (CalDAV)
-  * works with native Calendar apps on iOS, Firefox OS and GNOME
+  * works with native Calendar apps on iOS, Sailfish OS (Jolla), Firefox OS and GNOME
   * Thunderbird needs the [Lightning calendar addon](https://addons.mozilla.org/en-US/thunderbird/addon/lightning/)
   * [CalDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib), proprietary
   * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://github.com/rfc2822/davdroid)
