@@ -118,3 +118,4 @@ While we love and prefer open source, it’s also important to connect to the ex
 * **[Writer](https://writer.bighugelabs.com/help/support)**: not asked yet
 * **[Writebox](http://www.writeboxapps.com/)**: not asked yet
 * **[Airmail](http://airmailapp.com/)**: https://airmailapp.uservoice.com/forums/209001-airmail-mac-os/suggestions/5344350-owncloud-support and https://airmailapp.uservoice.com/forums/260803-airmail-ios/suggestions/6317235-owncloud-webdav-storage-support for upcoming iOS version
+* **[1Password (iOS)](https://agilebits.com/onepassword/ios)**: https://discussions.agilebits.com/discussion/23755/feature-requst-sync-with-private-cloud-e-g-via-webdav
