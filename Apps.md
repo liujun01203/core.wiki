@@ -69,8 +69,8 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * a Windows 8 app is in development
   * no desktop apps yet, discussion at https://github.com/owncloud/news/issues/509
 * **[Bookmarks](http://github.com/owncloud/bookmarks)** (API?)
-  * [ownCloud Bookmarks (Android)](https://play.google.com/store/apps/details?id=cz.nethar.owncloudbookmarks) – development seems stalled and source not available
-  * [ownCloud Bookmarks (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc) – development seems stalled and source not available
+  * [ownCloud Bookmarks (Android)](https://play.google.com/store/apps/details?id=cz.nethar.owncloudbookmarks) – unfortunately closed source as of now
+  * [ownCloud Bookmarks (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc), [open source](https://github.com/qBicon/ChromeExt)
   * we’re trying to integrate with the GNOME browser (Web/Epiphany), see issue in [their Bugzilla](https://bugzilla.gnome.org/show_bug.cgi?id=708081) and [our Github issues](https://github.com/owncloud/bookmarks/issues/35)
 * **Other**
   * [Folder Sync (Android)](https://portknox.net/en/tutorials/use-the-android-app-foldersync-with-owncloud) can keep complete folders in sync
