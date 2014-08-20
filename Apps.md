@@ -10,8 +10,8 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [ownCloud desktop client](http://owncloud.org/sync-clients/)
   * [pyOwnCloud](https://github.com/csawyerYumaed/pyOwnCloud) for the command line
   * [ownDrop (OS X)](http://dev.arvid-g.de/ownDrop/), [open source](https://github.com/Leandros/ownDrop), for quick drag&drop upload and link sharing
-  * [Syncany](https://www.syncany.org/), [open source](https://github.com/pycage/cargodock), encrypts your files before uploading, works with WebDAV
-   * [Cargo Dock (Sailfish OS)](http://dev.arvid-g.de/ownDrop/), [free software](https://github.com/pycage/cargodock), File Manager for SailfishOS
+  * [Syncany](https://www.syncany.org/), [open source](https://github.com/syncany/syncany), encrypts your files before uploading, works with WebDAV
+  * [Cargo Dock (Sailfish OS)](http://talk.maemo.org/showthread.php?t=92140), [open source](https://github.com/pycage/cargodock), File Manager
 * **[Documents](https://github.com/owncloud/documents)** (WebDAV)
   * can be accessed through the Files clients as well
   * we’re working on deeper integration with GNOME Documents to allow collaborative editing from the desktop, see [the related issue](https://github.com/owncloud/documents/issues/318)
@@ -52,7 +52,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [My Own Notes (Android)](https://play.google.com/store/apps/details?id=org.aykit.MyOwnNotes), [open source](https://github.com/aykit/myownnotes-android)
   * [Notes/Bijiben (GNOME)](https://wiki.gnome.org/Apps/Bijiben), [does not work offline yet](http://worldofgnome.org/bijiben-3-11-5-and-owncloud/) but [it’s being worked on](https://bugzilla.gnome.org/show_bug.cgi?id=733906)
   * [Sticky Notes View (GNOME)](https://extensions.gnome.org/extension/568/notes/)
-  * [ownNotes (SailfishOS)](https://openrepos.net/content/khertan/ownnotes)
+  * [ownNotes (Sailfish OS)](https://openrepos.net/content/khertan/ownnotes), [open source](https://github.com/khertan/ownNotes)
   * App for Windows 8 in development.
 * **[Maps](http://github.com/owncloud/maps)** (geojson?)
   * sync favorites, history
