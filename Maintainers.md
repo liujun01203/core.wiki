@@ -9,6 +9,7 @@
 
 | App | Maintainer |
 |-----|------------|
+| activity | [@nickvergessen]
 | admin_dependencies_chk | [@eMerzh]
 | admin_migrate | *Thomas Schmidt*, [@tomneedham]
 | apptemplate | [@karlitschek]
