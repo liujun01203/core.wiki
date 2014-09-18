@@ -1,1 +1,1 @@
-The current Share API is found at http://doc.owncloud.org/server/6.0/developer_manual/core/ocs-share-api.html
+The current Share API is found at http://doc.owncloud.org/server/7.0/developer_manual/core/ocs-share-api.html
