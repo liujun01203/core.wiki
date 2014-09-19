@@ -6,6 +6,7 @@ ownCloud faces problems with syncing files between various operating system plat
 2. The length of an absolute file name: Even if there is a physical limit of 32k chars, there are also APIs on Windows which support far less path lengths (255 chars).
 3. The character set which are allowed within a file- or directory name, think Umlauts, symbols and stuff, but also common chars forbidden for file names like the colon.
 4. Other very platform specific problems like the encoding of drive letters on Windows or file names with a trailing space.
+5. Handling of characters that have different meanings on different platforms, ie. on Mac, one  can create files with a slash in the name (see mirall issue: https://github.com/owncloud/mirall/issues/2171 )
 
 Solutions:
 
