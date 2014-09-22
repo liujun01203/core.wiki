@@ -6,6 +6,10 @@ Update version numbers of:
 * [user_ldap](https://github.com/owncloud/core/blob/master/apps/user_ldap/appinfo/info.xml)
 * [core version](https://github.com/owncloud/core/blob/master/version.php)
 
+## Wiki
+
+* https://github.com/owncloud/core/wiki/Share-API
+
 ## Documentation
 
 * [conf.py](https://github.com/owncloud/documentation/blob/master/index/conf.py#L44)
