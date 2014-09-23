@@ -5,9 +5,9 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
   * [KDE WebAccounts](http://www.afiestas.org/webaccounts-making-socialcloud-easier/) is a similar effort to GNOME Online Accounts (is this already working?)
   * [Ubuntu Online Accounts](https://wiki.ubuntu.com/OnlineAccounts) same here (does this already support ownCloud?)
 * **[Files](http://github.com/owncloud/core)** (WebDAV)
-  * [ownCloud iOS app](https://itunes.apple.com/us/app/owncloud/id543672169)
-  * [ownCloud Android app](https://play.google.com/store/apps/details?id=com.owncloud.android)
-  * [ownCloud desktop client](http://owncloud.org/sync-clients/)
+  * [ownCloud iOS app](https://itunes.apple.com/us/app/owncloud/id543672169) [(branded version)](https://owncloud.com/products/enterprise/)
+  * [ownCloud Android app](https://play.google.com/store/apps/details?id=com.owncloud.android) [(branded version)](https://owncloud.com/products/enterprise/)
+  * [ownCloud desktop client](http://owncloud.org/sync-clients/) [(branded version)](https://owncloud.com/products/enterprise/)
   * [pyOwnCloud](https://github.com/csawyerYumaed/pyOwnCloud) for the command line
   * [ownDrop (OS X)](http://dev.arvid-g.de/ownDrop/), [open source](https://github.com/Leandros/ownDrop), for quick drag&drop upload and link sharing
   * [Syncany](https://www.syncany.org/), [open source](https://github.com/syncany/syncany), encrypts your files before uploading, works with WebDAV
@@ -20,6 +20,7 @@ One of the great things about ownCloud is that it’s cross-platform, and more a
 * **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
   * can be accessed through the Files clients as well, or using Ampache apps
   * [Tomahawk (desktop)](http://www.tomahawk-player.org/) ([open source](https://github.com/tomahawk-player)) has resolvers for Ampache/ownCloud
+  * [Amarok (desktop)](https://amarok.kde.org/) has Ampache support
   * [Just Player (Android)](https://play.google.com/store/apps/details?id=jp.co.kayo.android.localplayer) ([open source](https://bitbucket.org/yokmama/just-player/wiki/Home)) is a music player which has an Ampache extension to connect to ownCloud
   * GNOME Music is about to support Ampache (related issues in their [Bugzilla](https://bugzilla.gnome.org/show_bug.cgi?id=708937) and [Github](https://github.com/gnome-prototypes-team/gnome-music/issues/204))
 * **[Videos](http://github.com/owncloud/apps)** (WebDAV)
