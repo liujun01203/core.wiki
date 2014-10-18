@@ -2,9 +2,14 @@ Update version numbers of:
 
 ## Core
 
-* [files_encryption](https://github.com/owncloud/core/blob/master/apps/files_encryption/appinfo/info.xml)
-* [user_ldap](https://github.com/owncloud/core/blob/master/apps/user_ldap/appinfo/info.xml)
+* ~~[files_encryption](https://github.com/owncloud/core/blob/master/apps/files_encryption/appinfo/info.xml)~~ Not needed anymore
+* ~~[user_ldap](https://github.com/owncloud/core/blob/master/apps/user_ldap/appinfo/info.xml)~~ Not needed anymore
 * [core version](https://github.com/owncloud/core/blob/master/version.php)
+
+## Apps
+
+* [contacts](https://github.com/owncloud/contacts/blob/master/appinfo/info.xml#L13)
+* [calendar](https://github.com/owncloud/calendar/blob/master/appinfo/info.xml#L16)
 
 ## Wiki
 
