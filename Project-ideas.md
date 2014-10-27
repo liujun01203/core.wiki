@@ -7,6 +7,7 @@ Note: you are welcome to email the mentors of the projects for more information,
 * ~~[Music app: playlist functionality](#wiki-music-app-playlist-functionality)~~ **(accepted as GSoC 2014 project)**
 * ~~[Camera Backup Mobile App](#wiki-camera-backup-mobile-app)~~ **(accepted as OPW 2014 project)**
 * ~~[Calendar app in angularJS](#wiki-calendar-app-in-angularjs)~~ **(accepted as GSoC 2014 project)**
+* [Browser extensions for ownCloud]()
 
 ## Design
 
@@ -24,7 +25,20 @@ Note: you are welcome to email the mentors of the projects for more information,
 
 * **Mentors:** [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal)
 
+# Browser extensions for ownCloud
 
+* **Brief description:** Currently we have desktop integration of ownCloud with a sync client, but not with a browser integration. Of course we can use web interface to do all actions, but extensions for Chrom(e|ium) and Firefox will decrease the amount of time to do ownCloud-related stuff.
+
+* **Expected results:** Extensions for Chrom(e|ium) and Firefox browsers will be ready to e.g:
+  * Adding one entry to context menu if the cursor is over a link - "Download to ownCloud" (for files app)
+  * An icon similar to Gmail Checker which informs new feeds (News app)
+  * A simplistic music player icon which could get the playlists and play them without requiring to go to ownCloud
+
+* **Knowledge prerequisite:** _minimal_: HTML, CSS, and JavaScript. 
+
+* **Difficulty:** easy-medium
+
+* **Mentors:** ??
 
 # Reference Management App (similar to [Zotero](https://www.zotero.org/))
 
