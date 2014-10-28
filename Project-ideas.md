@@ -9,6 +9,7 @@ Note: you are welcome to email the mentors of the projects for more information,
 * ~~[Calendar app in angularJS](#wiki-calendar-app-in-angularjs)~~ **(accepted as GSoC 2014 project)**
 * [Browser extensions for ownCloud](#browser-extensions-for-owncloud)
 * Sync only the file change, not entire file [issues#179](https://github.com/owncloud/mirall/issues/179)
+
 ## Design
 
 ## Documentation
