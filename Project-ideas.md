@@ -8,7 +8,7 @@ Note: you are welcome to email the mentors of the projects for more information,
 * ~~[Camera Backup Mobile App](#wiki-camera-backup-mobile-app)~~ **(accepted as OPW 2014 project)**
 * ~~[Calendar app in angularJS](#wiki-calendar-app-in-angularjs)~~ **(accepted as GSoC 2014 project)**
 * [Browser extensions for ownCloud](#browser-extensions-for-owncloud)
-
+* Sync only the file change, not entire file [issues#179](https://github.com/owncloud/mirall/issues/179)
 ## Design
 
 ## Documentation
