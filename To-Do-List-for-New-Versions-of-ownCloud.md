@@ -10,6 +10,8 @@ Update version numbers of:
 
 * [contacts](https://github.com/owncloud/contacts/blob/master/appinfo/info.xml#L13)
 * [calendar](https://github.com/owncloud/calendar/blob/master/appinfo/info.xml#L16)
+* [music](https://github.com/owncloud/music#installation) - Doc link
+* [mirall](https://github.com/owncloud/mirall#building-the-source-code) - Doc link
 
 ## Wiki
 
