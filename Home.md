@@ -11,3 +11,4 @@
 ##Internships and students programs
 * [Google Summer of Code](https://github.com/owncloud/core/wiki/Google-Summer-of-Code)
 * [Outreach Program for Women](https://github.com/owncloud/core/wiki/Outreach-Program-for-Women)
+* [Project Ideas](https://github.com/owncloud/core/wiki/Project-ideas)
