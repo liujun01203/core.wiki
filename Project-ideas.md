@@ -117,3 +117,20 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 * **Skill level:** medium
 
 * **Mentors**: [Georg Ehrke (@georgehrke)](https://github.com/georgehrke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
+
+# Get rid of index.php within the URL
+
+* **Brief description**: ownCloud is currently having `index.php` in all URLs. For example when accessing the calendar you're opening `/index.php/apps/calendar/` and when sharing a file you're accessing `/index.php/s/{token}`. The goal of this task is to get rid of the `index.php` within the URL and updating all APIs to support this.
+
+* **Expected results**: 
+  * Create mod_rewrite rules for Apache to get rid of the `index.php` from the URL
+  * Evaluate ways for IIS and nginx how to get red of `index.php` from the URL
+  * Remove all hardcoded appearances of `index.php` from the code.
+  * Update ownCloud APIs to generate correct links
+  * Update ownCloud routing to redirect to URL without index.php
+
+* **Knowledge Prerequisite**: PHP on server side, also some JS
+
+* **Skill level:** easy
+
+* **Mentors**: [Lukas Reschke (@LukasReschke)](https://github.com/LukasReschke)
