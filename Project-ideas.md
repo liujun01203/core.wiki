@@ -15,17 +15,7 @@ Note: you are welcome to email the mentors of the projects for more information,
 
 ## Documentation
 
-# Read later app (similar to [Pocket](http://getpocket.com)/[Instapaper](http://instapaper.com))
 
-* **Brief description:** A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This should integrate with the already existing Bookmarks app, or supersede it. Also it should use the same API as the already existing open source [Wallabag](https://github.com/wallabag/wallabag/) – then we can also use their already existing Android app and browser extensions.
-
-* **Expected results:** Modification of the Bookmarks app to also save and be able to view the content of webpages. Expose the same [API as Wallabag](https://github.com/wallabag/wallabag/issues/414) so that their apps can be reused.
-
-* **Knowledge prerequisite:** Javascript, AngularJS, databases, APIs
-
-* **Difficulty:** medium
-
-* **Mentors:** [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal)
 
 # Browser extensions for ownCloud
 
@@ -76,50 +66,6 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 * **Mentors:** [@michielbdejong](https://github.com/michielbdejong), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt/)
 
-# Music app: playlist functionality
-
-* **Brief description:** The [Music app](https://github.com/owncloud/music) currently just displays your whole music collection. It would be useful to organize this into playlists.
-
-* **Expected results:** Management of playlist inside the Music app. The playlists should be displayed in a sidebar. Playlists consist of songs and need to have a list-like layout (similar to the Files app).
-
-* **Knowledge prerequisite:** PHP, JavaScript, Useful: AngularJS
-
-* **Difficulty:** medium
-
-* **Mentors:** [Morris Jobke (@MorrisJobke)](https://github.com/MorrisJobke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
-
-
-
-# Camera Backup Mobile App
-
-* **Brief description:** The aim of the project is to create a Firefox OS app that automatically uploads pictures and video taken by a Firefox OS device to ownCloud using the protocol WebDAV. This would be similar to the »Instant upload« feature on the Android ownCloud app.
-The [Bitcasa Camera Backup app](https://marketplace.firefox.com/app/bitcasa-1) does a similar thing, but it's not open-source and it only allows to upload to the Bitcasa cloud. But it showcases how the automatic upload could work.
-
-* **Expected results:** Enable people with a Firefox OS device to instantly upload their taken pictures. This should be fully automatic after the initial connection to the ownCloud server.
-Note: the student doesn't need to own a Firefox OS device. Everything can be implemented by using the [Firefox OS simulator plug-in](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/)
-
-* **Knowledge prerequisite:** We don't require familiarity with Firefox OS or any other mobile platform, but the students needs to have a good knowledge of Javascript and ideally of some JS MVC framework like AngularJS.
-
-* **Skill level:** medium-difficult
-
-* **Mentors:** [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt)
-
-# Calendar app in angularJS
-
-* **Brief description**: The ownCloud [Calendar app](https://github.com/owncloud/calendar) is one of the most used apps we have. We need to rewrite the calendar app in angularJS in order to achieve a much better extensibility and maintainability. Combined with the JSON API, it will provide an rich and full-featured easy-to-use interface for our users.
-
-* **Expected results**: 
-  * rewrite calendar webinterface in angularJS (for events as well as calendars itself)
-  * use JSON REST API
-  * make things like attendees, reminders, timezone, etc. available for editing in the webinterface
-  * better handling of recurring events (make it possible to edit only one of a series of events)
-
-* **Knowledge Prerequisite**: PHP on server side and AngularJS on client side
-
-* **Skill level:** medium
-
-* **Mentors**: [Georg Ehrke (@georgehrke)](https://github.com/georgehrke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
-
 # Get rid of index.php within the URL
 
 * **Brief description**: ownCloud is currently having `index.php` in all URLs. For example when accessing the calendar you're opening `/index.php/apps/calendar/` and when sharing a file you're accessing `/index.php/s/{token}`. The goal of this task is to get rid of the `index.php` within the URL and updating all APIs to support this.
@@ -167,3 +113,60 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 * **Skill level:** medium
 
 * **Mentors**: ??
+
+
+# Read later app (similar to [Pocket](http://getpocket.com)/[Instapaper](http://instapaper.com))
+
+* **Brief description:** A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This should integrate with the already existing Bookmarks app, or supersede it. Also it should use the same API as the already existing open source [Wallabag](https://github.com/wallabag/wallabag/) – then we can also use their already existing Android app and browser extensions.
+
+* **Expected results:** Modification of the Bookmarks app to also save and be able to view the content of webpages. Expose the same [API as Wallabag](https://github.com/wallabag/wallabag/issues/414) so that their apps can be reused.
+
+* **Knowledge prerequisite:** Javascript, AngularJS, databases, APIs
+
+* **Difficulty:** medium
+
+* **Mentors:** [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal)
+
+# Music app: playlist functionality
+
+* **Brief description:** The [Music app](https://github.com/owncloud/music) currently just displays your whole music collection. It would be useful to organize this into playlists.
+
+* **Expected results:** Management of playlist inside the Music app. The playlists should be displayed in a sidebar. Playlists consist of songs and need to have a list-like layout (similar to the Files app).
+
+* **Knowledge prerequisite:** PHP, JavaScript, Useful: AngularJS
+
+* **Difficulty:** medium
+
+* **Mentors:** [Morris Jobke (@MorrisJobke)](https://github.com/MorrisJobke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
+
+
+
+# Camera Backup Mobile App
+
+* **Brief description:** The aim of the project is to create a Firefox OS app that automatically uploads pictures and video taken by a Firefox OS device to ownCloud using the protocol WebDAV. This would be similar to the »Instant upload« feature on the Android ownCloud app.
+The [Bitcasa Camera Backup app](https://marketplace.firefox.com/app/bitcasa-1) does a similar thing, but it's not open-source and it only allows to upload to the Bitcasa cloud. But it showcases how the automatic upload could work.
+
+* **Expected results:** Enable people with a Firefox OS device to instantly upload their taken pictures. This should be fully automatic after the initial connection to the ownCloud server.
+Note: the student doesn't need to own a Firefox OS device. Everything can be implemented by using the [Firefox OS simulator plug-in](https://addons.mozilla.org/en-US/firefox/addon/firefox-os-simulator/)
+
+* **Knowledge prerequisite:** We don't require familiarity with Firefox OS or any other mobile platform, but the students needs to have a good knowledge of Javascript and ideally of some JS MVC framework like AngularJS.
+
+* **Skill level:** medium-difficult
+
+* **Mentors:** [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt)
+
+# Calendar app in angularJS
+
+* **Brief description**: The ownCloud [Calendar app](https://github.com/owncloud/calendar) is one of the most used apps we have. We need to rewrite the calendar app in angularJS in order to achieve a much better extensibility and maintainability. Combined with the JSON API, it will provide an rich and full-featured easy-to-use interface for our users.
+
+* **Expected results**: 
+  * rewrite calendar webinterface in angularJS (for events as well as calendars itself)
+  * use JSON REST API
+  * make things like attendees, reminders, timezone, etc. available for editing in the webinterface
+  * better handling of recurring events (make it possible to edit only one of a series of events)
+
+* **Knowledge Prerequisite**: PHP on server side and AngularJS on client side
+
+* **Skill level:** medium
+
+* **Mentors**: [Georg Ehrke (@georgehrke)](https://github.com/georgehrke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
