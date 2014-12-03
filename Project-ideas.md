@@ -135,3 +135,34 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 * **Skill level:** easy
 
 * **Mentors**: [Lukas Reschke (@LukasReschke)](https://github.com/LukasReschke)
+
+
+# Calendar app in angularJS
+
+* **Brief description**: The ownCloud [Calendar app](https://github.com/owncloud/calendar) is one of the most used apps we have. We need to rewrite the calendar app in angularJS in order to achieve a much better extensibility and maintainability. Combined with the JSON API, it will provide an rich and full-featured easy-to-use interface for our users.
+
+* **Expected results**: 
+  * rewrite calendar webinterface in angularJS (for events as well as calendars itself)
+  * use JSON REST API
+  * make things like attendees, reminders, timezone, etc. available for editing in the webinterface
+  * better handling of recurring events (make it possible to edit only one of a series of events)
+
+* **Knowledge Prerequisite**: PHP on server side and AngularJS on client side
+
+* **Skill level:** medium
+
+* **Mentors**: [Georg Ehrke (@georgehrke)](https://github.com/georgehrke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
+
+# Create a dedicated Add-On for Kodi (former XMBC)
+
+* **Brief description**: ownCloud currently has WebDAV, CalDAV, and CardDAV support and an addon supports these standards can be installed on Kodi to access the files and data on your cloud. However, a dedicated [addon](http://kodi.wiki/view/Add-on_development) would be very nice to collect all functionality of ownCloud in one place.
+
+* **Expected results**: 
+  * Allow users to view their files and view them (or play audio/video).
+  * Allow users to view their calendars (maybe readonly would be sufficient at this stage)
+
+* **Knowledge Prerequisite**: XML, Python
+
+* **Skill level:** medium
+
+* **Mentors**: ??
