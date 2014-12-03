@@ -9,6 +9,7 @@ Note: you are welcome to email the mentors of the projects for more information,
 * ~~[Calendar app in angularJS](#wiki-calendar-app-in-angularjs)~~ **(accepted as GSoC 2014 project)**
 * [Browser extensions for ownCloud](#browser-extensions-for-owncloud)
 * [Get rid of index.php within the URL](#get-rid-of-indexphp-within-the-url)
+* [Create a dedicated Add-On for Kodi (former XMBC)](#create-a-dedicated-add-on-for-kodi-former-xmbc)
 
 ## Design
 
