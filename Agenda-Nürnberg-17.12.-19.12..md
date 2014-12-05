@@ -1,0 +1,3 @@
+- inter app communication - https://github.com/owncloud/core/pull/12613 - @butonic
+- finalize unit testing for files_external - @MorrisJobke
+- WebDAV evolution - async operations - @dragotin
