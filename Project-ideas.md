@@ -83,23 +83,6 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 * **Mentors**: [Lukas Reschke (@LukasReschke)](https://github.com/LukasReschke)
 
-
-# Calendar app in angularJS
-
-* **Brief description**: The ownCloud [Calendar app](https://github.com/owncloud/calendar) is one of the most used apps we have. We need to rewrite the calendar app in angularJS in order to achieve a much better extensibility and maintainability. Combined with the JSON API, it will provide an rich and full-featured easy-to-use interface for our users.
-
-* **Expected results**: 
-  * rewrite calendar webinterface in angularJS (for events as well as calendars itself)
-  * use JSON REST API
-  * make things like attendees, reminders, timezone, etc. available for editing in the webinterface
-  * better handling of recurring events (make it possible to edit only one of a series of events)
-
-* **Knowledge Prerequisite**: PHP on server side and AngularJS on client side
-
-* **Skill level:** medium
-
-* **Mentors**: [Georg Ehrke (@georgehrke)](https://github.com/georgehrke), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt)
-
 # Create a dedicated Add-On for Kodi (former XMBC)
 
 * **Brief description**: ownCloud currently has WebDAV, CalDAV, and CardDAV support and an addon supports these standards can be installed on Kodi to access the files and data on your cloud. However, a dedicated [addon](http://kodi.wiki/view/Add-on_development) would be very nice to collect all functionality of ownCloud in one place.
@@ -114,8 +97,9 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 * **Mentors**: ??
 
+# Old Projects
 
-# Read later app (similar to [Pocket](http://getpocket.com)/[Instapaper](http://instapaper.com))
+## Read later app (similar to [Pocket](http://getpocket.com)/[Instapaper](http://instapaper.com))
 
 * **Brief description:** A combination of web and mobile apps which allow people to save websites and articles for later and to read offline. This should integrate with the already existing Bookmarks app, or supersede it. Also it should use the same API as the already existing open source [Wallabag](https://github.com/wallabag/wallabag/) – then we can also use their already existing Android app and browser extensions.
 
@@ -141,7 +125,7 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 
 
-# Camera Backup Mobile App
+## Camera Backup Mobile App
 
 * **Brief description:** The aim of the project is to create a Firefox OS app that automatically uploads pictures and video taken by a Firefox OS device to ownCloud using the protocol WebDAV. This would be similar to the »Instant upload« feature on the Android ownCloud app.
 The [Bitcasa Camera Backup app](https://marketplace.firefox.com/app/bitcasa-1) does a similar thing, but it's not open-source and it only allows to upload to the Bitcasa cloud. But it showcases how the automatic upload could work.
@@ -155,7 +139,7 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 
 * **Mentors:** [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt)
 
-# Calendar app in angularJS
+## Calendar app in angularJS
 
 * **Brief description**: The ownCloud [Calendar app](https://github.com/owncloud/calendar) is one of the most used apps we have. We need to rewrite the calendar app in angularJS in order to achieve a much better extensibility and maintainability. Combined with the JSON API, it will provide an rich and full-featured easy-to-use interface for our users.
 
