@@ -51,8 +51,6 @@ it's definitely a plus if the student has experience with reference management s
 
 * **Mentors:** [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), others?
 
-
-
 # ownCloud as backend for web apps
 
 * **Brief description:** An [unhosted web app](https://unhosted.org/) is an application that runs entirely in the browser. Since unhosted web apps do not have a database or storage server of their own, they rely on the user to connect their own per-user storage at runtime. Also when an application does have a server, it can be more efficient to let the client-side code communicate directly with an API, instead of letting all traffic go via the application server as an extra hop. The idea of this GSoC project is to 1) add CORS headers to the API, 2) add support for the implicit-grant flow to ownCloud's OAuth dialog, and 3) publish a small javascript library that makes it easy to use the ownCloud API in an unhosted web app.
@@ -97,6 +95,22 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 * **Mentors**: ??
 
+# ownCloud as Backup Application
+
+* **Brief description**: ownCloud currently has desktop clients to sync directories/files. It will be good idea to have a new client to use ownCloud as a backup solution. The second option can be a new feature added to existing desktop clients.
+
+* **Expected results**: 
+  * Allow users to choose the directories to backup.
+  * Create a ZIP or TAR.GZ archive and upload it to specified ownCloud server.
+  * Enable users to set up scheduled jobs (once a week, etc.)
+
+* **Knowledge Prerequisite**: C++ (Qt), ownCloud API
+
+* **Skill level:** medium
+
+* **Mentors**: ??
+
+
 # Old Projects
 
 ## Read later app (similar to [Pocket](http://getpocket.com)/[Instapaper](http://instapaper.com))
@@ -111,7 +125,7 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 * **Mentors:** [Jan-Christoph Borchardt (@jancborchardt, design)](http://github.com/jancborchardt), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal)
 
-# Music app: playlist functionality
+## Music app: playlist functionality
 
 * **Brief description:** The [Music app](https://github.com/owncloud/music) currently just displays your whole music collection. It would be useful to organize this into playlists.
 
