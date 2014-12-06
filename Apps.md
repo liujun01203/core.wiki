@@ -1,5 +1,7 @@
 One of the great things about ownCloud is that it’s cross-platform, and more and more apps support it. Much of this is achieved through being open source and using open standards or defining open APIs.
 
+There are many apps available for the web interface to be installed with only some clicks on ownCloud [App Store](http://apps.owncloud.com/). The following apps are the other apps utilizable with ownCloud.
+
 * **whole System**
   * [GNOME Online Accounts](https://wiki.gnome.org/ThreePointSeven/Features/Owncloud) allows you to connect your ownCloud to your GNOME desktop to integrate Files, Contacts, Calendars, Documents and more. See the [blog post by Debarshi](https://debarshiray.wordpress.com/category/gnome/online-accounts/)
   * [KDE WebAccounts](http://www.afiestas.org/webaccounts-making-socialcloud-easier/) is a similar effort to GNOME Online Accounts (is this already working?)
