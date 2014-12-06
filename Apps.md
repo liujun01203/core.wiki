@@ -14,6 +14,7 @@ There are many apps available for the web interface to be installed with only so
   * [ownDrop (OS X)](http://dev.arvid-g.de/ownDrop/), [open source](https://github.com/Leandros/ownDrop), for quick drag&drop upload and link sharing
   * [Syncany](https://www.syncany.org/), [open source](https://github.com/syncany/syncany), encrypts your files before uploading, works with WebDAV
   * [Cargo Dock (Sailfish OS)](http://talk.maemo.org/showthread.php?t=92140), [open source](https://github.com/pycage/cargodock), File Manager
+  * [ShareX (Windows)](http://getsharex.com/): screenshot and screencast recording + quick upload.
 * **[Documents](https://github.com/owncloud/documents)** (WebDAV)
   * can be accessed through the Files clients as well
   * we’re working on deeper integration with GNOME Documents to allow collaborative editing from the desktop, see [the related issue](https://github.com/owncloud/documents/issues/318)
@@ -111,7 +112,6 @@ We should enable other apps (web and desktop) to sync with ownCloud. It’s best
 * **[MindMup](http://www.mindmup.com/)**: mind mapping app. Currently syncs with MindMup storage or Google Drive. You can [vote for ownCloud sync](https://mindmup.uservoice.com/forums/200447-what-should-we-focus-on-next/suggestions/4288847-i-d-like-to-store-my-mindmaps-in-owncloud).
 * **[Open Explorer (Android)](https://play.google.com/store/apps/details?id=org.brandroid.openmanager)**: [open source](https://github.com/BrandroidTools/OpenExplorer), a multi-cloud file manager. Tracked at https://github.com/BrandroidTools/OpenExplorer/issues/113
 * **[Firetext (Firefox OS)](https://marketplace.firefox.com/app/firetext)**: [open source](https://github.com/codexa/firetext) word processor. Tracked at https://github.com/codexa/firetext/issues/169
-* **[ShareX (Windows)](http://getsharex.com/)**: screenshot and screencast recording + quick upload. Tracked at https://github.com/ShareX/ShareX/issues/185
 
 ### Proprietary apps
 
