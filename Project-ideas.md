@@ -7,6 +7,7 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Get rid of index.php within the URL](#get-rid-of-indexphp-within-the-url)
 * [Create a dedicated Add-On for Kodi (former XMBC)](#create-a-dedicated-add-on-for-kodi-former-xmbc)
 * [ownCloud as a Backup Application](#owncloud-as-a-backup-application)
+* [Reveal.js/Impress.js Presentation Editor Integration](#revealjsimpressjs-presentation-editor-integration)
 * ~~[Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)~~ **(accepted as OPW 2014 project)**
 * ~~[Music app: playlist functionality](#wiki-music-app-playlist-functionality)~~ **(accepted as GSoC 2014 project)**
 * ~~[Camera Backup Mobile App](#wiki-camera-backup-mobile-app)~~ **(accepted as OPW 2014 project)**
