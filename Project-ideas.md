@@ -6,6 +6,7 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Browser extensions for ownCloud](#browser-extensions-for-owncloud)
 * [Get rid of index.php within the URL](#get-rid-of-indexphp-within-the-url)
 * [Create a dedicated Add-On for Kodi (former XMBC)](#create-a-dedicated-add-on-for-kodi-former-xmbc)
+* [ownCloud as Backup Application](#owncloud-as-backup-application)
 * ~~[Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)~~ **(accepted as OPW 2014 project)**
 * ~~[Music app: playlist functionality](#wiki-music-app-playlist-functionality)~~ **(accepted as GSoC 2014 project)**
 * ~~[Camera Backup Mobile App](#wiki-camera-backup-mobile-app)~~ **(accepted as OPW 2014 project)**
