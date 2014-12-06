@@ -6,7 +6,7 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Browser extensions for ownCloud](#browser-extensions-for-owncloud)
 * [Get rid of index.php within the URL](#get-rid-of-indexphp-within-the-url)
 * [Create a dedicated Add-On for Kodi (former XMBC)](#create-a-dedicated-add-on-for-kodi-former-xmbc)
-* [ownCloud as Backup Application](#owncloud-as-backup-application)
+* [ownCloud as a Backup Application](#owncloud-as-a-backup-application)
 * ~~[Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)~~ **(accepted as OPW 2014 project)**
 * ~~[Music app: playlist functionality](#wiki-music-app-playlist-functionality)~~ **(accepted as GSoC 2014 project)**
 * ~~[Camera Backup Mobile App](#wiki-camera-backup-mobile-app)~~ **(accepted as OPW 2014 project)**
@@ -96,7 +96,7 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 * **Mentors**: ??
 
-# ownCloud as Backup Application
+# ownCloud as a Backup Application
 
 * **Brief description**: ownCloud currently has desktop clients to sync directories/files. It will be good idea to have a new client to use ownCloud as a backup solution. The second option can be a new feature added to existing desktop clients.
 
@@ -108,6 +108,19 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 * **Knowledge Prerequisite**: C++ (Qt), ownCloud API
 
 * **Skill level:** medium
+
+* **Mentors**: ??
+
+# Reveal.js/Impress.js Presentation Editor Integration
+
+* **Brief description**: [Reveal.js](http://lab.hakim.se/reveal-js/#/)[Impress.js](https://bartaz.github.io/impress.js/) a presentation tool based on the power of CSS3 transforms and transitions in modern browsers. Currently there is a [text-editor for Reveal.js](https://github.com/icewind1991/reveal), but not a GUI. [Strut](https://github.com/tantaman/Strut) can be integrated to use ownCloud for a visual editor.
+
+* **Expected results**: 
+  * Integrate Strut (or Strut2) into ownCloud
+
+* **Knowledge Prerequisite**: JavaScript, CSS, ownCloud app development
+
+* **Skill level:** easy
 
 * **Mentors**: ??
 
