@@ -5,6 +5,7 @@ Update version numbers of:
 * ~~[files_encryption](https://github.com/owncloud/core/blob/master/apps/files_encryption/appinfo/info.xml)~~ Not needed anymore
 * ~~[user_ldap](https://github.com/owncloud/core/blob/master/apps/user_ldap/appinfo/info.xml)~~ Not needed anymore
 * [core version](https://github.com/owncloud/core/blob/master/version.php)
+* [core installation link](https://github.com/owncloud/core/blame/master/README.md#L14)
 
 ## Apps
 
