@@ -26,7 +26,6 @@
 | files_pdfviewer | [@LukasReschke]
 | files_sgfviewer | [@nilsja]
 | files_svgedit | [@CBiX]
-| files_texteditor | [@tomneedham]
 | files_videoviewer | [@VicDeo]
 | firstrunwizard | [@karlitschek]
 | fluxx_compensator | [@arkascha], **New maintainer needed**
@@ -71,6 +70,7 @@
 | /[core] | user_webdavauth | [@karlitschek]
 | /[appframework] | appframework | [@Raydiation]
 | /[apptemplateadvanced] | apptemplateadvanced | [@Raydiation]
+| /[files_texteditor] | files_texteditor | [@tomneedham]
 | /[mail] | mail | *Jakob, Bart, Tom* [@DeepDiver1975]
 | /[mozilla_sync] | mozilla_sync | [@ogasser]
 | /[music] | music | [@MorrisJobke]
@@ -85,6 +85,7 @@
 [core]: https://github.com/owncloud/core/tree/master/apps
 [appframework]: https://github.com/owncloud/appframework
 [apptemplateadvanced]: https://github.com/owncloud/apptemplateadvanced
+[files_texteditor]: https://github.com/owncloud/files_texteditor
 [mail]: https://github.com/owncloud/mail
 [mozilla_sync]: https://github.com/owncloud/mozilla_sync
 [music]: https://github.com/owncloud/music
