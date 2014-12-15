@@ -1,4 +1,5 @@
 ##Features
+* [ownCloud 8.0 Features](https://github.com/owncloud/core/wiki/ownCloud-8-Features)
 * [ownCloud 7.0 Features](https://github.com/owncloud/core/wiki/ownCloud-7-Features)
 * [ownCloud 6.0 Features](https://github.com/owncloud/core/wiki/ownCloud-6-Features)
 * [ownCloud 5.0 Features](https://github.com/owncloud/core/wiki/ownCloud-5-Features)
