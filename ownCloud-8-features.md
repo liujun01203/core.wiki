@@ -1,14 +1,14 @@
 This collects all the new features of ownCloud 8. This will be used for the release announcement.
-Please add your features that are merged here. If they are not merged yet but you plan to before the feature freeze than add a (planed) comment to it.
+Please add your features that are merged here. If they are not merged yet but you plan to before the feature freeze than add a (planned) comment to it.
 
 ### Main Features
-* Favorites (planed)
-* NG Server 2 Server sharing (planed)
+* Favorites https://github.com/owncloud/core/issues/2368 (planned)
+* NG Server 2 Server sharing (planned)
 * Improved apps management page
 * Improved updater app
-* Improved search (planed)
-* Direct download support, Broker (planed)
-* More fain grain storage configuration (planed)
+* Improved search (planned)
+* Direct download support, Broker (planned)
+* More fain grain storage configuration (planned)
 
 ### Minor Features
 * Accessibility improvements (planed)
