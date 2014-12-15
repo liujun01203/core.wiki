@@ -11,7 +11,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * More fain grain storage configuration (planned)
 
 ### Minor Features
-* Accessibility improvements (planed)
+* Accessibility improvements (planned)
 * Improved Documents
 * LDAP optimisations
 * Usermanagement improvements
