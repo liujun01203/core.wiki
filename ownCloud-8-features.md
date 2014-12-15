@@ -1,0 +1,28 @@
+This collects all the new features of ownCloud 8. This will be used for the release announcement.
+Please add your features that are merged here. If they are not merged yet but you plan to before the feature freeze than add a (planed) comment to it.
+
+### Main Features
+* Favorites (planed)
+* NG Server 2 Server sharing (planed)
+* Improved apps management page
+* Improved updater app
+* Improved search (planed)
+* Direct download support, Broker (planed)
+* More fain grain storage configuration (planed)
+
+### Minor Features
+* Accessibility improvements (planed)
+* Improved Documents
+* LDAP optimisations
+* Usermanagement improvements
+* Performance improvements
+
+### Schedule
+* Dec 31th Feature freeze. All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
+* Jan 1th Release ownCloud 8 alpha 1
+* Jan 6th Release ownCloud 8 alpha 2
+* Jan 13th Release ownCloud 8 beta 1  Only important bugfixes are allowed from now on. 
+* Jan 20th Release ownCloud 8 RC 1 Only showstopper bugfixes are allowed from now on. stable8 branches are created.
+* July 27th Release ownCloud 8 RC 2
+* Feb 2nd Final packages
+* Feb 4th Announcement and public availability
