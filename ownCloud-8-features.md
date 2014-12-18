@@ -16,6 +16,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Improved Documents
 * LDAP optimisations
 * Usermanagement improvements
+* Better structured settings and admin page
 * Performance improvements
 
 ### Schedule
