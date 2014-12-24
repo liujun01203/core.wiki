@@ -58,7 +58,7 @@ There are many apps available for the web interface to be installed with only so
   * [Sticky Notes View (GNOME)](https://extensions.gnome.org/extension/568/notes/)
   * [ownNotes (Sailfish OS)](https://openrepos.net/content/khertan/ownnotes), [open source](https://github.com/khertan/ownNotes)
   * App for Windows 8 in development.
-  * [QOwnNotes (Linux, OS X, Windows)](https://github.com/pbek/QOwnNotes), [open source](https://github.com/pbek/QOwnNotes)
+  * [QOwnNotes (Linux, OS X, Windows)](http://www.bekerle.com/QOwnNotes), [QOwnNotes on GitHub](https://github.com/pbek/QOwnNotes)
 * **[Maps](http://github.com/owncloud/maps)** (geojson?)
   * sync favorites, history
   * we’re trying to collaborate with GNOME Maps, Marble, OsmAnd – see [Collaboration of open source maps apps](https://github.com/owncloud/maps/issues)
