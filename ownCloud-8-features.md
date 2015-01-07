@@ -9,6 +9,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Improved search (planned)
 * Direct download support, Broker (planned)
 * More fain grain storage configuration (planned)
+* Provisioning API will be released as part of the community edition
 * Apps can now specify their dependencies in info.xml - see https://github.com/owncloud/documentation/pull/706
 
 ### Minor Features
