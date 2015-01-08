@@ -16,6 +16,8 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Accessibility improvements (planned)
 * Improved Documents
 * LDAP optimisations
+* PDF viewer has been updated to a new version of PDF.js
+* Sharing links are now shorter and "look better"
 * Usermanagement improvements
 * Better structured settings and admin page
 * Performance improvements
