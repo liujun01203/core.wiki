@@ -2,17 +2,16 @@ Update version numbers of:
 
 ## Core
 
-* ~~[files_encryption](https://github.com/owncloud/core/blob/master/apps/files_encryption/appinfo/info.xml)~~ Not needed anymore
-* ~~[user_ldap](https://github.com/owncloud/core/blob/master/apps/user_ldap/appinfo/info.xml)~~ Not needed anymore
 * [core version](https://github.com/owncloud/core/blob/master/version.php)
 * [core installation link](https://github.com/owncloud/core/blame/master/README.md#L14)
+* [core translations link](https://github.com/owncloud/core/blame/master/README.md#L32)
 
 ## Apps
 
 * [contacts](https://github.com/owncloud/contacts/blob/master/appinfo/info.xml#L13)
 * [calendar](https://github.com/owncloud/calendar/blob/master/appinfo/info.xml#L16)
 * [music](https://github.com/owncloud/music#installation) - Doc link
-* [mirall](https://github.com/owncloud/mirall#building-the-source-code) - Doc link
+* [desktop client](https://github.com/owncloud/mirall#building-the-source-code) - Doc link
 
 ## Wiki
 
