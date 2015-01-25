@@ -34,4 +34,4 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Feb *2nd* Final packages
 * Feb *4th* Announcement and public availability
 
-*italic* dates are the planned one, but already some days late.
+*italic* dates are the planned ones, but already some days late.
