@@ -27,9 +27,11 @@ Please add your features that are merged here. If they are not merged yet but yo
 ### Schedule
 * Dec 31th Feature freeze. All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
 * Jan 1th Release ownCloud 8 alpha 1
-* Jan 6th Release ownCloud 8 alpha 2
-* Jan 13th Release ownCloud 8 beta 1  Only important bugfixes are allowed from now on. 
-* Jan 20th Release ownCloud 8 RC 1 Only showstopper bugfixes are allowed from now on. stable8 branches are created.
-* Jan 27th Release ownCloud 8 RC 2
-* Feb 2nd Final packages
-* Feb 4th Announcement and public availability
+* Jan 11th Release ownCloud 8 alpha 2
+* Jan 18th Release ownCloud 8 beta 1  Only important bugfixes are allowed from now on. 
+* Jan *20th* Release ownCloud 8 RC 1 Only showstopper bugfixes are allowed from now on. stable8 branches are created.
+* Jan *27th* Release ownCloud 8 RC 2
+* Feb *2nd* Final packages
+* Feb *4th* Announcement and public availability
+
+*italic* dates are the planned one, but already some days late.
