@@ -6,6 +6,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * NG Server 2 Server sharing (planned)
 * Improved apps management page
 * Improved updater app
+* Improved import for contacts
 * Improved search (planned)
 * Direct download support, Broker (planned)
 * More fine grain storage configuration (planned)
