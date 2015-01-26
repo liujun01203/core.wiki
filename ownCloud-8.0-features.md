@@ -6,7 +6,6 @@ Please add your features that are merged here. If they are not merged yet but yo
 * NG Server 2 Server sharing (planned)
 * Improved apps management page
 * Improved updater app
-* Improved import for contacts
 * Improved search (planned)
 * Direct download support, Broker (planned)
 * More fine grain storage configuration (planned)
@@ -25,6 +24,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Performance improvements
 * App container can now automatically resolve dependencies
 * [Various deprecations and minor features](http://doc.owncloud.org/server/8.0/developer_manual/app/changelog.html)
+* Improved import for contacts
 
 ### Schedule
 * Dec 31th Feature freeze. All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
