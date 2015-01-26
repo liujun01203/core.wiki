@@ -15,7 +15,8 @@ Please add your features that are merged here. If they are not merged yet but yo
 ### Minor Features
 * Accessibility improvements (planned)
 * Improved Documents
-* LDAP optimisations
+* LDAP/AD: command line functions for creating and deleting LDAP configurations.
+* LDAP/AD: subtle configuration wizard improvements, including user name attribute detection.
 * PDF viewer has been updated to a new version of PDF.js
 * Sharing links are now shorter and "look better"
 * Usermanagement improvements
