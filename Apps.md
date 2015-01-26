@@ -72,7 +72,7 @@ There are many apps available for the web interface to be installed with only so
   * [News (Firefox OS)](https://marketplace.firefox.com/app/owncloudnews), [open source](https://github.com/owncloud/news-mobile)
   * [FeedMonkey (Firefox OS)](https://marketplace.firefox.com/app/feedmonkey), [open source](https://github.com/jeena/feedmonkey)
   * [fastReader (Windows Phone)](http://www.windowsphone.com/en-us/store/app/fastreader/e55e696d-aa45-4a49-bb1c-a1fc7fdabec1), closed source
-  * [OwnCloud News Reader (WebOS](http://www.webosnation.com/owncloud-news-reader), [open source](https://bitbucket.org/andpeters/webos-owncloud-news-reader)
+  * [OwnCloud News Reader (WebOS)](http://www.webosnation.com/owncloud-news-reader), [open source](https://bitbucket.org/andpeters/webos-owncloud-news-reader)
   * a Windows 8 app is in development
   * no desktop apps yet, discussion at https://github.com/owncloud/news/issues/509
 * **[Bookmarks](http://github.com/owncloud/bookmarks)** (API?)
