@@ -29,6 +29,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Jan 1th Release ownCloud 8 alpha 1
 * Jan 11th Release ownCloud 8 alpha 2
 * Jan 18th Release ownCloud 8 beta 1  Only important bugfixes are allowed from now on. 
+* Jan 26th Release ownCloud 8 beta 2  Only important bugfixes are allowed from now on. 
 * Jan *20th* Release ownCloud 8 RC 1 Only showstopper bugfixes are allowed from now on. stable8 branches are created.
 * Jan *27th* Release ownCloud 8 RC 2
 * Feb *2nd* Final packages
