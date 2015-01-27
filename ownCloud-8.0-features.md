@@ -23,8 +23,9 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Better structured settings and admin page
 * Performance improvements
 * App container can now automatically resolve dependencies
-* [Various deprecations and minor features](http://doc.owncloud.org/server/8.0/developer_manual/app/changelog.html)
+* [Various app API deprecations and features](http://doc.owncloud.org/server/8.0/developer_manual/app/changelog.html)
 * Improved import for contacts
+* [App development tutorial for building a notes app](http://doc.owncloud.org/server/8.0/developer_manual/app/tutorial.html)
 
 ### Schedule
 * Dec 31th Feature freeze. All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
