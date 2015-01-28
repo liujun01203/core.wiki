@@ -10,12 +10,20 @@ However, students are encouraged to come up with their own project ideas and dis
 * Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
 * Alessandro Cosentino ([@cosenal](https://github.com/cosenal))
 * Thomas Müller ([@DeepDiver](https://github.com/DeepDiver1975))
+* Jos Poortvliet ([@jospoortvliet](https://github.com/jospoortvliet))
 
-# 2014 (current)
+# 2015 (current)
 
-We are participating under openSUSE's umbrella this year (big thanks to openSUSE!).
+We are participating under openSUSE's umbrella again (big thanks to openSUSE!).
+
+### Ideas
+
 
 ### Accepted Proposals  
+
+# Past Projects
+
+### 2014 (*under openSUSE*)
 * [Volkan Gezer](http://volkangezerr.scienceontheweb.net/?dil=en)
   * Playlist Functionality for ownCloud Music App.
   * Mentor: [Morris Jobke](http://kabum.github.io/)
@@ -23,10 +31,6 @@ We are participating under openSUSE's umbrella this year (big thanks to openSUSE
 * [Raghu Nayyar](http://raghunayyar.com)
   * ownCloud Calendar Application in angularJS.
   * Mentor: [Georg Ehrke](http://georgehrke.com/)
-
-
-
-# Past Projects
 
 ### 2013 (*under openSUSE*)
 * [Morris Jobke](http://kabum.github.io/)
