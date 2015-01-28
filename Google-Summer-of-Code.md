@@ -16,10 +16,8 @@ However, students are encouraged to come up with their own project ideas and dis
 
 We are participating under openSUSE's umbrella again (big thanks to openSUSE!).
 
-### Ideas
-
-
 ### Accepted Proposals  
+TBD
 
 # Past Projects
 
