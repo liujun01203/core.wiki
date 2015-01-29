@@ -1,6 +1,7 @@
 Note: you are welcome to email the mentors of the projects for more information, but please add in cc the full list of mentors and do not send distinct emails to each of them. 
 
 ## Coding
+* [New App Store]()
 * [Reference Management App](#wiki-reference-management-app-similar-to-zotero)
 * [ownCloud as backend for web apps](#wiki-owncloud-as-backend-for-web-apps)
 * [Browser extensions for ownCloud](#browser-extensions-for-owncloud)
@@ -17,7 +18,12 @@ Note: you are welcome to email the mentors of the projects for more information,
 
 ## Documentation
 
-
+# New App Store
+* **Brief description:** The current App Store suffers from multiple problems, the biggest being maintainability, ergonomics and duplication. In order to ease app publishing and installation, a new solution should be developed based on Node.js because the traffic is mainly IO intensive. This App Store offers a user signup page and a RESTful API to publish and unpublish apps and retrieve apps and zips. The initial implementation should handle only GitHub but should be extendable by plugins. A [spec is already available](https://github.com/Raydiation/appstore-ng) but can always be adjusted
+* **Expected results:** A RESTful API for managing applications with a web signup for app devs
+* **Knowledge prerequisite:** Node.js, node.js frameworks, RESTful APIs, Git
+* **Difficulty:** medium
+* **Mentors:** [Bernhard Posselt (@Raydiation)](http://github.com/raydiation)
 
 # Browser extensions for ownCloud
 
