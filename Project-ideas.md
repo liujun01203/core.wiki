@@ -1,7 +1,7 @@
 Note: you are welcome to email the mentors of the projects for more information, but please add in cc the full list of mentors and do not send distinct emails to each of them. 
 
 ## Coding
-* [New App Store]()
+* [New App Store](https://github.com/owncloud/core/wiki/Project-ideas#new-app-store)
 * [Reference Management App](#wiki-reference-management-app-similar-to-zotero)
 * [ownCloud as backend for web apps](#wiki-owncloud-as-backend-for-web-apps)
 * [Browser extensions for ownCloud](#browser-extensions-for-owncloud)
