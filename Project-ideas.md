@@ -1,6 +1,7 @@
 Note: you are welcome to email the mentors of the projects for more information, but please add in cc the full list of mentors and do not send distinct emails to each of them. 
 
 ## Coding
+* [API Client Libraries](https://github.com/owncloud/core/wiki/Project-ideas#api-client-libraries)
 * [New App Store](https://github.com/owncloud/core/wiki/Project-ideas#new-app-store)
 * [Reference Management App](#wiki-reference-management-app-similar-to-zotero)
 * [ownCloud as backend for web apps](#wiki-owncloud-as-backend-for-web-apps)
@@ -17,6 +18,14 @@ Note: you are welcome to email the mentors of the projects for more information,
 ## Design
 
 ## Documentation
+
+# API client libraries
+* **Brief description:** ownCloud provides several APIs like WebDAV and OCS to do operations like accessing files, managing shares, managing users, etc. To make it easier for developers to integrate their external applications or scripts with ownCloud, API client libraries should be developed that provide classes/functions that call such APIs in a way that is easy to use for the library user. Such a library should be developed for other programming languages like Ruby, Go, Javascript (Node JS), etc. One example is the [Python ownCloud client library](https://github.com/PVince81/pyocclient). Ideally such libraries should have a similar class/module structure and use similar function names and signatures, for consistency. Test suites must be present to test the provided functions against real ownCloud instances.
+
+* **Expected results:** Write an API client library for a chosen target language that cover files, sharing (and optionally users management too)
+* **Knowledge prerequisite:** Knowledge about the said chosen language and about calling REST APIs
+* **Difficulty:** medium
+* **Mentors:** [Vincent Petry (@PVince81)](http://github.com/PVince81)
 
 # New App Store
 * **Brief description:** The current App Store suffers from multiple problems, the biggest being maintainability, ergonomics and duplication. In order to ease app publishing and installation, a new solution should be developed based on Node.js because the traffic is mainly IO intensive. This App Store offers a user signup page and a RESTful API to publish and unpublish apps and retrieve apps and zips. The initial implementation should handle only GitHub but should be extendable by plugins. A [spec is already available](https://github.com/Raydiation/appstore-ng) but can always be adjusted
