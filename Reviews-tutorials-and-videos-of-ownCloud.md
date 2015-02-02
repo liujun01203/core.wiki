@@ -17,23 +17,27 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 
 ### English
 
-* http://sysmagazine.com/posts/208566/
-* https://www.facebook.com/ownClouders/posts/1480229798911622
-* http://www.davelachapelle.ca/guides/owncloud-ubuntu-nginx-setup-guide/
+#### Reviews
 * http://www.theregister.co.uk/2014/09/08/owncloud_review/
 * http://www.darvilleit.com/get-rid-dropboxboxskydrive-cloud-providers/
+* http://www.computerworld.com/article/2856001/building-a-private-cloud-of-sorts-with-owncloud.html?nsdr=true
+* http://blog.overninethousand.de/owncloud7-review/
+* http://volkangezerr.scienceontheweb.net/icerikgoster.php?tur=ownCloud&id=304
+
+#### Tutorials
+* http://www.severalnines.com/blog/high-availability-file-sync-deploying-owncloud-galera-cluster-mysql-glusterfs 
+* http://krisko210.blogspot.de/2014/05/loadbalancing-owncloud-with-ha-proxy.html
+* [Docker and ownCloud pt 1](http://dischord.org/blog/2013/07/10/docker-and-owncloud/) and [Docker and ownCloud pt 2](http://dischord.org/blog/2013/08/13/docker-and-owncloud-part-2/)
+* [Experience of setting of ownCloud 6 on Debian 7 wheezy](http://sysmagazine.com/posts/208566)
+* http://www.davelachapelle.ca/guides/owncloud-ubuntu-nginx-setup-guide/
 * http://blog.petrockblock.com/2012/08/15/your-own-cloud-server-with-owncloud-on-the-raspberry-pi/
 * http://opensource.com/life/14/12/using-owncloud-integrate-dropbox-google-drive-gnome
-* http://www.computerworld.com/article/2856001/building-a-private-cloud-of-sorts-with-owncloud.html?nsdr=true
-* http://dischord.org/blog/2013/07/10/docker-and-owncloud/ and http://dischord.org/blog/2013/08/13/docker-and-owncloud-part-2/
 * http://knyz.org/blog/owncloud-registration/
 * http://knyz.org/blog/storing-sensitive-data-in-text-files/
 * https://www.howtoforge.com/tutorial/build-your-own-cloud-on-debian-wheezy/
 * http://eiosifidis.blogspot.gr/2014/08/upgrade-openshift-instance-owncloud.html
-* http://blog.overninethousand.de/owncloud7-review/
 * http://eiosifidis.blogspot.gr/2014/08/owncloud-7-on-firefox-os.html
 * http://eiosifidis.blogspot.gr/2014/08/owncloud-web-installer.html
-* http://volkangezerr.scienceontheweb.net/icerikgoster.php?tur=ownCloud&id=304
 
 ### Other languages
 
