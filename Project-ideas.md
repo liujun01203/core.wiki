@@ -186,6 +186,49 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 
 * **Mentors:** [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt)
 
+## Make undo deletion work again
+* **Brief description**: When you delete a file in the web interface, the deletion should take place after 7 seconds undo time, or after performing the next navigation action (whatever comes first). The file should be visibly (but fake) removed from the list instantly, and instantly reappear on undo. More: https://github.com/owncloud/core/issues/119
+
+* **Expected results**: 
+  * TBD
+
+* **Knowledge Prerequisite**: TBD
+
+* **Skill level:** TBD
+
+* **Mentors**: TBD
+
+## Add ActiveSync functionality
+* **Brief description**: It would be great if ownCloud Calendar and Contacts could sync over ActiveSync. This funtionality could be either in one or both of the apps, or in core. More: https://github.com/owncloud/core/issues/3410
+
+* **Expected results**: 
+  * TBD
+
+* **Knowledge Prerequisite**: TBD
+
+* **Skill level:** TBD
+
+* **Mentors**: TBD
+
+## Support for Thunderbird's Filelink feature
+
+* **Brief description**: Filelink is a Thunderbird feature that makes it easy for users to upload large attachments to web-based storage services. Thunderbird supports Box, Dropbox and Yousendit out of the box.
+
+Here is the Mozilla documentation
+https://developer.mozilla.org/en-US/docs/Thunderbird/Filelink_Providers
+
+See https://github.com/owncloud/core/issues/699 for discussion 
+https://github.com/guillaumev/owncloud_for_filelink exists and would be a good base for this
+
+* **Expected results**: 
+  * TBD
+
+* **Knowledge Prerequisite**: PHP on server side, ???
+
+* **Skill level:** TBD
+
+* **Mentors**: TBD
+
 ## Calendar app in angularJS
 
 * **Brief description**: The ownCloud [Calendar app](https://github.com/owncloud/calendar) is one of the most used apps we have. We need to rewrite the calendar app in angularJS in order to achieve a much better extensibility and maintainability. Combined with the JSON API, it will provide an rich and full-featured easy-to-use interface for our users.
