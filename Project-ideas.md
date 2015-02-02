@@ -6,7 +6,6 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Reference Management App](#wiki-reference-management-app-similar-to-zotero)
 * [ownCloud as backend for web apps](#wiki-owncloud-as-backend-for-web-apps)
 * [Browser extensions for ownCloud](#browser-extensions-for-owncloud)
-* [Get rid of index.php within the URL](#get-rid-of-indexphp-within-the-url)
 * [Create a dedicated Add-On for Kodi (former XMBC)](#create-a-dedicated-add-on-for-kodi-former-xmbc)
 * [ownCloud as a Backup Application](#owncloud-as-a-backup-application)
 * [Reveal.js/Impress.js Presentation Editor Integration](#revealjsimpressjs-presentation-editor-integration)
@@ -83,23 +82,6 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 * **Difficulty:** medium/difficult
 
 * **Mentors:** [@michielbdejong](https://github.com/michielbdejong), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt/)
-
-# Get rid of index.php within the URL
-
-* **Brief description**: ownCloud is currently having `index.php` in all URLs. For example when accessing the calendar you're opening `/index.php/apps/calendar/` and when sharing a file you're accessing `/index.php/s/{token}`. The goal of this task is to get rid of the `index.php` within the URL and updating all APIs to support this.
-
-* **Expected results**: 
-  * Create mod_rewrite rules for Apache to get rid of the `index.php` from the URL
-  * Evaluate ways for IIS and nginx how to get red of `index.php` from the URL
-  * Remove all hardcoded appearances of `index.php` from the code.
-  * Update ownCloud APIs to generate correct links
-  * Update ownCloud routing to redirect to URL without index.php
-
-* **Knowledge Prerequisite**: PHP on server side, also some JS
-
-* **Skill level:** easy
-
-* **Mentors**: [Lukas Reschke (@LukasReschke)](https://github.com/LukasReschke)
 
 # Create a dedicated Add-On for Kodi (former XMBC)
 
