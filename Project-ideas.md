@@ -172,7 +172,7 @@ https://github.com/guillaumev/owncloud_for_filelink exists and would be a good b
 
 * **Mentors**: TBD
 
-# Thunderbird's and Instantbird's File Sharing feature
+# [Thunderbird](https://www.mozilla.org/thunderbird/) and [Instantbird](http://Instantbird.com) File Sharing feature
 
 * **Brief description**: File Sharing is an add-on for Thunderbird and Instantbird to share files Drag-on-Drop with ownCloud to the conversation or chat window.
 
