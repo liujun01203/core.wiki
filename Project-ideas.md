@@ -171,7 +171,17 @@ https://github.com/guillaumev/owncloud_for_filelink exists and would be a good b
 
 * **Mentors**: TBD
 
+# Thunderbird's and Instantbird's File Sharing feature
 
+* **Brief description**: File Sharing is an add-on for Thunderbird and Instantbird to share files Drag-on-Drop with ownCloud to the conversation or chat window.
+
+* **Expected results**: Upload the file to ownCloud and share the link into the conversation or chat window with support for all prpls (purple protocols). We can integrate the project "Browser extensions" and "Thunderbird's Filelink" in this project.
+
+* **Knowledge Prerequisite**: PHP on server side, XUL, XPCOM, JS, CSS.
+
+* **Skill level:** Medium
+
+* **Mentors**: ??
 
 # Old Projects
 
