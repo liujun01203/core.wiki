@@ -9,6 +9,11 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Create a dedicated Add-On for Kodi (former XMBC)](#create-a-dedicated-add-on-for-kodi-former-xmbc)
 * [ownCloud as a Backup Application](#owncloud-as-a-backup-application)
 * [Reveal.js/Impress.js Presentation Editor Integration](#revealjsimpressjs-presentation-editor-integration)
+* [Make undo delete work again](#Make-undo-deletion-work-again)
+* [Add ActiveSync support](#Add-ActiveSync-functionality)
+* [Add support for Thunderbird's Filelink feature](#Support-for-Thunderbird's-Filelink-feature)
+
+
 * ~~[Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)~~ **(accepted as OPW 2014 project)**
 * ~~[Music app: playlist functionality](#wiki-music-app-playlist-functionality)~~ **(accepted as GSoC 2014 project)**
 * ~~[Camera Backup Mobile App](#wiki-camera-backup-mobile-app)~~ **(accepted as OPW 2014 project)**
@@ -125,6 +130,50 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 * **Mentors**: ??
 
+# Make undo deletion work again
+* **Brief description**: When you delete a file in the web interface, the deletion should take place after 7 seconds undo time, or after performing the next navigation action (whatever comes first). The file should be visibly (but fake) removed from the list instantly, and instantly reappear on undo. More: https://github.com/owncloud/core/issues/119
+
+* **Expected results**: 
+  * TBD
+
+* **Knowledge Prerequisite**: TBD
+
+* **Skill level:** TBD
+
+* **Mentors**: TBD
+
+# Add ActiveSync functionality
+* **Brief description**: It would be great if ownCloud Calendar and Contacts could sync over ActiveSync. This funtionality could be either in one or both of the apps, or in core. More: https://github.com/owncloud/core/issues/3410
+
+* **Expected results**: 
+  * TBD
+
+* **Knowledge Prerequisite**: TBD
+
+* **Skill level:** TBD
+
+* **Mentors**: TBD
+
+# Support for Thunderbird's Filelink feature
+
+* **Brief description**: Filelink is a Thunderbird feature that makes it easy for users to upload large attachments to web-based storage services. Thunderbird supports Box, Dropbox and Yousendit out of the box.
+
+Here is the Mozilla documentation
+https://developer.mozilla.org/en-US/docs/Thunderbird/Filelink_Providers
+
+See https://github.com/owncloud/core/issues/699 for discussion 
+https://github.com/guillaumev/owncloud_for_filelink exists and would be a good base for this
+
+* **Expected results**: 
+  * TBD
+
+* **Knowledge Prerequisite**: PHP on server side, ???
+
+* **Skill level:** TBD
+
+* **Mentors**: TBD
+
+
 
 # Old Projects
 
@@ -167,49 +216,6 @@ Note: the student doesn't need to own a Firefox OS device. Everything can be imp
 * **Skill level:** medium-difficult
 
 * **Mentors:** [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt)](http://github.com/jancborchardt)
-
-## Make undo deletion work again
-* **Brief description**: When you delete a file in the web interface, the deletion should take place after 7 seconds undo time, or after performing the next navigation action (whatever comes first). The file should be visibly (but fake) removed from the list instantly, and instantly reappear on undo. More: https://github.com/owncloud/core/issues/119
-
-* **Expected results**: 
-  * TBD
-
-* **Knowledge Prerequisite**: TBD
-
-* **Skill level:** TBD
-
-* **Mentors**: TBD
-
-## Add ActiveSync functionality
-* **Brief description**: It would be great if ownCloud Calendar and Contacts could sync over ActiveSync. This funtionality could be either in one or both of the apps, or in core. More: https://github.com/owncloud/core/issues/3410
-
-* **Expected results**: 
-  * TBD
-
-* **Knowledge Prerequisite**: TBD
-
-* **Skill level:** TBD
-
-* **Mentors**: TBD
-
-## Support for Thunderbird's Filelink feature
-
-* **Brief description**: Filelink is a Thunderbird feature that makes it easy for users to upload large attachments to web-based storage services. Thunderbird supports Box, Dropbox and Yousendit out of the box.
-
-Here is the Mozilla documentation
-https://developer.mozilla.org/en-US/docs/Thunderbird/Filelink_Providers
-
-See https://github.com/owncloud/core/issues/699 for discussion 
-https://github.com/guillaumev/owncloud_for_filelink exists and would be a good base for this
-
-* **Expected results**: 
-  * TBD
-
-* **Knowledge Prerequisite**: PHP on server side, ???
-
-* **Skill level:** TBD
-
-* **Mentors**: TBD
 
 ## Calendar app in angularJS
 
