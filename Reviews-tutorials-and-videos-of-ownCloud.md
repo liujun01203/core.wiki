@@ -38,6 +38,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://eiosifidis.blogspot.gr/2014/08/upgrade-openshift-instance-owncloud.html
 * http://eiosifidis.blogspot.gr/2014/08/owncloud-7-on-firefox-os.html
 * http://eiosifidis.blogspot.gr/2014/08/owncloud-web-installer.html
+* https://www.howtoforge.com/how-to-install-owncloud-7-on-ubuntu-14.04
 
 ### Other languages
 
