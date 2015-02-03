@@ -12,6 +12,7 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Make undo delete work again](#Make-undo-deletion-work-again)
 * [Add ActiveSync support](#Add-ActiveSync-functionality)
 * [Add support for Thunderbird's Filelink feature](#Support-for-Thunderbird's-Filelink-feature)
+* [Add support for Instantbird's and Thunderbird's file sharing feature](#thunderbirds-and-instantbirds-file-sharing-feature)
 * ~~[Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)~~ **(accepted as OPW 2014 project)**
 * ~~[Music app: playlist functionality](#wiki-music-app-playlist-functionality)~~ **(accepted as GSoC 2014 project)**
 * ~~[Camera Backup Mobile App](#wiki-camera-backup-mobile-app)~~ **(accepted as OPW 2014 project)**
@@ -177,7 +178,7 @@ https://github.com/guillaumev/owncloud_for_filelink exists and would be a good b
 
 * **Expected results**: Upload the file to ownCloud and share the link into the conversation or chat window with support for all prpls (purple protocols). We can integrate the project "Browser extensions" and "Thunderbird's Filelink" in this project.
 
-* **Knowledge Prerequisite**: PHP on server side, XUL, XPCOM, JS, CSS.
+* **Knowledge Prerequisite**: PHP, XUL, XPCOM, JS, CSS.
 
 * **Skill level:** Medium
 
