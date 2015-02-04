@@ -41,6 +41,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * https://www.howtoforge.com/how-to-install-owncloud-7-on-ubuntu-14.04
 * [DropDropbox episode 1 (video)](http://parabing.com/2014/06/thnd-s01e01/) and [DropDropbox episode 2 (video)](http://parabing.com/2014/07/thnd-s01e02/)
 * http://worldofgnome.org/deploy-your-own-owncloud-in-openshift-sync-gnome-for-free/
+* http://www.lifehacker.com.au/2013/04/how-to-set-up-your-own-private-cloud-storage-service-with-owncloud/
 
 ### Other languages
 
