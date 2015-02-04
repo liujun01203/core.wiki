@@ -7,6 +7,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * [User Demos](https://www.youtube.com/playlist?list=PLtZe22ggl2YDNNs3-qi2RQz9saKJAqxo2)
 * [User Tutorials](https://www.youtube.com/playlist?list=PLtZe22ggl2YBi1u2dH0qg9fgnym5DwYbW)
 * [Community news & reviews](https://www.youtube.com/playlist?list=PLtZe22ggl2YBXnOjwXAjpGYisDQbjuz3X)
+* [DropDropbox episode 1 (video)](http://parabing.com/2014/06/thnd-s01e01/) and [DropDropbox episode 2 (video)](http://parabing.com/2014/07/thnd-s01e02/)
 
 # Articles
 
@@ -39,8 +40,6 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://eiosifidis.blogspot.gr/2014/08/owncloud-7-on-firefox-os.html
 * http://eiosifidis.blogspot.gr/2014/08/owncloud-web-installer.html
 * https://www.howtoforge.com/how-to-install-owncloud-7-on-ubuntu-14.04
-* [DropDropbox episode 1 (video)] http://parabing.com/2014/06/thnd-s01e01/
-* [DropDropbox episode 2 (video)] http://parabing.com/2014/07/thnd-s01e02/
 
 ### Other languages
 
