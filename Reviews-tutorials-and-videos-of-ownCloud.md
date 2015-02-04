@@ -39,6 +39,8 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://eiosifidis.blogspot.gr/2014/08/owncloud-7-on-firefox-os.html
 * http://eiosifidis.blogspot.gr/2014/08/owncloud-web-installer.html
 * https://www.howtoforge.com/how-to-install-owncloud-7-on-ubuntu-14.04
+* [DropDropbox episode 1 (video)] http://parabing.com/2014/06/thnd-s01e01/
+* [DropDropbox episode 2 (video)] http://parabing.com/2014/07/thnd-s01e02/
 
 ### Other languages
 
