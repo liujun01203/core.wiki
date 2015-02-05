@@ -23,6 +23,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.computerworld.com/article/2856001/building-a-private-cloud-of-sorts-with-owncloud.html?nsdr=true
 * http://blog.overninethousand.de/owncloud7-review/
 * http://volkangezerr.scienceontheweb.net/icerikgoster.php?tur=ownCloud&id=304
+* http://blog.jospoortvliet.com/2014/07/owncloud-7-awesomeness.html
 
 #### Tutorials
 * http://www.severalnines.com/blog/high-availability-file-sync-deploying-owncloud-galera-cluster-mysql-glusterfs 
