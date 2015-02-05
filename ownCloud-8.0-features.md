@@ -27,6 +27,10 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Improved import for contacts
 * [App development tutorial for building a notes app](http://doc.owncloud.org/server/8.0/developer_manual/app/tutorial.html)
 
+### Incompatible Changes
+* PHP 5.3 no longer works with ownCloud 8.0, PHP 5.4 is required.
+
+
 ### Schedule
 * Dec 31th Feature freeze. All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
 * Jan 1th Release ownCloud 8.0 alpha 1
