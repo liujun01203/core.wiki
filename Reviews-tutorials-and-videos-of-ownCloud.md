@@ -27,6 +27,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.qoncious.com/questions/seafile-vs-owncloud-comparison-and-review
 * https://addons.mozilla.org/en-US/thunderbird/addon/owncloud-for-filelink/reviews/
 * http://www.backupreview.info/2015/01/28/owncloud-file-sync-and-share-project-turns-five/
+* http://www.linuxjournal.com/content/synchronize-your-life-owncloud
 
 #### Tutorials
 * http://www.severalnines.com/blog/high-availability-file-sync-deploying-owncloud-galera-cluster-mysql-glusterfs 
