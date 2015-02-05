@@ -28,7 +28,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * [App development tutorial for building a notes app](http://doc.owncloud.org/server/8.0/developer_manual/app/tutorial.html)
 
 ### Incompatible Changes
-* PHP 5.3 no longer works with ownCloud 8.0, PHP 5.4 is required.
+* PHP 5.3 no longer works with ownCloud 8.0 -- PHP 5.4 or later is required.
 
 
 ### Schedule
