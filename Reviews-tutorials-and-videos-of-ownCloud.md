@@ -49,6 +49,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.lifehacker.com.au/2013/04/how-to-set-up-your-own-private-cloud-storage-service-with-owncloud/
 * https://www.digitalocean.com/community/tutorials/how-to-install-owncloud-and-configure-owncloud-apps-on-an-ubuntu-12-04-vps
 * http://www.makeuseof.com/tag/build-your-own-cloud-storage-with-raspberry-pi-and-bittorrent-sync/
+* https://www.linode.com/docs/applications/cloud-storage/owncloud-debian-7
 
 ### Other languages
 
