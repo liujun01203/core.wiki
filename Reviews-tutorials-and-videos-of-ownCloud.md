@@ -24,6 +24,9 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://blog.overninethousand.de/owncloud7-review/
 * http://volkangezerr.scienceontheweb.net/icerikgoster.php?tur=ownCloud&id=304
 * http://blog.jospoortvliet.com/2014/07/owncloud-7-awesomeness.html
+* http://www.qoncious.com/questions/seafile-vs-owncloud-comparison-and-review
+* https://addons.mozilla.org/en-US/thunderbird/addon/owncloud-for-filelink/reviews/
+* http://www.backupreview.info/2015/01/28/owncloud-file-sync-and-share-project-turns-five/
 
 #### Tutorials
 * http://www.severalnines.com/blog/high-availability-file-sync-deploying-owncloud-galera-cluster-mysql-glusterfs 
