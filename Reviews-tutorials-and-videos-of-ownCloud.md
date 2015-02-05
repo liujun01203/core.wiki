@@ -52,3 +52,5 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 
 * https://www.der-webcode.de/owncloud-die-eigene-cloud-installieren/
 * http://www.chimerarevo.com/linux/creare-un-cloud-personale-owncloud-180906/
+* http://hipertextual.com/archivo/2014/10/owncloud/
+
