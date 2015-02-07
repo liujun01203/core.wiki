@@ -1,0 +1,1 @@
+http://www.techjawab.com/2014/08/how-to-setup-owncloud-7-on-raspberry-pi.html
