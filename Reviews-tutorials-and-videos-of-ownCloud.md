@@ -59,4 +59,6 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.chimerarevo.com/linux/creare-un-cloud-personale-owncloud-180906/
 * http://hipertextual.com/archivo/2014/10/owncloud/
 * http://www.linuxinsider.gr/forum/8957/owncloud-ftiaxe-diko-soy-cloud
+* http://www.pcwelt.de/ratgeber/Der-perfekte-Speicher-Die-eigene-Cloud-als-Datenspeicher-9036398.html (german)
+
 
