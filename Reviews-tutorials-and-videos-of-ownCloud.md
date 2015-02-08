@@ -52,6 +52,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.makeuseof.com/tag/build-your-own-cloud-storage-with-raspberry-pi-and-bittorrent-sync/
 * https://www.linode.com/docs/applications/cloud-storage/owncloud-debian-7
 * https://blog.safaribooksonline.com/2014/11/29/ditching-dropbox-encrypted-sync-folders/
+* http://youtu.be/9hYTyJsewg8
 
 ### Other languages
 
