@@ -16,6 +16,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 
 #### Reviews
 * http://news.softpedia.com/news/ownCloud-Server-8-Officially-Released-a-Self-Hosted-Dropbox-Alternative-472587.shtml
+* http://www.itworld.com/article/2881198/with-version-8-owncloud-becomes-a-viable-google-drive-replacement.html
 
 ## ownCloud 7 and older
 
