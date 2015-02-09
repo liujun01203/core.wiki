@@ -12,6 +12,10 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 
 ## ownCloud 8
 
+### English
+
+#### Reviews
+* http://news.softpedia.com/news/ownCloud-Server-8-Officially-Released-a-Self-Hosted-Dropbox-Alternative-472587.shtml
 
 ## ownCloud 7 and older
 
