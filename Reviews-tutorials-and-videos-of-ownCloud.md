@@ -54,6 +54,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * https://blog.safaribooksonline.com/2014/11/29/ditching-dropbox-encrypted-sync-folders/
 * http://youtu.be/9hYTyJsewg8
 * https://www.en0ch.se/owncloud_/installation/
+* https://www.en0ch.se/owncloud_/pre-configured-owncloud-installaton/
 
 ### Other languages
 
