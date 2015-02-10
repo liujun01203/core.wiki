@@ -67,7 +67,7 @@ The ownCloud reference app will help the users to collect, handle and sync metad
 * **Expected results:** The project consists of implementing an ownCloud app to store metadata from research articles and, if time permits, a browser (Firefox/Chrome) plugin that interfaces the app.
 The ownCloud app needs to do at least the following things: 1) scan ownCloud filesystem (or a selected folder) for PDF files; 2) extract metadata from these files using some PHP library, such as [pdfparser](https://github.com/smalot/pdfparser); 3) allow the user to annotate pdf files and store annotations (the format of which needs to be decided). 
 
-* **Alternative suggestion:** making only ownCloud based UI for native Zotero WebDAV data. Zotero already excels in web clipping and organizing, but lacks comfortable data storage solutions, and still has no decent web interface. OwnCloud app could fill the gap.
+* **Alternative suggestion:** making ownCloud based UI for native Zotero WebDAV data. Zotero already excels in web clipping and organizing, but lacks comfortable data storage solutions, and still has no independent web interface. OwnCloud app could fill the gap.
 
 * **Future development:** Interfacing this app with other existing reference manager (both desktop and mobile)
 
