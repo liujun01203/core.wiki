@@ -21,7 +21,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.phoronix.com/scan.php?page=news_item&px=ownCloud-8-Released
 * http://www.efytimes.com/e1/fullnews.asp?edid=159948
 * http://www.linuxveda.com/2015/02/10/owncloud-server-8-released-brings-federated-cloud-sharing/
-
+* http://m.webupd8.org/2015/02/owncloud-8-server-released-with.html?m=1
 
 #### Tutorials
 * https://www.computersnyou.com/4468/install-owncloud-8-server-ubuntu/
