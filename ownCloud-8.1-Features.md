@@ -1,0 +1,15 @@
+This collects all the new features of ownCloud 8.1. This will be used for the release announcement.
+Please add your features that are merged here. If they are not merged yet but you plan to before the feature freeze than add a (planned) comment to it.
+
+### Main Features
+* SFTP external storage with SSH key (https://github.com/owncloud/core/pull/13190)
+
+### Minor Features
+* TODO
+
+### Incompatible Changes
+* TODO
+
+### Schedule
+* TODO
+
