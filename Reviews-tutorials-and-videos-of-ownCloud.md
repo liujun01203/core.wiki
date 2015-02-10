@@ -20,6 +20,9 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.wdrb.com/story/28057182/self-hosted-owncloud-server-8-offers-faster-easier-file-sync-and-share-with-federated-cloud-sharing
 * http://www.phoronix.com/scan.php?page=news_item&px=ownCloud-8-Released
 
+#### Tutorials
+* https://www.computersnyou.com/4468/install-owncloud-8-server-ubuntu/
+
 ## ownCloud 7 and older
 
 ### English
