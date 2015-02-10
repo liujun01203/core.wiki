@@ -19,6 +19,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.itworld.com/article/2881198/with-version-8-owncloud-becomes-a-viable-google-drive-replacement.html
 * http://www.wdrb.com/story/28057182/self-hosted-owncloud-server-8-offers-faster-easier-file-sync-and-share-with-federated-cloud-sharing
 * http://www.phoronix.com/scan.php?page=news_item&px=ownCloud-8-Released
+* http://www.efytimes.com/e1/fullnews.asp?edid=159948
 
 #### Tutorials
 * https://www.computersnyou.com/4468/install-owncloud-8-server-ubuntu/
