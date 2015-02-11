@@ -11,6 +11,7 @@ However, students are encouraged to come up with their own project ideas and dis
 * Alessandro Cosentino ([@cosenal](https://github.com/cosenal))
 * Thomas Müller ([@DeepDiver](https://github.com/DeepDiver1975))
 * Jos Poortvliet ([@jospoortvliet](https://github.com/jospoortvliet))
+* Raghu Nayyar ([@raghunayyar](https://github.com/raghunayyar))
 
 # 2015 (current)
 
