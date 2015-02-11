@@ -68,6 +68,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://youtu.be/9hYTyJsewg8
 * https://www.en0ch.se/owncloud_/installation/
 * https://www.en0ch.se/owncloud_/pre-configured-owncloud-installaton/
+* http://i-pholta.rhcloud.com/?p=168
 
 ### Other languages
 
