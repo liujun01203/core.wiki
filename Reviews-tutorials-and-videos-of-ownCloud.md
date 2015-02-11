@@ -25,8 +25,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 
 #### Tutorials
 * https://www.computersnyou.com/4468/install-owncloud-8-server-ubuntu/
-
-## ownCloud 7 and older
+* http://ubos.net/blog/2015/02/10/owncloud8-on-ubos/## ownCloud 7 and older
 
 ### English
 
