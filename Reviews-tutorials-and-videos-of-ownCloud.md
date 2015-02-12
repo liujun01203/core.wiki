@@ -35,6 +35,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.nextinpact.com/news/93012-owncloud-8-gestion-favoris-recherche-et-partage-fichiers-ameliores.htm
 * http://www.it-connect.fr/sortie-de-owncloud-8-le-point-sur-les-nouveautes/
 * http://ubunlog.com/owncloud-8-la-nueva-solucion-para-la-nube-casera/
+* http://www.redeszone.net/2015/02/10/owncloud-8-ya-se-encuentra-disponible/
 
 ## ownCloud 7 and older
 
