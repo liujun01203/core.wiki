@@ -36,6 +36,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.it-connect.fr/sortie-de-owncloud-8-le-point-sur-les-nouveautes/
 * http://ubunlog.com/owncloud-8-la-nueva-solucion-para-la-nube-casera/
 * http://www.redeszone.net/2015/02/10/owncloud-8-ya-se-encuentra-disponible/
+* http://www.macg.co/logiciels/2015/02/le-nuage-personnel-owncloud-8-met-laccent-sur-le-partage-87230
 
 ## ownCloud 7 and older
 
