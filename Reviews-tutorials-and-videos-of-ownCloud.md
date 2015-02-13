@@ -58,6 +58,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.zdnet.com/article/open-source-iaas-owncloud-7-enterprise-edition-arrives/
 
 #### Tutorials
+* [hardware hacking: setting up so that the computer turns on whenever an ownCloud request is made](http://www.domstyle.net/blog/2013/02/18/dropping-dropbox-hardware-hacking/)
 * http://www.severalnines.com/blog/high-availability-file-sync-deploying-owncloud-galera-cluster-mysql-glusterfs 
 * http://krisko210.blogspot.de/2014/05/loadbalancing-owncloud-with-ha-proxy.html
 * [Docker and ownCloud pt 1](http://dischord.org/blog/2013/07/10/docker-and-owncloud/) and [Docker and ownCloud pt 2](http://dischord.org/blog/2013/08/13/docker-and-owncloud-part-2/)
@@ -79,11 +80,9 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.makeuseof.com/tag/build-your-own-cloud-storage-with-raspberry-pi-and-bittorrent-sync/
 * https://www.linode.com/docs/applications/cloud-storage/owncloud-debian-7
 * https://blog.safaribooksonline.com/2014/11/29/ditching-dropbox-encrypted-sync-folders/
-* http://youtu.be/9hYTyJsewg8
 * https://www.en0ch.se/owncloud_/installation/
 * https://www.en0ch.se/owncloud_/pre-configured-owncloud-installaton/
 * http://i-pholta.rhcloud.com/?p=168
-
 ### Other languages
 
 * https://www.der-webcode.de/owncloud-die-eigene-cloud-installieren/
