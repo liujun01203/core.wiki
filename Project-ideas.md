@@ -9,7 +9,7 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Create a dedicated Add-On for Kodi (former XMBC)](#create-a-dedicated-add-on-for-kodi-former-xmbc)
 * [ownCloud as a Backup Application](#owncloud-as-a-backup-application)
 * [Reveal.js/Impress.js Presentation Editor Integration](#revealjsimpressjs-presentation-editor-integration)
-* [Make undo delete work again](#Make-undo-deletion-work-again)
+* [Make undo delete work again](#make-undo-deletion-work-again)
 * [Add ActiveSync support](#Add-ActiveSync-functionality)
 * [Add support for Thunderbird's Filelink feature](#Support-for-Thunderbird's-Filelink-feature)
 * [Add support for Instantbird's and Thunderbird's file sharing feature](#thunderbird-and-instantbird-file-sharing-feature)
