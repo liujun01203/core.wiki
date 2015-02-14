@@ -89,7 +89,7 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 * **Difficulty:** medium/difficult
 
-* **Mentors:** [@michielbdejong](https://github.com/michielbdejong), [Alessandro Cosentino (@cosenal)](http://github.com/cosenal), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt/)
+* **Mentors:** [@michielbdejong](https://github.com/michielbdejong), [Jan-Christoph Borchardt (@jancborchardt, design)](https://github.com/jancborchardt/)
 
 # Create a dedicated Add-On for Kodi (former XMBC)
 
