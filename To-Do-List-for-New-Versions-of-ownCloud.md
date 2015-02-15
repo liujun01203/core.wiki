@@ -8,8 +8,8 @@ Update version numbers of:
 
 ## Apps
 
-* [contacts](https://github.com/owncloud/contacts/blob/master/appinfo/info.xml#L13)
-* [calendar](https://github.com/owncloud/calendar/blob/master/appinfo/info.xml#L16)
+* [contacts](https://github.com/owncloud/contacts/blob/master/appinfo/info.xml#L11)
+* [calendar](https://github.com/owncloud/calendar/blob/master/appinfo/info.xml#L14)
 * [music](https://github.com/owncloud/music#installation) - Doc link
 * [desktop client](https://github.com/owncloud/mirall#building-the-source-code) - Doc link
 
@@ -36,4 +36,8 @@ Update version numbers of:
 
 * [conf.py](https://github.com/owncloud/documentation/blob/master/developer_manual/conf.py#L44-L53)
 * [conf.py](https://github.com/owncloud/documentation/blob/master/developer_manual/conf.py#L257)
-* [devenv.rst](https://github.com/owncloud/documentation/blame/master/developer_manual/general/devenv.rst#L21)
+* [devenv.rst](https://github.com/owncloud/documentation/blame/master/developer_manual/general/devenv.rst#L22)
+
+## Website
+
+* [strings.php](https://github.com/owncloud/owncloud.org/blob/master/strings.php)
