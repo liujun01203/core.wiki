@@ -39,7 +39,6 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.aelog.org/install-owncloud-in-a-subdirectory-using-nginx/
 * https://debiantalk.wordpress.com/2015/02/17/how-to-install-owncloud-8-community/
 * [How to set up a secure Raspberry Pi web server, mail server and Owncloud installation](https://pestmeester.nl/)
-* http://www.linuxuser.co.uk/tutorials/raspberry-pi-private-cloud
 
 ### Other languages
 * [insomnia.gr](http://www.insomnia.gr/topic/559315-%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CF%8C%CF%81%CE%B7%CF%83%CE%B5-%CE%B7-%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-owncloud-8-%CF%80%CF%81%CE%BF%CF%83%CF%86%CE%AD%CF%81%CE%B5%CE%B9-%CE%B3%CF%81%CE%B7%CE%B3%CE%BF%CF%81%CF%8C%CF%84%CE%B5%CF%81%CE%BF/)
@@ -68,6 +67,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.backupreview.info/2015/01/28/owncloud-file-sync-and-share-project-turns-five/
 * http://www.linuxjournal.com/content/synchronize-your-life-owncloud
 * http://www.zdnet.com/article/open-source-iaas-owncloud-7-enterprise-edition-arrives/
+* http://www.pcworld.com/article/2845072/ubuntu-owncloud-and-a-hidden-dark-side-of-linux-software-repositories.html
 
 #### Tutorials
 * [hardware hacking: setting up so that the computer turns on whenever an ownCloud request is made](http://www.domstyle.net/blog/2013/02/18/dropping-dropbox-hardware-hacking/)
@@ -96,6 +96,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * https://www.en0ch.se/owncloud_/pre-configured-owncloud-installaton/
 * http://i-pholta.rhcloud.com/?p=168
 * https://chubbable.com/htpc-file-server-combo-setup-guide
+* http://www.linuxuser.co.uk/tutorials/raspberry-pi-private-cloud
 
 ### Other languages
 
