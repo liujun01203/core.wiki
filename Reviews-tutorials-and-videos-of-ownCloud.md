@@ -98,6 +98,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://i-pholta.rhcloud.com/?p=168
 * https://chubbable.com/htpc-file-server-combo-setup-guide
 * http://www.linuxuser.co.uk/tutorials/raspberry-pi-private-cloud
+* https://forums.plex.tv/index.php/topic/122706-plex-media-server-on-ubuntu-1404-and-owncloud/
 
 ### Other languages
 
