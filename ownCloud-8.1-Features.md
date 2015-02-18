@@ -8,11 +8,6 @@ Please add your features that are merged here. If they are not merged yet but yo
 * TODO
 
 ### Incompatible Changes
-* 
-
-#### Users
-##### …
-
 #### Developers
 ##### Non public API
 * OC_Request is gone and replaced by public API (`IRequest`)
