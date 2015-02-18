@@ -94,6 +94,8 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * https://www.en0ch.se/owncloud_/installation/
 * https://www.en0ch.se/owncloud_/pre-configured-owncloud-installaton/
 * http://i-pholta.rhcloud.com/?p=168
+* https://chubbable.com/htpc-file-server-combo-setup-guide
+
 ### Other languages
 
 * https://www.der-webcode.de/owncloud-die-eigene-cloud-installieren/
