@@ -50,6 +50,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.macg.co/logiciels/2015/02/le-nuage-personnel-owncloud-8-met-laccent-sur-le-partage-87230
 * http://pplware.sapo.pt/internet/owncloud-8-ainda-nao-criou-a-sua-propria-cloud/
 * http://www.it-connect.fr/installation-downcloud-sous-debian/
+* https://www.der-webcode.de/owncloud-8-neue-version-steht-den-startloechern/
 
 ## ownCloud 7 and older
 
@@ -106,4 +107,3 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.linuxinsider.gr/forum/8957/owncloud-ftiaxe-diko-soy-cloud
 * http://www.pcwelt.de/ratgeber/Der-perfekte-Speicher-Die-eigene-Cloud-als-Datenspeicher-9036398.html (german)
 * http://www.giga.de/games/musik/internet/owncloud-den-eigenen-cloud-speicher-einrichten-so-gehts/ (german - sehr umfangreich)
-
