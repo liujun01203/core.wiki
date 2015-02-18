@@ -54,6 +54,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.opennet.ru/opennews/art.shtml?num=41637
 * http://eiosifidis.blogspot.gr/2015/02/owncloud-8.html
 * http://lignux.com/ya-llego-owncloud-8/
+* http://www.linux-magazin.de/NEWS/Owncloud-Server-8-vorgestellt
 
 ## ownCloud 7 and older
 
