@@ -11,7 +11,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * 
 
 #### Security
-* The default Content-Security-Policy of AppFramework apps is now stricter but can be adjusted by developers
+* The default Content-Security-Policy of AppFramework apps is now stricter but can be adjusted by developers. See https://github.com/owncloud/core/pull/13989
 
 ### Schedule
 * TODO
