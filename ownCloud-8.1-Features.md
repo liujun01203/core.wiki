@@ -10,8 +10,8 @@ Please add your features that are merged here. If they are not merged yet but yo
 ### Incompatible Changes
 * 
 
-#### Users: Security
-* 
+#### Users
+##### …
 
 #### Developers
 ##### Non public API
