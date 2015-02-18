@@ -13,7 +13,11 @@ Please add your features that are merged here. If they are not merged yet but yo
 #### Users: Security
 * 
 
-#### Developers: Security
+#### Developers
+##### Non public API
+* OC_Request is gone and replaced by public API (`IRequest`)
+
+##### Security
 * The default Content-Security-Policy of AppFramework apps is now stricter but can be adjusted by developers. See https://github.com/owncloud/core/pull/13989
 * Parameters passed to `OC.generateUrl` are now automatically encoded, this behaviour can be adjusted by developers. See https://github.com/owncloud/core/pull/14266
 * Views constructed by `OC\Files\View` do not allow directory traversals anymore in the constructor. See https://github.com/owncloud/core/pull/14342
