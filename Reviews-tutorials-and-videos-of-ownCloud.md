@@ -56,6 +56,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://lignux.com/ya-llego-owncloud-8/
 * http://www.linux-magazin.de/NEWS/Owncloud-Server-8-vorgestellt
 * http://www.heise.de/open/meldung/OwnCloud-8-erleichtert-Zusammenarbeit-mehrerer-Cloud-Server-2544559.html
+* https://www.bitblokes.de/2015/02/owncloud-8-server-ist-fertig-und-ausgegeben/
 
 ## ownCloud 7 and older
 
