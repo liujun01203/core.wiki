@@ -10,7 +10,10 @@ Please add your features that are merged here. If they are not merged yet but yo
 ### Incompatible Changes
 * 
 
-#### Security
+#### Users: Security
+* 
+
+#### Developers: Security
 * The default Content-Security-Policy of AppFramework apps is now stricter but can be adjusted by developers. See https://github.com/owncloud/core/pull/13989
 * Parameters passed to `OC.generateUrl` are now automatically encoded, this behaviour can be adjusted by developers. See https://github.com/owncloud/core/pull/14266
 * Views constructed by `OC\Files\View` do not allow directory traversals anymore in the constructor. See https://github.com/owncloud/core/pull/14342
