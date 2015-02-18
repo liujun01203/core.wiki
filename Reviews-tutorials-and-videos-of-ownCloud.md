@@ -51,6 +51,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://pplware.sapo.pt/internet/owncloud-8-ainda-nao-criou-a-sua-propria-cloud/
 * http://www.it-connect.fr/installation-downcloud-sous-debian/
 * https://www.der-webcode.de/owncloud-8-neue-version-steht-den-startloechern/
+* http://www.opennet.ru/opennews/art.shtml?num=41637
 
 ## ownCloud 7 and older
 
