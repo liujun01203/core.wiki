@@ -16,6 +16,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 #### Developers
 ##### Public API
 * \OCP\Json is now deprecated (https://github.com/owncloud/core/pull/14129)
+
 ##### Non public API
 * OC_Request is gone and replaced by public API (`IRequest`)
 * \OC_Json is now deprecated (https://github.com/owncloud/core/pull/14129)
