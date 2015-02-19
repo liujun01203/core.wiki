@@ -19,6 +19,7 @@ Update version numbers of:
 
 ## Documentation
 
+* [robots.txt](http://doc.owncloud.org/robots.txt)
 * [conf.py](https://github.com/owncloud/documentation/blob/master/index/conf.py#L44)
 * [index.rst](https://github.com/owncloud/documentation/blob/master/index/index.rst)
 
