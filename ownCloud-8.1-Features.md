@@ -25,6 +25,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Parameters passed to `OC.generateUrl` are now automatically encoded, this behaviour can be adjusted by developers. See https://github.com/owncloud/core/pull/14266
 * Views constructed by `OC\Files\View` do not allow directory traversals anymore in the constructor. See https://github.com/owncloud/core/pull/14342
 * The CSRF token may now contain not URL compatible characters (for example the plus sign: `+`), developers have to ensure that the CSRF token is encoded properly before using it in URIs.
+* The default RNG now returns all valid base64 characters
 
 ### Schedule
 * TODO
