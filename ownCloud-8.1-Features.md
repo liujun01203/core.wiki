@@ -12,6 +12,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 #### Administrators
 ##### Security
 * The `.htaccess` and `index.html` in the data directory is now updated after every update. Administrators are encouraged to verify that they don't have any manual modifications done in there.
+* The SabreDAV browser at `/remote.php/webdav` has been removed
 
 #### Developers
 ##### Public API
