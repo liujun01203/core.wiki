@@ -14,8 +14,11 @@ Please add your features that are merged here. If they are not merged yet but yo
 * The `.htaccess` and `index.html` in the data directory is now updated after every update. Administrators are encouraged to verify that they don't have any manual modifications done in there.
 
 #### Developers
+##### Public API
+* \OCP\Json is now deprecated (https://github.com/owncloud/core/pull/14129)
 ##### Non public API
 * OC_Request is gone and replaced by public API (`IRequest`)
+* \OC_Json is now deprecated (https://github.com/owncloud/core/pull/14129)
 
 ##### Security
 * The default Content-Security-Policy of AppFramework apps is now stricter but can be adjusted by developers. See https://github.com/owncloud/core/pull/13989
