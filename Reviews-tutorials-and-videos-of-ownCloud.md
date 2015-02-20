@@ -61,6 +61,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.heise.de/open/meldung/OwnCloud-8-erleichtert-Zusammenarbeit-mehrerer-Cloud-Server-2544559.html
 * https://www.bitblokes.de/2015/02/owncloud-8-server-ist-fertig-und-ausgegeben/
 * https://www.axarnet.es/blog/instalaci%C3%B3n-de-owncloud-en-un-vps/
+* http://www.joergermeister.de/owncloud-auf-dem-windows-8-homeserver-mit-xampp-teil-1/
 
 ## ownCloud 7 and older
 
