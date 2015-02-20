@@ -29,7 +29,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Views constructed by `OC\Files\View` do not allow directory traversals anymore in the constructor. See https://github.com/owncloud/core/pull/14342
 * The CSRF token may now contain not URL compatible characters (for example the plus sign: `+`), developers have to ensure that the CSRF token is encoded properly before using it in URIs.
 * The default RNG now returns all valid base64 characters
-
+* `OC.msg` escapes the message now by default (see https://github.com/owncloud/core/pull/14208)
 ### Schedule
 * TODO
 
