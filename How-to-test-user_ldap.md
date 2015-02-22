@@ -40,6 +40,8 @@ Tested config:
 * Group Filter: not needed
 * Advanced -> Directory Settings -> User Display Name Field: `displayName` (camelCase ;))
 
+# How to login as LDAP user
+Every zombie has a user name (e.g. zombie294), which you can use to login on ownCloud. As password use the username. You can find all usernames with PHPLDAPAdmin
 
 # Happy Testing
 
