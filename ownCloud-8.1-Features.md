@@ -14,6 +14,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * The `.htaccess` and `index.html` in the data directory is now updated after every update. Administrators are encouraged to verify that they don't have any manual modifications done in there.
 * The SabreDAV browser at `/remote.php/webdav` has been removed. Only pure WebDAV access is permitted anylonger.
 * Using ownCloud without a trusted_domain will not work anymore (except for whitelisted items such as local loopback addresses)
+* The logging format for failed logins has changed and considers now the proxy configuration in the config file
 
 #### Developers
 ##### Public API
