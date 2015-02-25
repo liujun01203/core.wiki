@@ -69,6 +69,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * https://www.bitblokes.de/2015/02/owncloud-8-server-ist-fertig-und-ausgegeben/
 * https://www.axarnet.es/blog/instalaci%C3%B3n-de-owncloud-en-un-vps/
 * http://www.joergermeister.de/owncloud-auf-dem-windows-8-homeserver-mit-xampp-teil-1/
+* http://sharepointsocial.de/2015/02/24/produkt-analyse-owncloud-enterprise-edition/
 
 ## ownCloud 7 and older
 
