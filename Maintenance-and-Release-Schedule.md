@@ -29,3 +29,9 @@ Release | Q1/2015 | Q2 | Q3 | Q4 | Q1/2016 | Q2 | Q3 | Q4 | Q1/2017 | Q2 | Q3 | 
    8.2  | | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
    8.3  | | | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
    9.0  | | | | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
+
+_Legend_:
+* **U,B&S** - Update, Bug & Security fixes
+* **B&S** - Bug & Security fixes
+* **S** - Only Security fixes
+* **EoL** - End of Life
