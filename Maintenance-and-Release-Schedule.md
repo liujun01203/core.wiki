@@ -45,3 +45,21 @@ _Legend_:
 * **B&S** - Bug & Security fixes
 * **S** - Only Security fixes
 * **EoL** - End of Life
+
+## Schedules
+
+* **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
+* **Beta release** Only important bugfixes are allowed from now on.
+* **RC release** Only showstopper bugfixes are allowed from now on. stable branches are created.
+
+### ownCloud 8.0
+
+* Feature freeze: 2014-12-31
+* 8.0.0alpha1: 2015-01-01
+* 8.0.0alpha2: 2015-01-11
+* 8.0.0beta1: 2015-01-18
+* 8.0.0beta2: 2015-01-26
+* 8.0.0rc1: 2015-01-28
+* 8.0.0: 2015-02-06 (final packages)
+* 8.0.0: 2015-02-09 (public announcement)
+
