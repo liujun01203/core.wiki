@@ -12,6 +12,12 @@ In 2015 these version will be in the 8.-series, 2016 in the 9.-series, but keep 
 
 Starting with it is planned to support upgrades between any major versions. Then it is no more required to take the full upgrade path like before (5 -> 6 -> 7 -> 8), but you should be able to upgrade from 8.0 to 8.3 to 9.1.
 
+### End of Life
+
+To get a rough estimation of the End of Life of an ownCloud version: Go to the beginning of the next quarter after the release of a version and add 18 months.
+
+Example: ownCloud 8.0 was released in the beginning of Februaray 2015. The next quarter starts in April 2015 and adding 18 months result in Oktober 2016.
+
 ## Maintenance
 
 Each ownCloud version will be **maintained for 18 months**. In the first 6 months minor updates, bug fixes and security fixes will be included. In the next 6 months only bug fixes and security fixes will be included in the maintenance releases and in the last 6 months only security fixes will be shipped.
