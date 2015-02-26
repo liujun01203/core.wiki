@@ -4,9 +4,9 @@
 
 Since ownCloud 8.0 new releases will be made on a time base. Therefore a new **major** version of ownCloud will be released **every 3 months**. As this would be result in a significant version number increase ownCloud will change the first number of the version just once a year and the second number for each release. 
 
-Each Year there will be 4 major ownCloud versions: x.0 will be released in Q1 (~ End of January), x.1 in Q2 (~ End of April), x.2 in Q3 (~ End of July) and x.3 in Q4 (~ End of October).
+Each year there will be four major ownCloud versions: x.0 will be released in Q1 (~ End of January), x.1 in Q2 (~ End of April), x.2 in Q3 (~ End of July) and x.3 in Q4 (~ End of October).
 
-In 2015 these version will be in the 8.-series, 2016 in the 9.-series, but keep in mind that every release is a major upgrade.
+In 2015 these version will be in the 8.-series, 2016 in the 9.-series, ... but keep in mind that every release is a major upgrade.
 
 ### Upgrades between releases
 
