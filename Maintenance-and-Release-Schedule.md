@@ -1,5 +1,14 @@
 # Maintenance and Release Schedule
 
+## Overview
+
+         | release date   | end of life | current minor version | next minor version
+---------|---------------:|------------:|----------------------:|-------------------:
+5.0      | 2013-03-14     | 2015-02     | 5.0.18 (2014-11-13)   | *5.0.19 (2015-03)*
+6.0      | 2013-12-11     | 2015-06     | 6.0.6 (2014-11-13)    | *6.0.7  (2015-03)*
+7.0      | 2014-06-23     | 2016-01     | 7.0.4 (2014-12-09)    | *7.0.5  (2015-03)*
+8.0      | 2015-02-09     | 2016-10     | 8.0.0 (2015-02-09)    | *8.0.1  (2015-03)*
+
 ## Releases
 
 Since ownCloud 8.0 new releases will be made on a time base. Therefore a new **major** version of ownCloud will be released **every 3 months**. As this would be result in a significant version number increase ownCloud will change the first number of the version just once a year and the second number for each release. 
@@ -47,13 +56,6 @@ _Legend_:
 * **EoL** - End of Life
 
 ## Schedules
-
-         | release date   | end of life | current minor version | next minor version
----------|---------------:|------------:|----------------------:|-------------------:
-5.0      | 2013-03-14     | 2015-02     | 5.0.18 (2014-11-13)   | *5.0.19 (2015-03)*
-6.0      | 2013-12-11     | 2015-06     | 6.0.6 (2014-11-13)    | *6.0.7  (2015-03)*
-7.0      | 2014-06-23     | 2016-01     | 7.0.4 (2014-12-09)    | *7.0.5  (2015-03)*
-8.0      | 2015-02-09     | 2016-10     | 8.0.0 (2015-02-09)    | *8.0.1  (2015-03)*
 
 ### Major versions
 
