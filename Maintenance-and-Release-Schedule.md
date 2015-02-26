@@ -36,17 +36,17 @@ Each ownCloud version will be **maintained for 18 months**. In the first 6 month
 
 Release | Q4/2014 & Q1/2015      | Q2 & Q3/2015 | Q4/2015 & Q1/2016 | Q2/2016 
 :------:|------------------------|--------------|-------------------|--------------
-   5    | Security               | *End of Life*
-   6    | Bug & Security         | Security     | *End of Life*
-   7    | Update, Bug & Security | Bug & Security    | Security     | *End of Life*
+ **5**  | Security               | *End of Life*
+ **6**  | Bug & Security         | Security     | *End of Life*
+ **7**  | Update, Bug & Security | Bug & Security    | Security     | *End of Life*
 
 Release | Q1/2015 | Q2 | Q3 | Q4 | Q1/2016 | Q2 | Q3 | Q4 | Q1/2017 | Q2 | Q3 | Q4 
 :------:|---------|----|----|----|---------|----|----|----|---------|----|----|----
-   8.0  | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
-   8.1  |  | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
-   8.2  | | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
-   8.3  | | | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
-   9.0  | | | | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
+ **8.0**| *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
+ **8.1**|  | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
+ **8.2**| | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
+ **8.3**| | | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
+ **9.0**| | | | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
 
 _Legend_:
 * **U,B&S** - Update, Bug & Security fixes
