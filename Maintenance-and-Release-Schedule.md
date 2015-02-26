@@ -48,11 +48,13 @@ _Legend_:
 
 ## Schedules
 
+### Major versions
+
 * **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
 * **Beta release** Only important bugfixes are allowed from now on.
 * **RC release** Only showstopper bugfixes are allowed from now on. stable branches are created.
 
-### ownCloud 8.0
+#### ownCloud 8.0
 
 Version                     | Date
 ----------------------------|-----------
@@ -65,3 +67,12 @@ Feature freeze              | 2014-12-31
 8.0.0 (final packages)      | 2015-02-06 
 8.0.0 (public announcement) | 2015-02-09 
 
+
+### Minor versions
+
+#### ownCloud 5.0.19, 6.0.7, 7.0.5
+
+Version                | Date
+-----------------------|-----------
+rc1                    | 2015-02-06
+final packages         | 2015-..-..
