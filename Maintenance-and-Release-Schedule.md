@@ -16,7 +16,7 @@ Starting with it is planned to support upgrades between any major versions. Then
 
 To get a rough estimation of the End of Life of an ownCloud version: Go to the beginning of the next quarter after the release of a version and add 18 months.
 
-Example: ownCloud 8.0 was released in the beginning of Februaray 2015. The next quarter starts in April 2015 and adding 18 months result in October 2016.
+Example: ownCloud 8.0 was released in the beginning of February 2015. The next quarter starts in April 2015 and adding 18 months result in October 2016.
 
 ## Maintenance
 
