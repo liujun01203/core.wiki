@@ -48,6 +48,13 @@ _Legend_:
 
 ## Schedules
 
+         | release date   | supported until | current minor version | next minor version
+---------|----------------|-----------------|-----------------------|--------------------
+5.0      | 2013-03-14     | 2015-02         | 5.0.18 (2014-11-13)   | *5.0.19 (2015-02)*
+6.0      | 2013-12-11     | 2015-06         | 6.0.6 (2014-11-13)    | *6.0.7 (2015-02)*
+7.0      | 2014-06-23     | 2016-01         | 7.0.4 (2014-12-09)    | *7.0.5 (2015-02)*
+8.0      | 2015-02-09     | 2016-10         |                       | *8.0.1 (2015-02)*
+
 ### Major versions
 
 * **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
