@@ -10,7 +10,7 @@
 
 ## Releases
 
-Since ownCloud 8.0 new releases will be made on a time base. Therefore a new **major** version of ownCloud will be released **every 3 months**. As this would be result in a significant version number increase ownCloud will change the first number of the version just once a year and the second number for each release. 
+With the release of ownCloud 8.0, new releases will be time based. Therefore a new **major** version of ownCloud will be released **every 3 months**. As this will result in a significant version number increase, ownCloud has moved to a dot release schedule where the first number of a version is x.y.z. In general, the x version number will change once a year, y will change every quarter, and z will change when patch and security releases are necessary. 
 
 Each year there will be four major ownCloud versions: x.0 will be released in Q1 (~ End of January), x.1 in Q2 (~ End of April), x.2 in Q3 (~ End of July) and x.3 in Q4 (~ End of October).
 
@@ -18,7 +18,7 @@ In 2015 these version will be in the 8.-series, 2016 in the 9.-series, ... but k
 
 ### Upgrades between releases
 
-Starting with it is planned to support upgrades between any major versions. Then it is no more required to take the full upgrade path like before (5 -> 6 -> 7 -> 8), but you should be able to upgrade from 8.0 to 8.3 to 9.1.
+Starting with ownCloud 8.0, any-to-any major version upgrades will be supported. Prior to ownCloud 8.0, it was necessary to upgrade one major version at a time (e.g. ownCloud 5 -> 6 -> 7 -> 8). With ownCloud 8, it will be possible to upgrade from 8.0 to 8.3 or 9.1 directly.
 
 ### End of Life
 
@@ -28,7 +28,7 @@ Example: ownCloud 8.0 was released in the beginning of February 2015. The next q
 
 ## Minor releases
 
-Minor releases (versions that increase the third digit in the number) are planned for each month. This means that once a month a minor release is created for each supported version.
+Minor releases (versions that increase the third digit in the number) are planned for roughly each month. This means that once a month a minor release is created for each supported version.
 
 ## Maintenance
 
