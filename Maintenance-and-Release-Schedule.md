@@ -1,15 +1,31 @@
 # Maintenance and Release Schedule
 
+## Releases
+
 Since ownCloud 8.0 new releases will be made on a time base. Therefore a new **major** version of ownCloud will be released **every 3 months**. As this would be result in a significant version number increase ownCloud will change the first number of the version just once a year and the second number for each release. 
+
+Each Year there will be 4 major ownCloud versions: x.0 will be released in Q1 (~ End of January), x.1 in Q2 (~ End of April), x.2 in Q3 (~ End of July) and x.3 in Q4 (~ End of October).
+
+In 2015 these version will be in the 8.-series, 2016 in the 9.-series, but keep in mind that every release is a major upgrade.
+
+### Upgrades between releases
+
+Starting with it is planned to support upgrades between any major versions. Then it is no more required to take the full upgrade path like before (5 -> 6 -> 7 -> 8), but you should be able to upgrade from 8.0 to 8.3 to 9.1.
 
 ## Maintenance
 
 Each ownCloud version will be **maintained for 18 months**. In the first 6 months minor updates, bug fixes and security fixes will be included. In the next 6 months only bug fixes and security fixes will be included in the maintenance releases and in the last 6 months only security fixes will be shipped.
 
-
-
 Release | Q4/2014 & Q1/2015      | Q2 & Q3/2015 | Q4/2015 & Q1/2016 | Q2/2016 
---------|------------------------|--------------|-------------------|--------------
+:------:|------------------------|--------------|-------------------|--------------
    5    | Security               | *End of Life*
    6    | Bug & Security         | Security     | *End of Life*
    7    | Update, Bug & Security | Bug & Security    | Security     | *End of Life*
+
+Release | Q1/2015 | Q2 | Q3 | Q4 | Q1/2016 | Q2 | Q3 | Q4 | Q1/2017 | Q2 | Q3 | Q4 
+:------:|---------|----|----|----|---------|----|----|----|---------|----|----|----
+   8.0  | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
+   8.1  |  | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
+   8.2  | | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
+   8.3  | | | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
+   9.0  | | | | | *Release* | U,B&S | U,B&S | B&S | B&S | S | S | *EoL*
