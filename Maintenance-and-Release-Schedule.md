@@ -1,4 +1,3 @@
-# Maintenance and Release Schedule
 
 ## Overview
 
