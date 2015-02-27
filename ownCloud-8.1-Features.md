@@ -6,7 +6,8 @@ Please add your features that are merged here. If they are not merged yet but yo
 * SMB external storage now based on libsmbclient (https://github.com/owncloud/core/pull/10673)
 
 ### Minor Features
-* TODO
+* Updated doctrine/dbal component fixing upgrade issues for MariaDB 10 
+
 
 ### Incompatible Changes
 #### Administrators
