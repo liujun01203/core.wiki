@@ -8,6 +8,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 ### Minor Features
 * Updated doctrine/dbal component fixing upgrade issues for MariaDB 10 
 * Setup command for occ - ownCloud can now be installed via the console
+* Display avatars in share dialog (https://github.com/owncloud/core/pull/13866 and https://github.com/owncloud/core/pull/14582)
 
 
 ### Incompatible Changes
