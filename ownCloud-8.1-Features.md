@@ -17,6 +17,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Using ownCloud without a trusted_domain will not work anymore (except for whitelisted items such as local loopback addresses)
 * The logging format for failed logins has changed and considers now the proxy configuration in the config file (see https://github.com/owncloud/core/pull/10735)
 * "Download from link" feature has been removed (see https://github.com/owncloud/core/pull/14652)
+* Some security headers should now be sent by the web-server, the default `.htaccess` file already contains them (see https://github.com/owncloud/core/pull/14651) – if the headers are not set a security warning in the admin menu will get shown.
 
 #### Developers
 ##### Public API
@@ -38,4 +39,3 @@ Please add your features that are merged here. If they are not merged yet but yo
 
 ### Schedule
 * TODO
-
