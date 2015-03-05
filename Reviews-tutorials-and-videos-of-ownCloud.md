@@ -73,6 +73,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.joergermeister.de/owncloud-auf-dem-windows-8-homeserver-mit-xampp-teil-1/
 * http://sharepointsocial.de/2015/02/24/produkt-analyse-owncloud-enterprise-edition/
 * http://www.it-connect.fr/serveur-firefox-sync-dans-owncloud/
+* http://www.linuxadictos.com/owncloud-8-con-mejoras-en-la-usabilidad.html
 
 ## ownCloud 7 and older
 
