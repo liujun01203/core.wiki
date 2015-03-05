@@ -21,6 +21,9 @@ Please add your features that are merged here. If they are not merged yet but yo
 * "Download from link" feature has been removed (see https://github.com/owncloud/core/pull/14652)
 * Some security headers should now be sent by the web-server, the default `.htaccess` file already contains them (see https://github.com/owncloud/core/pull/14651) – if the headers are not set a security warning in the admin menu will get shown.
 
+##### Deployment
+* Memory cache configuration is no longer automatic, requiring configuration in `config.php` with the keys `memcache.local` and/or `memcache.distributed` (https://github.com/owncloud/core/pull/13368) PLANNED
+
 #### Developers
 ##### Public API
 * \OCP\Json is now deprecated (https://github.com/owncloud/core/pull/14129)
