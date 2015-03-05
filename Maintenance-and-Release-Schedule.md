@@ -14,6 +14,8 @@ With the release of ownCloud 8.0, new releases will be time based. Therefore a n
 
 Each year there will be four major ownCloud versions: x.0 will be released in Q1 (~ End of January), x.1 in Q2 (~ End of April), x.2 in Q3 (~ End of July) and x.3 in Q4 (~ End of October).
 
+The **feature freeze** of each version will be one month before the release dates. For example the x.1 release will have feature freeze at the end of March.
+
 In 2015 these version will be in the 8.-series, 2016 in the 9.-series, ... but keep in mind that every release is a major upgrade.
 
 ### Upgrades between releases
