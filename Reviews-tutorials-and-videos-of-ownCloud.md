@@ -51,6 +51,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * [Video - How to Install OwnCloud 8 Released – Create Personal/Private Cloud Storage in Ubuntu 14.04/14.10 LTS](https://www.youtube.com/watch?v=8l7rFidBq7U)
 * https://ravindrayadava.wordpress.com/2015/02/27/quick-install-owncloud-8-released-create-personalprivate-cloud-storage-in-linux/
 * http://blog.amet13.name/2015/02/owncloud-8-debian-7.html
+* http://pitelpan.blogspot.gr/2015/02/install-owncloud-on-cubietruck-3.html
 
 ### Other languages
 * [insomnia.gr](http://www.insomnia.gr/topic/559315-%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CF%8C%CF%81%CE%B7%CF%83%CE%B5-%CE%B7-%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-owncloud-8-%CF%80%CF%81%CE%BF%CF%83%CF%86%CE%AD%CF%81%CE%B5%CE%B9-%CE%B3%CF%81%CE%B7%CE%B3%CE%BF%CF%81%CF%8C%CF%84%CE%B5%CF%81%CE%BF/)
