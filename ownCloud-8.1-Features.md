@@ -24,7 +24,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Some security headers should now be sent by the web-server, the default `.htaccess` file already contains them (see https://github.com/owncloud/core/pull/14651) – if the headers are not set a security warning in the admin menu will get shown.
 
 ##### Deployment
-* Memory cache configuration is no longer automatic, requiring configuration in `config.php` with the keys `memcache.local` and/or `memcache.distributed` (https://github.com/owncloud/core/pull/13368) PLANNED
+* Memory cache configuration is no longer automatic, requiring configuration in `config.php` with the keys `memcache.local` and/or `memcache.distributed` (https://github.com/owncloud/core/pull/13368)
 
 #### Developers
 ##### Public API
