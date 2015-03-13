@@ -22,6 +22,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * The logging format for failed logins has changed and considers now the proxy configuration in the config file (see https://github.com/owncloud/core/pull/10735)
 * "Download from link" feature has been removed (see https://github.com/owncloud/core/pull/14652)
 * Some security headers should now be sent by the web-server, the default `.htaccess` file already contains them (see https://github.com/owncloud/core/pull/14651) – if the headers are not set a security warning in the admin menu will get shown.
+* The `OC_User_HTTP` backend has been removed. Administrators are encouraged to use the `user_webdavauth` application instead.
 
 ##### Deployment
 * Memory cache configuration is no longer automatic, requiring configuration in `config.php` with the keys `memcache.local` and/or `memcache.distributed` (https://github.com/owncloud/core/pull/13368)
