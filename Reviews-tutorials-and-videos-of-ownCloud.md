@@ -25,6 +25,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.linuxandubuntu.com/home/owncloud-8-released-with-improvements-and-favorites-support-download-install-in-linux
 * http://n0where.net/owncloud/
 * https://vizzick.co.uk/owncloud-server-8-0-0-open-source-sync-and-share-software/
+* http://www.zutfen.com/owncloud-controlling-your-data/
 
 #### Tutorials
 * https://www.computersnyou.com/4468/install-owncloud-8-server-ubuntu/
