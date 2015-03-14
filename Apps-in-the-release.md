@@ -21,7 +21,9 @@
 * user_ldap
 * user_webdavauth
 
-Currently in ownCloud 6, changes we should do for ownCloud 7 in (parentheses).
+# Currently in ownCloud 6
+
+changes we should do for ownCloud 7 in (parentheses)
 
 ## Files
 * files
