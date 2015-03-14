@@ -1,3 +1,26 @@
+Currently in ownCloud 8.0.2
+
+* activity
+* external
+* files
+* files_encryption
+* files_external
+* files_locking
+* files_pdfviewer
+* files_sharing
+* files_texteditor
+* files_trashbin
+* files_versions
+* files_videoviewer
+* firstrunwizard
+* gallery
+* provisioning_api
+* templateeditor
+* updater
+* user_external
+* user_ldap
+* user_webdavauth
+
 Currently in ownCloud 6, changes we should do for ownCloud 7 in (parentheses).
 
 ## Files
