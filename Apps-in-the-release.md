@@ -1,4 +1,4 @@
-Currently in ownCloud 8.0.2
+# Currently in ownCloud 8.0.2
 
 * activity
 * external
