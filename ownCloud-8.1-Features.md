@@ -46,4 +46,4 @@ Please add your features that are merged here. If they are not merged yet but yo
 * `OC.msg` escapes the message now by default (see https://github.com/owncloud/core/pull/14208)
 
 ### Schedule
-* TODO
+* Feature Freeze March 31st 2015
