@@ -51,11 +51,12 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://memin.tk/informatics/2015/02/22/Upgrading-to-Owncloud-8.html
 * [Video - How to Install OwnCloud 8 Released – Create Personal/Private Cloud Storage in Ubuntu 14.04/14.10 LTS](https://www.youtube.com/watch?v=8l7rFidBq7U)
 * https://ravindrayadava.wordpress.com/2015/02/27/quick-install-owncloud-8-released-create-personalprivate-cloud-storage-in-linux/
-* http://blog.amet13.name/2015/02/owncloud-8-debian-7.html
 * http://pitelpan.blogspot.gr/2015/02/install-owncloud-on-cubietruck-3.html
 * http://websetnet.com/how-to-install-owncloud-8-on-a-centos-7-vps-2/
 * http://www.noobslab.com/2015/03/onlyoffice-another-free-office-suite.html
 * http://timoeckhard.weebly.com/tutorial-use-multiple-owncloud-clients-with-linux.html
+* http://blog.macminicolo.net/post/30393400851/install-owncloud-on-a-mac-mini-server
+* http://gnugr-blog.info/node/15
 
 ### Other languages
 * [insomnia.gr](http://www.insomnia.gr/topic/559315-%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CF%8C%CF%81%CE%B7%CF%83%CE%B5-%CE%B7-%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-owncloud-8-%CF%80%CF%81%CE%BF%CF%83%CF%86%CE%AD%CF%81%CE%B5%CE%B9-%CE%B3%CF%81%CE%B7%CE%B3%CE%BF%CF%81%CF%8C%CF%84%CE%B5%CF%81%CE%BF/)
@@ -67,6 +68,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://www.macg.co/logiciels/2015/02/le-nuage-personnel-owncloud-8-met-laccent-sur-le-partage-87230
 * http://pplware.sapo.pt/internet/owncloud-8-ainda-nao-criou-a-sua-propria-cloud/
 * http://www.it-connect.fr/installation-downcloud-sous-debian/
+* http://blog.amet13.name/2015/02/owncloud-8-debian-7.html
 * https://www.der-webcode.de/owncloud-8-neue-version-steht-den-startloechern/
 * http://www.opennet.ru/opennews/art.shtml?num=41637
 * http://eiosifidis.blogspot.gr/2015/02/owncloud-8.html
