@@ -31,11 +31,13 @@ Please add your features that are merged here. If they are not merged yet but yo
 ##### Public API
 * \OCP\Json is now deprecated (https://github.com/owncloud/core/pull/14129)
 * Update Sabre library to 2.1: https://github.com/owncloud/core/pull/14151, apps using Sabre from core might be affected
+* \OCP\Util::sendMail is deprecated and \OCP\Mail\IMailer should be used instead
 
 ##### Non public API
 * OC_Request is gone and replaced by public API (`IRequest`)
 * \OC_Json is now deprecated (https://github.com/owncloud/core/pull/14129)
 * \OC\Preferences and OC_Preferences have been removed
+* \OC_Mail is gone and replaced by public API (`\OCP\Mail\IMailer`)
 
 ##### Security
 * The default Content-Security-Policy of AppFramework apps is now stricter but can be adjusted by developers. See https://github.com/owncloud/core/pull/13989
