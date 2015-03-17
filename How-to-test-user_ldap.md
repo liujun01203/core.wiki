@@ -3,7 +3,7 @@
 I used a docker container to run OpenLDAP in.
 
 ```
-docker run -p 389:389 enalean/ldap-dev
+docker run -d -p 389:389 enalean/ldap-dev
 ```
 
 This will fetch automatically the needed docker container to run [this](https://github.com/Enalean/docker-ldap-dev) LDAP instance. LDAP now listens on port 389 of your host.
