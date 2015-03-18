@@ -47,5 +47,8 @@ Please add your features that are merged here. If they are not merged yet but yo
 * The default RNG now returns all valid base64 characters
 * `OC.msg` escapes the message now by default (see https://github.com/owncloud/core/pull/14208)
 
+#### Performance
+* Adjust your navigation entry in app.php to use a closure to avoid unnecessary route loading (see https://mailman.owncloud.org/pipermail/devel/2015-March/001146.html)
+
 ### Schedule
 * Feature Freeze March 31st 2015
