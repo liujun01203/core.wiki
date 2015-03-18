@@ -26,6 +26,7 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://n0where.net/owncloud/
 * https://vizzick.co.uk/owncloud-server-8-0-0-open-source-sync-and-share-software/
 * http://www.zutfen.com/owncloud-controlling-your-data/
+* http://en.wikipedia.org/wiki/OwnCloud
 
 #### Tutorials
 * https://www.computersnyou.com/4468/install-owncloud-8-server-ubuntu/
