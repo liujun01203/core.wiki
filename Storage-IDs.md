@@ -10,7 +10,7 @@ Storage IDs that start with `local::` describe paths on the local filesystem. Th
 
 ### home::
 
-The `home::` storages are the prefered way to reference a users home folder inside the datadir. The storage ID is in the formate `home::USERNAME` where `USERNAME` is the internal ownCloud name. It is also essential, that this could be different from the actual folder. If the user backend returns a different folder name via `getHome()`. Existing user folder in the `local::` storage format are migrated automatically to the `home::` storage in ownCloud 8.0.
+The `home::` storages are the prefered way to reference a users home folder inside the datadir. The storage ID is in the format`home::USERNAME` where `USERNAME` is the internal ownCloud name. It is also essential, that this could be different from the actual folder. If the user backend returns a different folder name via `getHome()`. Existing user folder in the `local::` storage format are migrated automatically to the `home::` storage in ownCloud 8.0.
 
 #### Two storages for one user
 
