@@ -23,6 +23,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * "Download from link" feature has been removed (see https://github.com/owncloud/core/pull/14652)
 * Some security headers should now be sent by the web-server, the default `.htaccess` file already contains them (see https://github.com/owncloud/core/pull/14651) – if the headers are not set a security warning in the admin menu will get shown.
 * The `OC_User_HTTP` backend has been removed. Administrators are encouraged to use the `user_webdavauth` application instead.
+* ownCloud ships now it's own root certificate bundle derived from the Mozilla one. The system root certificate bundle will not be used anymore for most requests.
 
 ##### Deployment
 * Memory cache configuration is no longer automatic, requiring configuration in `config.php` with the keys `memcache.local` and/or `memcache.distributed` (https://github.com/owncloud/core/pull/13368)
@@ -34,7 +35,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Update Sabre library to 2.1: https://github.com/owncloud/core/pull/14151, apps using Sabre from core might be affected
 * \OCP\Util::sendMail is deprecated and \OCP\Mail\IMailer should be used instead
 * HTTPHelper has been deprecated in favor of `\OC\Http\Client\ClientService`
- 
+
 ##### Non public API
 * OC_Request is gone and replaced by public API (`IRequest`)
 * \OC_Json is now deprecated (https://github.com/owncloud/core/pull/14129)
