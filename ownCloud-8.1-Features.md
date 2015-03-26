@@ -26,13 +26,15 @@ Please add your features that are merged here. If they are not merged yet but yo
 
 ##### Deployment
 * Memory cache configuration is no longer automatic, requiring configuration in `config.php` with the keys `memcache.local` and/or `memcache.distributed` (https://github.com/owncloud/core/pull/13368)
+* cURL is now a hard-dependency
 
 #### Developers
 ##### Public API
 * \OCP\Json is now deprecated (https://github.com/owncloud/core/pull/14129)
 * Update Sabre library to 2.1: https://github.com/owncloud/core/pull/14151, apps using Sabre from core might be affected
 * \OCP\Util::sendMail is deprecated and \OCP\Mail\IMailer should be used instead
-
+* HTTPHelper has been deprecated in favor of `\OC\Http\Client\ClientService`
+ 
 ##### Non public API
 * OC_Request is gone and replaced by public API (`IRequest`)
 * \OC_Json is now deprecated (https://github.com/owncloud/core/pull/14129)
