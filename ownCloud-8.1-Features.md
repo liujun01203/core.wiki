@@ -7,6 +7,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Improved performance of preview generation (https://github.com/owncloud/core/pull/13674) (planned) (https://github.com/owncloud/core/pull/13635) (planned) 
 * Added mount options for external storages: https://github.com/owncloud/core/pull/14925
 * Some UI refinements.
+* Sharing capabilities are now exposed to allow external applications (desktop client, mobile clients etc.) to provide a better UX (https://github.com/owncloud/core/pull/13964)
 
 ### Minor Features
 * Updated doctrine/dbal component fixing upgrade issues for MariaDB 10 
@@ -14,6 +15,11 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Display avatars in share dialog (https://github.com/owncloud/core/pull/13866 and https://github.com/owncloud/core/pull/14582)
 * More media types preview support (https://github.com/owncloud/core/pull/13652) (planned) (https://github.com/owncloud/core/pull/13648) (planned)
 * A simple example theme is now included
+* All shares now have at least read permissions fixing unusable shares (https://github.com/owncloud/core/pull/14570)
+* OCS API now returns the fancy new and improved shorted URL introduced in 8.0 (https://github.com/owncloud/core/pull/14998)
+* OCS API no longer allows removing the expiration date if the settings enforce one (https://github.com/owncloud/core/pull/15025)
+* Auto complete in share dialog works again when sharing is limited to groups (https://github.com/owncloud/core/pull/15169)
+* 
 
 ### Incompatible Changes
 #### Administrators
@@ -37,12 +43,14 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Update Sabre library to 2.1: https://github.com/owncloud/core/pull/14151, apps using Sabre from core might be affected
 * \OCP\Util::sendMail is deprecated and \OCP\Mail\IMailer should be used instead
 * HTTPHelper has been deprecated in favor of `\OC\Http\Client\ClientService`
+* \OCP\Util::{linkTo,linkToRoute,imagePath} are deprecated, the URLGenerator should be used (https://github.com/owncloud/core/pull/15366)
 
 ##### Non public API
 * OC_Request is gone and replaced by public API (`IRequest`)
 * \OC_Json is now deprecated (https://github.com/owncloud/core/pull/14129)
 * \OC\Preferences and OC_Preferences have been removed
 * \OC_Mail is gone and replaced by public API (`\OCP\Mail\IMailer`)
+* \OC_Helper::{linkTo,linkToRoute,linkToDocs,makeURLAbsolute,imagePath} are deprecated, the URLGenerator should be used (https://github.com/owncloud/core/pull/15366)
 
 ##### Security
 * The default Content-Security-Policy of AppFramework apps is now stricter but can be adjusted by developers. See https://github.com/owncloud/core/pull/13989
