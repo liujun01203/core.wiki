@@ -68,14 +68,14 @@ _Legend_:
 
 Version                     | Date
 ----------------------------|-----------
-Feature freeze              | 2014-03-31
-8.1.0alpha1                 | 2015-04-01
-8.1.0alpha2                 | 2015-04-..
-8.1.0beta1                  | 2015-04-..
-8.1.0beta2                  | 2015-04-..
-8.1.0rc1                    | 2015-04-..
-8.1.0 (final packages)      | 2015-05-.. 
-8.1.0 (public announcement) | 2015-05-.. 
+Feature freeze              | TBA
+8.1.0alpha1                 | TBA
+8.1.0alpha2                 | TBA
+8.1.0beta1                  | TBA
+8.1.0beta2                  | TBA
+8.1.0rc1                    | TBA
+8.1.0 (final packages)      | TBA 
+8.1.0 (public announcement) | TBA 
 
 #### ownCloud 8.0
 
