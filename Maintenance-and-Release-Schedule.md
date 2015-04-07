@@ -68,8 +68,8 @@ _Legend_:
 
 Version                     | Date
 ----------------------------|-----------
-Feature freeze              | TBA
-8.1.0alpha1                 | TBA
+Feature freeze              | 2015-04-09
+8.1.0alpha1                 | 2015-04-10
 8.1.0alpha2                 | TBA
 8.1.0beta1                  | TBA
 8.1.0beta2                  | TBA
