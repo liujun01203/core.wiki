@@ -8,6 +8,8 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * [User Tutorials](https://www.youtube.com/playlist?list=PLtZe22ggl2YBi1u2dH0qg9fgnym5DwYbW)
 * [Community news & reviews](https://www.youtube.com/playlist?list=PLtZe22ggl2YBXnOjwXAjpGYisDQbjuz3X)
 
+If you found a new video on youtube, add it here below and we'll add them to one of our play lists.
+
 # Articles
 
 ## ownCloud 8
@@ -48,17 +50,14 @@ Video reviews and tutorials are added to [our YouTube channel](https://www.youtu
 * http://reviews.myhken.com/the-ultimate-guide-owncloud-on-centos-7/
 * http://www.linux-ai.com/install-owncloud-version-8-in-ubuntulinux-mint-via-ppa-and-easily-configure-owncloud-ssl-encryption/
 * http://blog.technerdservices.com/index.php/2015/02/creating-a-home-server-part-4-installing-owncloud-8/
-* [Video - Tutorial: How to Install ownCloud 8 Server on Ubuntu 14.04](https://www.youtube.com/watch?v=sqSTeWO-pkM)
 * http://memin.tk/informatics/2015/02/22/Upgrading-to-Owncloud-8.html
-* [Video - How to Install OwnCloud 8 Released – Create Personal/Private Cloud Storage in Ubuntu 14.04/14.10 LTS](https://www.youtube.com/watch?v=8l7rFidBq7U)
 * https://ravindrayadava.wordpress.com/2015/02/27/quick-install-owncloud-8-released-create-personalprivate-cloud-storage-in-linux/
 * http://pitelpan.blogspot.gr/2015/02/install-owncloud-on-cubietruck-3.html
 * http://websetnet.com/how-to-install-owncloud-8-on-a-centos-7-vps-2/
 * http://www.noobslab.com/2015/03/onlyoffice-another-free-office-suite.html
 * http://timoeckhard.weebly.com/tutorial-use-multiple-owncloud-clients-with-linux.html
 * http://blog.macminicolo.net/post/30393400851/install-owncloud-on-a-mac-mini-server
-* http://gnugr-blog.info/node/15
-* [Video - Installing OwnCloud 8 on Linux (CentOS7/RHEL7)](https://www.youtube.com/watch?v=nY3ALemZoJw)
+* ownCloud on a cubietruck 3 http://pitelpan.blogspot.gr/2015/02/install-owncloud-on-cubietruck-3.html
 
 ### Other languages
 * [insomnia.gr](http://www.insomnia.gr/topic/559315-%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CF%8C%CF%81%CE%B7%CF%83%CE%B5-%CE%B7-%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-owncloud-8-%CF%80%CF%81%CE%BF%CF%83%CF%86%CE%AD%CF%81%CE%B5%CE%B9-%CE%B3%CF%81%CE%B7%CE%B3%CE%BF%CF%81%CF%8C%CF%84%CE%B5%CF%81%CE%BF/)
