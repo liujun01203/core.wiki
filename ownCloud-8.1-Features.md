@@ -12,6 +12,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Some UI refinements.
 * Sharing capabilities are now exposed to allow external applications (desktop client, mobile clients etc.) to provide a better UX (https://github.com/owncloud/core/pull/13964)
 * Appstore shows now different trust levels and allows to enable experimental apps (https://github.com/owncloud/core/pull/15314)
+* Deleted files/folders now keep the share info after restoring from trashbin (doesn't work on ext storage though) (https://github.com/owncloud/core/pull/15282)
 
 ### Minor Features
 * More links from the administration webinterface to relevant documentation
