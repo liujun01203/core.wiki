@@ -2,6 +2,9 @@ This collects all the new features of ownCloud 8.1. This will be used for the re
 Please add your features that are merged here. If they are not merged yet but you plan to before the feature freeze than add a (planned) comment to it.
 
 ### Main Features
+* Encryption 2.0
+* LDAP configuration wizard improvements
+* Several WebDAV performance improvements
 * SFTP external storage with SSH key (https://github.com/owncloud/core/pull/13190)
 * SMB external storage now based on libsmbclient (https://github.com/owncloud/core/pull/10673)
 * Improved performance of preview generation (https://github.com/owncloud/core/pull/13674) (planned) (https://github.com/owncloud/core/pull/13635) (planned) 
@@ -11,6 +14,8 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Appstore shows now different trust levels and allows to enable experimental apps (https://github.com/owncloud/core/pull/15314)
 
 ### Minor Features
+* More links from the administration webinterface to relevant documentation
+* Some UI polish
 * Updated doctrine/dbal component fixing upgrade issues for MariaDB 10 
 * Setup command for occ - ownCloud can now be installed via the console
 * Display avatars in share dialog (https://github.com/owncloud/core/pull/13866 and https://github.com/owncloud/core/pull/14582)
