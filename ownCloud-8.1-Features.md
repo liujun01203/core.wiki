@@ -25,6 +25,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * OCS API now returns the fancy new and improved shorted URL introduced in 8.0 (https://github.com/owncloud/core/pull/14998)
 * OCS API no longer allows removing the expiration date if the settings enforce one (https://github.com/owncloud/core/pull/15025)
 * Auto complete in share dialog works again when sharing is limited to groups (https://github.com/owncloud/core/pull/15169)
+* Developer changelog is [available in the documentation](https://doc.owncloud.org/server/8.1/developer_manual/app/changelog.html)
 
 ### Incompatible Changes
 #### Administrators
