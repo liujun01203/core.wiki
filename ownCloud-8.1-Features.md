@@ -7,7 +7,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Several WebDAV performance improvements
 * SFTP external storage with SSH key (https://github.com/owncloud/core/pull/13190)
 * SMB external storage now based on libsmbclient (https://github.com/owncloud/core/pull/10673)
-* Improved performance of preview generation (https://github.com/owncloud/core/pull/13674) (planned) (https://github.com/owncloud/core/pull/13635) (planned) 
+* Improved performance of preview generation (https://github.com/owncloud/core/pull/13674 and https://github.com/owncloud/core/pull/13635)
 * Added mount options for external storages: https://github.com/owncloud/core/pull/14925
 * Some UI refinements.
 * Sharing capabilities are now exposed to allow external applications (desktop client, mobile clients etc.) to provide a better UX (https://github.com/owncloud/core/pull/13964)
