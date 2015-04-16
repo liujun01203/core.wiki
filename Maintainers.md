@@ -9,14 +9,11 @@
 
 | App | Maintainer |
 |-----|------------|
-| activity | [@nickvergessen]
 | admin_dependencies_chk | [@eMerzh]
 | admin_migrate | *Thomas Schmidt*, [@tomneedham]
 | apptemplate | [@karlitschek]
 | bookmarks | [@eMerzh]
-| calendar | [@georgehrke], [@bartv2]
 | carddavmate | [@CBiX], *Ján Máté*
-| contacts | [@tanghus], **New maintainer needed**
 | django_auth | [@flreinhard]
 | external | [@karlitschek]
 | files_antivirus | [@valarauco], [@bartv2], [@VicDeo]
@@ -68,8 +65,11 @@
 | /[core] | files_versions | [@karlitschek], [@schiesbn]
 | /[core] | user_ldap | [@blizzz], [@dschmidt]
 | /[core] | user_webdavauth | [@karlitschek]
+| /[activity] | [@nickvergessen]
 | /[appframework] | appframework | [@Raydiation]
 | /[apptemplateadvanced] | apptemplateadvanced | [@Raydiation]
+| /[calendar] | [@georgehrke], [@bartv2]
+| /[contacts] | [@tanghus], **New maintainer needed**
 | /[files_texteditor] | files_texteditor | [@tomneedham]
 | /[mail] | mail | *Jakob, Bart, Tom* [@DeepDiver1975]
 | /[mozilla_sync] | mozilla_sync | [@ogasser]
@@ -83,8 +83,11 @@
 
 [owncloud]: https://github.com/owncloud
 [core]: https://github.com/owncloud/core/tree/master/apps
+[activity]: https://github.com/owncloud/activity
 [appframework]: https://github.com/owncloud/appframework
 [apptemplateadvanced]: https://github.com/owncloud/apptemplateadvanced
+[calendar]: https://github.com/owncloud/calendar
+[contacts]: https://github.com/owncloud/contacts
 [files_texteditor]: https://github.com/owncloud/files_texteditor
 [mail]: https://github.com/owncloud/mail
 [mozilla_sync]: https://github.com/owncloud/mozilla_sync
