@@ -9,47 +9,32 @@
 
 | App | Maintainer |
 |-----|------------|
-| admin_dependencies_chk | [@eMerzh]
 | admin_migrate | *Thomas Schmidt*, [@tomneedham]
 | apptemplate | [@karlitschek]
-| bookmarks | [@eMerzh]
 | carddavmate | [@CBiX], *Ján Máté*
 | django_auth | [@flreinhard]
 | external | [@karlitschek]
-| files_antivirus | [@valarauco], [@bartv2], [@VicDeo]
 | files_archive | [@icewind1991]
-| files_imageviewer | [@icewind1991]
 | files_odfviewer | [@DeepDiver1975], **New maintainer needed**
-| files_pdfviewer | [@LukasReschke]
 | files_sgfviewer | [@nilsja]
 | files_svgedit | [@CBiX]
 | files_videoviewer | [@VicDeo]
 | firstrunwizard | [@karlitschek]
 | fluxx_compensator | [@arkascha], **New maintainer needed**
-| gallery | [@icewind1991]
 | impress | [@karlitschek]
-| impressionist | [@raghunayyar]
 | imprint | [@arkascha], **New maintainer needed**
-| notify | [@CBiX]
 | ownpad_lite | [@VicDeo]
 | reader | [@priyanka-m]
-| remoteStorage | [@michielbdejong]
 | search | [@andrewsbrown]
-| search_lucene | [@butonic]
-| tasks | [@bartv2]
 | tattoo | [@ldidry]
-| updater | [@VicDeo]
-| user_cas | [@alysisLeonis]
 | user_external | [@icewind1991]
 | user_migrate | [@tomneedham]
 | user_oauth | [@karlitschek]
-| user_openid | [@icewind1991]
 | user_openid_provider | [@florianjacob]
 | user_pwauth | *Clément Véret*
 | user_saml | [@pitbulk]
 | user_vd | [@ZUNbado]
 | user_webfinger | [@michielbdejong], [@CBiX]
-| xmpp | [@ZUNbado]
 
 
 # Other repos
@@ -65,20 +50,26 @@
 | /[core] | files_versions | [@karlitschek], [@schiesbn]
 | /[core] | user_ldap | [@blizzz], [@dschmidt]
 | /[core] | user_webdavauth | [@karlitschek]
-| /[activity] | [@nickvergessen]
+| /[activity] | activity | [@nickvergessen]
 | /[appframework] | appframework | [@Raydiation]
-| /[apptemplateadvanced] | apptemplateadvanced | [@Raydiation]
-| /[calendar] | [@georgehrke], [@bartv2]
-| /[contacts] | [@tanghus], **New maintainer needed**
+| [bookmarks](https://github.com/owncloud/bookmarks) | bookmarks | [@eMerzh]
+| /[calendar] | calendar | [@georgehrke]
+| /[contacts] | contacts | **New maintainer needed**
+| [files_antivirus](https://github.com/owncloud/files_antivirus) | files_antivirus | [@valarauco], [@bartv2], [@VicDeo]
+| [files_pdfviewer](https://github.com/owncloud/files_pdfviewer) | files_pdfviewer | [@LukasReschke]
 | /[files_texteditor] | files_texteditor | [@tomneedham]
+| [gallery](https://github.com/owncloud/gallery) | gallery | [@icewind1991]
 | /[mail] | mail | *Jakob, Bart, Tom* [@DeepDiver1975]
 | /[mozilla_sync] | mozilla_sync | [@ogasser]
 | /[music] | music | [@MorrisJobke]
 | /[news] | news | [@cosenal], [@Raydiation], [@jancborchardt]
 | /[notes] | notes | [@icewind1991], [@jancborchardt], [@caco3]
 | /[apps-playground] | movies | [@karlitschek]
+| [search_lucene](https://github.com/owncloud/search_lucene) | search_lucene | [@butonic]
 | /[shorty] | shorty | [@arkascha], **New maintainer needed**
 | /[shorty] | shorty_tracking | [@arkascha], **New maintainer needed**
+| [tasks](https://github.com/owncloud/tasks) | tasks | [@bartv2]
+| [updater](https://github.com/owncloud/updater) | updater | [@VicDeo]
 
 
 [owncloud]: https://github.com/owncloud
@@ -129,7 +120,6 @@
 [@Raydiation]: https://github.com/Raydiation
 [@samtuke]: https://github.com/samtuke
 [@schiesbn]: https://github.com/schiesbn
-[@tanghus]: https://github.com/tanghus
 [@tomneedham]: https://github.com/tomneedham
 [@valarauco]: https://github.com/valarauco
 [@VicDeo]: https://github.com/VicDeo]
