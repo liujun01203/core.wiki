@@ -18,7 +18,7 @@ There was a bug in previous version of ownCloud 6 and 7 that lead to a `local::`
 
 ### shared::
 
-Shared folders are represented as a `shared::` storage since ownCloud 7. Theses are named like this: `shared::SHAREID`.
+Remote shared folders are represented as a `shared::` storage since ownCloud 7. Theses are named like this: `shared::md5(TOKEN@REMOTE)` from the table `oc_share_external`.
 
 ### Random number/string
 
