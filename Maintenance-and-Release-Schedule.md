@@ -69,13 +69,14 @@ _Legend_:
 Version                     | Date
 ----------------------------|-----------
 Feature freeze              | 2015-04-09
-8.1.0alpha1                 | 2015-04-10
-8.1.0alpha2                 | TBA
-8.1.0beta1                  | TBA
-8.1.0beta2                  | TBA
-8.1.0rc1                    | TBA
-8.1.0 (final packages)      | TBA 
-8.1.0 (public announcement) | TBA 
+8.1.0alpha1                 | 2015-04-16
+8.1.0alpha2                 | 2015-04-22
+8.1.0alpha3                 | 2015-04-28
+8.1.0beta1                  | 2015-05-05
+8.1.0beta2                  | 2015-05-12
+8.1.0rc1                    | 2015-05-19
+8.1.0 (final packages)      | 2015-06-02
+8.1.0 (public announcement) | 2015-06-09
 
 #### ownCloud 8.0
 
@@ -110,4 +111,3 @@ Version                | Release Date | RC         | tarball    |
 7.0.5                  | 2015-03-11
 6.0.7                  | 2015-03-11
 5.0.19                 | 2015-03-11
-
