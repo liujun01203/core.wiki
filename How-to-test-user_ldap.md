@@ -1,29 +1,17 @@
 # Testing LDAP with Docker
 
-I used a docker container to run OpenLDAP in.
+Clone [administration](https://github.com/owncloud/administration) repo and run `ldap-testing/start.sh` to start a LDAP server
 
 ```
-docker run -d -p 389:389 enalean/ldap-dev
+git clone https://github.com/owncloud/administration
+administration/ldap-testing/start.sh
 ```
-
-This will fetch automatically the needed docker container to run [this](https://github.com/Enalean/docker-ldap-dev) LDAP instance. LDAP now listens on port 389 of your host.
-
-## PHPLDAPAdmin
-
-With following command you will create a PHPLDAPAdmin instance on your hosts port `8800` where you can easiely browse the LDAP content.(login password is `welcome0`) You need to add your host IP address.
-
-```
-docker run -p 8800:80 -e LDAP_HOST=IP_OF_YOUR_HOST -e LDAP_BASE_DN=dc=tuleap,dc=local -e LDAP_LOGIN_DN=cn=Manager,dc=tuleap,dc=local -d windfisch/phpldapadmin
-```
-
 ## Fill the LDAP instance with a zombie army
 
-Clone [this gist](https://gist.github.com/MorrisJobke/5530c1109e5b55c8319a) (@blizzz gists updated with the credentials of the docker container)
+Run `batchCreateUsers.php` from the same folder in the `administration` repo.
 
 ```
-git clone https://gist.github.com/5530c1109e5b55c8319a.git ldap
-cd ldap
-php batchCreateUsers.php
+php administration/ldap-testing/batchCreateUsers.php
 ```
 
 
@@ -32,9 +20,9 @@ php batchCreateUsers.php
 Tested config:
 
 * Server: `localhost`, Port: gets autodetected
-* User DN: `cn=Manager,dc=tuleap,dc=local`
-* Password: `welcome0`
-* Base DN: `dc=tuleap,dc=local`
+* User DN: `cn=admin,dc=owncloud,dc=com`
+* Password: `admin`
+* Base DN: `dc=owncloud,dc=com`
 * User Filter: `inetOrgPerson` as object class should be fine
 * Login Filter: `LDAP Username` works
 * Group Filter: not needed
