@@ -42,6 +42,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 ##### Deployment
 * Memory cache configuration is no longer automatic, requiring configuration in `config.php` with the keys `memcache.local` and/or `memcache.distributed` (https://github.com/owncloud/core/pull/13368)
 * cURL is now a hard-dependency
+* ownCloud clients below version 1.7.0 will not be able to connect to the ownCloud instance anymore. Users are urged to update their client. - Behaviour may be adjusted using the `minimum.supported.desktop.version` switch in `config.php` (https://github.com/owncloud/core/pull/15683)
 
 #### Developers
 ##### Public API
