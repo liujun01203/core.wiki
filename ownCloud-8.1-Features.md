@@ -19,7 +19,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Updated doctrine/dbal component fixing upgrade issues for MariaDB 10 
 * Setup command for occ - ownCloud can now be installed via the console (https://github.com/owncloud/core/pull/14416)
 * Display avatars in share dialog (https://github.com/owncloud/core/pull/13866 and https://github.com/owncloud/core/pull/14582)
-* More media types preview support (https://github.com/owncloud/core/pull/14878) (planned) (https://github.com/owncloud/core/pull/13648)
+* Font preview support (https://github.com/owncloud/core/pull/13648). 3D pictures media type, previewed as JPEG (https://github.com/owncloud/core/pull/15088). Raw media type support without previews (https://github.com/owncloud/core/pull/14927)
 * A simple example theme is now included
 * All shares now have at least read permissions fixing unusable shares (https://github.com/owncloud/core/pull/14570)
 * OCS API now returns the fancy new and improved shorted URL introduced in 8.0 (https://github.com/owncloud/core/pull/14998)
