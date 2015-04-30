@@ -19,3 +19,4 @@ bookmarks | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/bookmarks/ba
 maps | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/maps/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/maps/?branch=master)
 files_locking | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/files_locking/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/files_locking/?branch=master)
 notes | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/notes/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/notes/?branch=master)
+updater | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/updater/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/updater/?branch=master)
