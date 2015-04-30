@@ -18,4 +18,4 @@ files_pdfviewer | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/files_
 bookmarks | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/bookmarks/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/bookmarks/?branch=master)
 maps | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/maps/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/maps/?branch=master)
 files_locking | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/files_locking/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/files_locking/?branch=master)
-
+notes | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/notes/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/notes/?branch=master)
