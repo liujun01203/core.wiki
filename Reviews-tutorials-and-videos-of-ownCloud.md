@@ -82,6 +82,7 @@ If you found a new video on youtube, add it here below and we'll add them to one
 * http://sharepointsocial.de/2015/02/24/produkt-analyse-owncloud-enterprise-edition/
 * http://www.it-connect.fr/serveur-firefox-sync-dans-owncloud/
 * http://www.linuxadictos.com/owncloud-8-con-mejoras-en-la-usabilidad.html
+* https://el.opensuse.org/SDB:OwnCloud#.CE.95.CE.B3.CE.BA.CE.B1.CF.84.CE.AC.CF.83.CF.84.CE.B1.CF.83.CE.B7_.CF.84.CE.BF.CF.85_.CF.80.CE.B1.CE.BA.CE.AD.CF.84.CE.BF.CF.85_ownCloud
 
 ## ownCloud 7 and older
 
