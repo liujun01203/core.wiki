@@ -8,7 +8,7 @@ Mail | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/mail/badges/cover
 web_hooks | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/web_hooks/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/web_hooks/?branch=master)
 calendar | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/web_hooks/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/web_hooks/?branch=master)
 contacts | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/contacts/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/contacts/?branch=master)
-search_lucene | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/contacts/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/contacts/?branch=master)
+search_lucene | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/search_lucene/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/search_lucene/?branch=master)
 music | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/music/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/music/?branch=master)
 news | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/news/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/news/?branch=master)
 documents | [![Code Coverage](https://scrutinizer-ci.com/g/owncloud/documents/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/owncloud/documents/?branch=master)
