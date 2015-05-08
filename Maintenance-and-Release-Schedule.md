@@ -3,10 +3,10 @@
 
          | release date   | end of life | current minor version | next minor version
 :-------:|---------------:|------------:|----------------------:|---------------------:
-**8.0**  | 2015-02-09     | 2016-10     | 8.0.3 (2015-05-02)    | *-*
-**7.0**  | 2014-06-23     | 2016-01     | 7.0.5 (2015-03-11)    | *-*
-**6.0**  | 2013-12-11     | 2015-06     | 6.0.7 (2015-03-11)    | *-*
-**5.0**  | 2013-03-14     | 2015-03     | 5.0.19 (2015-03-11)   | *-*
+**8.0**  | 2015-02-09     | 2016-10     | 8.0.3 (2015-05-02)    | *8.0.4 (2105-06-02)*
+**7.0**  | 2014-06-23     | 2016-01     | 7.0.5 (2015-03-11)    | *7.0.6 (2105-06-02)*
+**6.0**  | 2013-12-11     | 2015-06     | 6.0.7 (2015-03-11)    | *6.0.8 (2105-06-02)*
+**5.0**  | 2013-03-14     | 2015-03     | 5.0.19 (2015-03-11)   | **End of Life**
 
 ## Releases
 
@@ -30,7 +30,7 @@ Example: ownCloud 8.0 was released in the beginning of February 2015. The next q
 
 ## Minor releases
 
-Minor releases (versions that increase the third digit in the number) are planned for roughly each month. This means that once a month a minor release is created for each supported version.
+Minor releases (versions that increase the third digit in the number) are planned in 4 week time slots. This means that roughly once a month a minor release is created for each supported version.
 
 ## Maintenance
 
