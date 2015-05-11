@@ -26,6 +26,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * OCS API no longer allows removing the expiration date if the settings enforce one (https://github.com/owncloud/core/pull/15025)
 * Auto complete in share dialog works again when sharing is limited to groups (https://github.com/owncloud/core/pull/15169)
 * Developer changelog is [available in the documentation](https://doc.owncloud.org/server/8.1/developer_manual/app/changelog.html)
+* File ids are now kept when moving files across storages, deleted to trashbin or restored as version (https://github.com/owncloud/core/issues/13310)
 
 ### Incompatible Changes
 #### Administrators
