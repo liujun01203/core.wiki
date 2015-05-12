@@ -52,7 +52,6 @@ If you found a new video on youtube, add it here below and we'll add them to one
 * http://blog.technerdservices.com/index.php/2015/02/creating-a-home-server-part-4-installing-owncloud-8/
 * http://memin.tk/informatics/2015/02/22/Upgrading-to-Owncloud-8.html
 * https://ravindrayadava.wordpress.com/2015/02/27/quick-install-owncloud-8-released-create-personalprivate-cloud-storage-in-linux/
-* http://pitelpan.blogspot.gr/2015/02/install-owncloud-on-cubietruck-3.html
 * http://websetnet.com/how-to-install-owncloud-8-on-a-centos-7-vps-2/
 * http://www.noobslab.com/2015/03/onlyoffice-another-free-office-suite.html
 * http://timoeckhard.weebly.com/tutorial-use-multiple-owncloud-clients-with-linux.html
