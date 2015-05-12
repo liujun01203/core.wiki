@@ -57,7 +57,10 @@ If you found a new video on youtube, add it here below and we'll add them to one
 * http://www.noobslab.com/2015/03/onlyoffice-another-free-office-suite.html
 * http://timoeckhard.weebly.com/tutorial-use-multiple-owncloud-clients-with-linux.html
 * http://blog.macminicolo.net/post/30393400851/install-owncloud-on-a-mac-mini-server
-* ownCloud on a cubietruck 3 http://pitelpan.blogspot.gr/2015/02/install-owncloud-on-cubietruck-3.html
+* [ownCloud on a cubietruck 3] {http://pitelpan.blogspot.gr/2015/02/install-owncloud-on-cubietruck-3.html)
+* [Using ownCloud to integrate Dropbox, Google Drive, and more in Gnome] (http://opensource.com/life/14/12/using-owncloud-integrate-dropbox-google-drive-gnome)
+* [How To Synchronize Dropbox and ownCloud on Linux] (https://www.linux.com/learn/tutorials/647781-how-to-synchronize-dropbox-and-owncloud-on-linux)
+
 
 ### Other languages
 * [insomnia.gr](http://www.insomnia.gr/topic/559315-%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CF%8C%CF%81%CE%B7%CF%83%CE%B5-%CE%B7-%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-owncloud-8-%CF%80%CF%81%CE%BF%CF%83%CF%86%CE%AD%CF%81%CE%B5%CE%B9-%CE%B3%CF%81%CE%B7%CE%B3%CE%BF%CF%81%CF%8C%CF%84%CE%B5%CF%81%CE%BF/)
