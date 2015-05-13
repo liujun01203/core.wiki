@@ -5,7 +5,7 @@ There are many apps available for the web interface to be installed with only so
 * **whole System**
   * [GNOME Online Accounts](https://wiki.gnome.org/ThreePointSeven/Features/Owncloud) allows you to connect your ownCloud to your GNOME desktop to integrate Files, Contacts, Calendars, Documents and more. See the [blog post by Debarshi](https://debarshiray.wordpress.com/category/gnome/online-accounts/)
   * [KDE WebAccounts](http://www.afiestas.org/webaccounts-making-socialcloud-easier/) is a similar effort to GNOME Online Accounts (is this already working?)
-  * [Ubuntu Online Accounts](https://wiki.ubuntu.com/OnlineAccounts) same here (does this already support ownCloud?)
+  * [Ubuntu Online Accounts](https://wiki.ubuntu.com/OnlineAccounts) as of Ubuntu 15.04, it does NOT support ownCloud
 * **[Files](http://github.com/owncloud/core)** (WebDAV)
   * [ownCloud iOS app](https://itunes.apple.com/us/app/owncloud/id543672169) [(branded version)](https://owncloud.com/products/enterprise/)
   * [ownCloud Android app](https://play.google.com/store/apps/details?id=com.owncloud.android) [(branded version)](https://owncloud.com/products/enterprise/)
