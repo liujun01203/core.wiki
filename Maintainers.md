@@ -59,7 +59,7 @@
 | [files_pdfviewer](https://github.com/owncloud/files_pdfviewer) | files_pdfviewer | [@LukasReschke]
 | /[files_texteditor] | files_texteditor | [@tomneedham]
 | [gallery](https://github.com/owncloud/gallery) | gallery | [@icewind1991]
-| [galleryplus](https://github.com/owncloud/galleryplus) | gallery | [@oparoz]
+| [galleryplus](https://github.com/owncloud/galleryplus) | galleryplus | [@oparoz]
 | /[mail] | mail | *Jakob, Bart, Tom* [@DeepDiver1975]
 | /[mozilla_sync] | mozilla_sync | [@ogasser]
 | /[music] | music | [@MorrisJobke]
@@ -114,6 +114,7 @@
 [@MTGap]: https://github.com/MTGap
 [@nilsja]: https://github.com/nilsja
 [@ogasser]: https://github.com/ogasser
+[@oparoz]: https://github.com/oparoz
 [@pitbulk]: https://github.com/pitbulk
 [@priyanka-m]: https://github.com/priyanka-m
 [@PVince81]: https://github.com/PVince81
