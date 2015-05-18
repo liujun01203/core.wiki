@@ -15,6 +15,7 @@ The ownCloud custom file chunking algorithm that is used to upload big files via
 - The server moves the file to the final place with the final name when all parts are uploaded
 - Last WebDAV requests ends when final file is in place. (syncron transfer)
 - temp folder is cleaned once a day to remove failed old uploads.
+- Some other header may be added which allow optimisations: `OC-Total-Length` is the size of the full file; `OC-Chunk-Size` is the size of each chunk but the last one.
 
 In a second step this can be extended to support partial updating of files.
 - The client generated a parts list with md5 hashes for the different chunks
