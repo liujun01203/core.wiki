@@ -19,12 +19,12 @@ php administration/ldap-testing/batchCreateUsers.php
 
 Tested config:
 
-* Server: `localhost`, Port: gets autodetected
+* Server: `localhost`, Port: gets autodetected (if not click the "detect port" button)
 * User DN: `cn=admin,dc=owncloud,dc=com`
 * Password: `admin`
-* Base DN: `dc=owncloud,dc=com`
-* User Filter: `inetOrgPerson` as object class should be fine
-* Login Filter: `LDAP Username` works
+* Base DN: `dc=owncloud,dc=com` (gets autodetected once you have filled Server, Port, User DN and Password)
+* User Filter: `inetOrgPerson` as object class should be fine (default value)
+* Login Filter: `LDAP Username` works (default value)
 * Group Filter: not needed
 * Advanced -> Directory Settings -> User Display Name Field: `displayName` (camelCase ;))
 
