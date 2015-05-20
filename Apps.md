@@ -18,7 +18,7 @@ There are many apps available for the web interface to be installed with only so
 * **[Documents](https://github.com/owncloud/documents)** (WebDAV)
   * can be accessed through the Files clients as well
   * we’re working on deeper integration with GNOME Documents to allow collaborative editing from the desktop, see [the related issue](https://github.com/owncloud/documents/issues/318)
-* **[Pictures](https://github.com/owncloud/gallery)** (WebDAV)
+* **[Pictures](https://github.com/owncloud/gallery) / [Gallery](https://github.com/owncloud/galleryplus)** (WebDAV)
   * can be accessed through the Files clients as well
 * **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
   * can be accessed through the Files clients as well, or using Ampache apps
