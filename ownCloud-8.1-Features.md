@@ -28,6 +28,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Developer changelog is [available in the documentation](https://doc.owncloud.org/server/8.1/developer_manual/app/changelog.html)
 * File ids are now kept when moving files across storages, deleted to trashbin or restored as version (https://github.com/owncloud/core/issues/13310)
 * Ship ca-bundle.crt to work around issues on systems not shipping an up2date bundle which causes failed connections to the appstore (https://github.com/owncloud/core/pull/15195)
+* Introduce new "OC-ETag" header fixing issues with server configs stripping off ETags "No E-Tag received from server" (https://github.com/owncloud/core/pull/15227)
 
 ### Incompatible Changes
 #### Administrators
