@@ -33,6 +33,17 @@ Example: ownCloud 8.0 was released in the beginning of February 2015. The next q
 
 Minor releases (versions that increase the third digit in the number) are planned in 4 week time slots. This means that roughly once a month a minor release is created for each supported version.
 
+* Day 14 - last day of week 2
+   * beta is released (zip files, tar balls and packages)
+   * stable branches are locked
+   * unfinished issues will go in next cycle
+   * testing packages are provided from now on
+* Day 21 - last day of week 3
+   * rc1 is released (zip files, tar balls and packages)
+* Day 28 - last day of week 4
+   * final release (zip files, tar balls and packages)
+* Day 29 == Day 1 of next release cycle
+
 ## Maintenance
 
 Each ownCloud version will be **maintained for 18 months**. In the first 6 months minor updates, bug fixes and security fixes will be included. In the next 6 months only bug fixes and security fixes will be included in the maintenance releases and in the last 6 months only security fixes will be shipped.
