@@ -19,9 +19,7 @@ The **feature freeze** of each version will be one month before the release date
 
 In 2015 these version will be in the 8.-series, 2016 in the 9.-series, ... but keep in mind that every release is a major upgrade.
 
-### Upgrades between releases
 
-Starting with ownCloud 8.0, any-to-any major version upgrades will be supported. Prior to ownCloud 8.0, it was necessary to upgrade one major version at a time (e.g. ownCloud 5 -> 6 -> 7 -> 8). With ownCloud 8, it will be possible to upgrade from 8.0 to 8.3 or 9.1 directly.
 
 ### End of Life
 
@@ -90,36 +88,3 @@ Feature freeze              | 2015-04-09
 8.1.0 (final packages)      | 2015-06-30
 8.1.0 (public announcement) | 2015-07-07
 
-#### ownCloud 8.0
-
-Version                     | Date
-----------------------------|-----------
-Feature freeze              | 2014-12-31
-8.0.0alpha1                 | 2015-01-01
-8.0.0alpha2                 | 2015-01-11
-8.0.0beta1                  | 2015-01-18
-8.0.0beta2                  | 2015-01-26
-8.0.0rc1                    | 2015-01-28
-8.0.0 (final packages)      | 2015-02-06 
-8.0.0 (public announcement) | 2015-02-09 
-
-
-### Minor versions
-
-#### ownCloud 8.0.3
-
-Version                     | Date
-----------------------------|-----------
-Freeze                      | 2015-03-27
-8.0.3rc                     | 2015-03-30
-8.0.3 (final packages)      | 2015-04-06 
-8.0.3 (public announcement) | 2015-04-12
-
-#### ownCloud 5.0.19, 6.0.7, 7.0.5, 8.0.2
-
-Version                | Release Date | RC         | tarball    |
------------------------|--------------|------------|------------|
-8.0.2                  | 2015-03-11   | 2015-02-27 | 2015-03-03 |
-7.0.5                  | 2015-03-11
-6.0.7                  | 2015-03-11
-5.0.19                 | 2015-03-11
