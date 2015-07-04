@@ -62,6 +62,7 @@ If you found a new video on youtube, add it here below and we'll add them to one
 
 
 ### Other languages
+* [Synchroniser ses contacts et calendrier d’Ubuntu Phone](http://influence-pc.fr/03-07-2015-synchroniser-ses-contacts-et-calendrier-dubuntu-phone-via-owncloud-cosy-cloud)
 * [insomnia.gr](http://www.insomnia.gr/topic/559315-%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CF%8C%CF%81%CE%B7%CF%83%CE%B5-%CE%B7-%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-owncloud-8-%CF%80%CF%81%CE%BF%CF%83%CF%86%CE%AD%CF%81%CE%B5%CE%B9-%CE%B3%CF%81%CE%B7%CE%B3%CE%BF%CF%81%CF%8C%CF%84%CE%B5%CF%81%CE%BF/)
 * http://www.muylinux.com/2015/02/10/owncloud-8
 * http://www.nextinpact.com/news/93012-owncloud-8-gestion-favoris-recherche-et-partage-fichiers-ameliores.htm
