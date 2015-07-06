@@ -2,8 +2,10 @@ This collects all the new features of ownCloud 8.2. This will be used for the re
 Please add your features that are merged here. If they are not merged yet but you plan to before the feature freeze than add a (planned) comment to it.
 
 ### Main Features
+* mimetype.js makes it possible to request a mimetype icon from JS (https://github.com/owncloud/core/pull/16724)
 
 ### Minor Features
+* OCS Share API also return url when fetching shares (https://github.com/owncloud/core/pull/16535)
 
 ### Incompatible Changes
 #### Administrators
