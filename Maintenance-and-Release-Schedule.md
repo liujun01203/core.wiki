@@ -1,7 +1,7 @@
 
 ## Overview
 
-         | release date   | end of life | current minor version | next minor version
+         | release date   | end of life | current version       | next version
 :-------:|---------------:|------------:|----------------------:|---------------------:
 *8.2*    | *2015-07-07*   | *2017-..*   | *-*                   | *8.2.0 (2015-10-20)*
 **8.1**  | 2015-07-07     | 2017-04     | 8.1.0 (2015-07-07)    | *8.1.1 (2015-08-04)*
