@@ -83,6 +83,6 @@ _Legend_:
 Version                     | Date
 ----------------------------|-----------
 Feature freeze              | 2015-09-15
-8.1.0 (final packages)      | 2015-10-13
-8.1.0 (public announcement) | 2015-10-20
+8.2.0 (final packages)      | 2015-10-13
+8.2.0 (public announcement) | 2015-10-20
 
