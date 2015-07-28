@@ -11,7 +11,6 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Reveal.js/Impress.js Presentation Editor Integration](#revealjsimpressjs-presentation-editor-integration)
 * [Make undo delete work again](#make-undo-deletion-work-again)
 * [Add ActiveSync support](#Add-ActiveSync-functionality)
-* [Add support for Thunderbird's Filelink feature](#Support-for-Thunderbird's-Filelink-feature)
 * [Add support for Instantbird's and Thunderbird's file sharing feature](#thunderbird-and-instantbird-file-sharing-feature)
 * [Multi Account feature for the Desktop Client](https://github.com/owncloud/core/wiki/Project-ideas#multi-account-feature-for-the-desktop-client)
 
@@ -152,25 +151,6 @@ To get an idea of what this would look like, check out the JavaScript libraries 
   * TBD
 
 * **Knowledge Prerequisite**: TBD
-
-* **Skill level:** TBD
-
-* **Mentors**: TBD
-
-# Support for Thunderbird's Filelink feature
-
-* **Brief description**: Filelink is a Thunderbird feature that makes it easy for users to upload large attachments to web-based storage services. Thunderbird supports Box, Dropbox and Yousendit out of the box.
-
-Here is the Mozilla documentation
-https://developer.mozilla.org/en-US/docs/Thunderbird/Filelink_Providers
-
-See https://github.com/owncloud/core/issues/699 for discussion 
-https://github.com/guillaumev/owncloud_for_filelink exists and would be a good base for this
-
-* **Expected results**: 
-  * TBD
-
-* **Knowledge Prerequisite**: PHP on server side, ???
 
 * **Skill level:** TBD
 
