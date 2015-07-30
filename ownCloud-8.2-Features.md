@@ -2,6 +2,7 @@ This collects all the new features of ownCloud 8.2. This will be used for the re
 Please add your features that are merged here. If they are not merged yet but you plan to before the feature freeze than add a (planned) comment to it.
 
 ### Main Features
+* The `Pictures` app has been almost entirely rewritten and is now known as `Gallery` (release announcement should list some of the new feature)
 * mimetype.js makes it possible to request a mimetype icon from JS (https://github.com/owncloud/core/pull/16724)
 
 ### Minor Features
