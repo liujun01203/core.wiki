@@ -48,11 +48,11 @@ Minor releases (versions that increase the third digit in the number) are planne
 
 ## Maintenance
 
-Each ownCloud version will be **maintained for 18 months**. 
+Each ownCloud version will be **maintained for 18 months**:
 
-* first 6 months: minor updates, bug fixes and security fixes
-* then 6 months: bug fixes and security fixes
-* last 6 months: only security fixes
+* months 1 to 6: minor updates, bug fixes and security fixes
+* months 7 to 12: bug fixes and security fixes
+* months 13 to 18: security fixes only
 
 ## Schedules
 
