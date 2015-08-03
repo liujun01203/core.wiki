@@ -15,7 +15,7 @@
 
 ## Releases
 
-With the release of ownCloud 8.0, new releases will be time based. Therefore a new **major** version of ownCloud will be released **every 3 months**. As this will result in a significant version number increase, ownCloud has moved to a dot release schedule where the first number of a version is x.y.z. In general, the x version number will change once a year, y will change every quarter, and z will change when patch and security releases are necessary. 
+With the release of ownCloud 8.0, new releases will be time based. Therefore a new **major** version of ownCloud will be released **every 3 months**. As this will result in a significant version number increase, ownCloud has moved to a dot release schedule with version numbers like this `x.y.z`. In general, the `x` version number will change once a year, `y` will change every quarter, and `z` will change when patch and security releases are necessary. 
 
 Each year there will be four major ownCloud versions: x.0 will be released in Q1 (~ End of January), x.1 in Q2 (~ End of April), x.2 in Q3 (~ End of July) and x.3 in Q4 (~ End of October).
 
