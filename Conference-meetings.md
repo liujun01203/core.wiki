@@ -17,7 +17,7 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 # Monday
 * 10:00 Server-client API's: Sharing
 * 11:00 Server-client API's: Favorite and other metadata
-
+* lunch
 * 14:00 Server-client API's: Synchronization
 * 15:00
 * 16:00
@@ -28,7 +28,7 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 # Tuesday
 * 10:00
 * 11:00
-
+* lunch
 * 14:00
 * 15:00
 * 16:00
@@ -38,7 +38,7 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 # Wednesday
 * 10:00
 * 11:00
-
+* lunch
 * 14:00
 * 15:00
 * 16:00
