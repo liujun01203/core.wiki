@@ -5,49 +5,49 @@ If you'd like to discuss something, just add it here.
 # Friday
 Many will arrive today morning.
 
-14:00 mobile apps/privacy handling
-15:00
-16:00 apps community management - integrating company and community workflow 
-17:00 
-18:00
+* 14:00 mobile apps/privacy handling
+* 15:00
+* 16:00 apps community management - integrating company and community workflow 
+* 17:00 
+* 18:00
 
 # Saturday/Sunday
 Days with program: morning lightning talks and keynotes, afternoon workshops and open hacking rooms.
 
 # Monday
-10:00 Server-client API's: Sharing
-11:00 Server-client API's: Favorite and other metadata
+* 10:00 Server-client API's: Sharing
+* 11:00 Server-client API's: Favorite and other metadata
 
-14:00 Server-client API's: Synchronization
-15:00
-16:00
-17:00
-18:00
+* 14:00 Server-client API's: Synchronization
+* 15:00
+* 16:00
+* 17:00
+* 18:00
 
 
 # Tuesday
-10:00
-11:00
+* 10:00
+* 11:00
 
-14:00
-15:00
-16:00
-17:00
-18:00
+* 14:00
+* 15:00
+* 16:00
+* 17:00
+* 18:00
 
 # Wednesday
-10:00
-11:00
+* 10:00
+* 11:00
 
-14:00
-15:00
-16:00
-17:00 Retrospective: How was the conference and what can we improve?
-18:00
+* 14:00
+* 15:00
+* 16:00
+* 17:00 Retrospective: How was the conference and what can we improve?
+* 18:00
 
 
 # Thursday
-10:00
-11:00
+* 10:00
+* 11:00
 
 Many people will be leaving now.
