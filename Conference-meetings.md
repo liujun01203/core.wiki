@@ -20,14 +20,14 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 * lunch
 * 14:00 Server-client API's: Synchronization
 * 15:00
-* 16:00 Mobile clients: Roadmap
-* 17:00 Mobile clients: Roadmap
+* 16:00 
+* 17:00 
 * 18:00
 
 
 # Tuesday
-* 10:00
-* 11:00
+* 10:00 Mobile clients: Roadmap
+* 11:00 Mobile clients: Roadmap
 * lunch
 * 14:00
 * 15:00
