@@ -20,8 +20,8 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 * lunch
 * 14:00 Server-client API's: Synchronization
 * 15:00
-* 16:00 
-* 17:00 
+* 16:00 Sharing: near and far future
+* 17:00 Sharing: near and far future
 * 18:00
 
 
@@ -30,8 +30,8 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 * 11:00 Mobile clients: Roadmap
 * lunch
 * 14:00
-* 15:00 Sharing: near and far future
-* 16:00 Sharing: near and far future
+* 15:00 
+* 16:00 
 * 17:00
 * 18:00
 
