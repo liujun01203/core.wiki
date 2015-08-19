@@ -30,3 +30,5 @@ You can of course also get there from the University, walking through Tierpark, 
 
 ## Who to do it with
 Put your name below if you're interested in finding somebody to do one of the above or other things with or discuss on the (dev) mailing list or IRC.
+
+* Efstathios Iosifidis: I would like to go to [Computerspielemuseum] (http://www.computerspielemuseum.de/1210_Home.htm)
