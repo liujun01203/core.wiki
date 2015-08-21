@@ -31,7 +31,7 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 * lunch
 * 14:00
 * 15:00 
-* 16:00 
+* 16:00 Smashbox locking tests
 * 17:00
 * 18:00
 
