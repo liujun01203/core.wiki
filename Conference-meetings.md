@@ -9,7 +9,7 @@ Many will arrive that morning.
 * 15:00
 * 16:00 apps community management - integrating company and community workflow 
 * 17:00 
-* 18:00
+* 18:00 Acceptance, api, integration and unit testing apps with Codeception
 
 # Saturday/Sunday
 Days with program: morning lightning talks and keynotes, afternoon workshops and open hacking rooms.
@@ -22,7 +22,7 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 * 15:00 Gallery: Roadmap
 * 16:00 Sharing: near and far future
 * 17:00 Sharing: near and far future
-* 18:00 Acceptance, api, integration and unit testing apps with Codeception
+* 18:00 
 
 
 # Tuesday
