@@ -3,7 +3,7 @@ We'll have one room at the conference hacking days reserved for 'scheduled meeti
 If you'd like to discuss something, just add it here.
 
 # Friday
-Many will arrive today morning.
+Many will arrive that morning.
 
 * 14:00 mobile apps/privacy handling
 * 15:00
@@ -19,7 +19,7 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 * 11:00 Server-client API's: Favorite and other metadata
 * lunch
 * 14:00 Server-client API's: Synchronization
-* 15:00
+* 15:00 Gallery: Roadmap
 * 16:00 Sharing: near and far future
 * 17:00 Sharing: near and far future
 * 18:00
@@ -50,4 +50,4 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 * 10:00
 * 11:00
 
-Many people will be leaving now.
+Many people will have left by now.
