@@ -1,6 +1,6 @@
 We'll have one room at the conference hacking days reserved for 'scheduled meetings'. That way you can make sure that if there are specific things you want to discuss with certain people, you can schedule something and you won't forget or miss it. The room will have a white board.
 
-If you'd like to discuss something, just add it here.
+If you'd like to discuss something, just add it here. And: all meetings are open, if you are interested in a subject, just be there!
 
 # Friday
 Many will arrive that morning.
