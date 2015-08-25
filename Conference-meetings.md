@@ -22,7 +22,7 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 * 15:00 Gallery: Roadmap
 * 16:00 Sharing: near and far future
 * 17:00 Sharing: near and far future
-* 18:00 
+* 18:00 Firewall: next steps
 
 
 # Tuesday
