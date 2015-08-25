@@ -8,7 +8,7 @@ Many will arrive that morning.
 * 14:00 mobile apps/privacy handling
 * 15:00
 * 16:00 apps community management - integrating company and community workflow 
-* 17:00 
+* 17:00 QA - test plans location, automation plans
 * 18:00 Acceptance, api, integration and unit testing apps with Codeception
 
 # Saturday/Sunday
