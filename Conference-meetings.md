@@ -5,7 +5,7 @@ If you'd like to discuss something, just add it here. And: all meetings are open
 # Friday
 Many will arrive that morning.
 
-* 11:00 QA - test plans location, automation plans
+* 10:00 QA - test plans location, automation plans (upgrade
 * 14:00 mobile apps/privacy handling
 * 15:00
 * 16:00 apps community management - integrating company and community workflow 
