@@ -8,7 +8,7 @@ Many will arrive that morning.
 * 10:00 QA - test plans location, automation plans (upgrade
 * 14:00 mobile apps/privacy handling
 * 15:00
-* 16:00 apps community management - integrating company and community workflow 
+* 16:00
 * 17:00 
 * 18:00 Acceptance, api, integration and unit testing apps with Codeception
 
@@ -30,7 +30,7 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 * 10:00 Mobile clients: Roadmap
 * 11:00 Mobile clients: Roadmap
 * lunch
-* 14:00
+* 14:00 apps community management - integrating company and community workflow 
 * 15:00 
 * 16:00 Smashbox locking tests
 * 17:00
