@@ -13,19 +13,28 @@ However, students are encouraged to come up with their own project ideas and dis
 * Jos Poortvliet ([@jospoortvliet](https://github.com/jospoortvliet))
 * Raghu Nayyar ([@raghunayyar](https://github.com/raghunayyar))
 
-# 2015 (current)
+### 2016 GNOME & ownCloud (current)
 
-We are participating under openSUSE's umbrella again (big thanks to openSUSE!).
+We talked to Lasse ([@sils1297](https://github.com/sils1297)) from GNOME about cooperate and try to propose projects that integrate GNOME and ownCloud.
 
-### Accepted Proposals  
-TBD
+Current ideas for this integration (GNOME guys & ownCloud guys):
 
-# Past Projects
+* Documents (live collaboration also from desktop): Carlos? & [@VicDeo](https://github.com/VicDeo)/ [@PVince81](https://github.com/PVince81)?
+* Bookmarks: Web & [@blizzz](https://github.com/blizzz)
+* Mail (accounts via GOA): Debarshi? & [@DeepDiver1975](https://github.com/DeepDiver1975)/[@jancborchardt](https://github.com/jancborchardt)
+* Chat (accounts via GOA): Debarshi? & ?
+* Notes: Pierre-Yves & [@Raydiation](https://github.com/Raydiation)/Henni
+* News: Vadim? & [@Raydiation](https://github.com/Raydiation)
+* Music (Ampache streaming): Vadim/Bastien & [@MorrisJobke](https://github.com/MorrisJobke)
+* Maps (favorites, routes, searches): Jonas & ?/[@jancborchardt](https://github.com/jancborchardt)
+* Tasks: Georges & [@raimund-schluessler](https://github.com/raimund-schluessler)/[@Henni](https://github.com/Henni)
+
+[GNOME wiki ideas page](https://wiki.gnome.org/Outreach/SummerOfCode/2016/Ideas)
 
 ### 2014 (*under openSUSE*)
 * [Volkan Gezer](http://volkangezerr.scienceontheweb.net/?dil=en)
   * Playlist Functionality for ownCloud Music App.
-  * Mentor: [Morris Jobke](http://kabum.github.io/)
+  * Mentor: [Morris Jobke](http://morrisjobke.de)
 
 * [Raghu Nayyar](http://raghunayyar.com)
   * ownCloud Calendar Application in angularJS.
