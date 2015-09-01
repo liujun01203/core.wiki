@@ -23,7 +23,7 @@ Current ideas for this integration (GNOME guys & ownCloud guys):
 * Bookmarks: Web & [@blizzz](https://github.com/blizzz)
 * Mail (accounts via GOA): Debarshi? & [@DeepDiver1975](https://github.com/DeepDiver1975)/[@jancborchardt](https://github.com/jancborchardt)
 * Chat (accounts via GOA): Debarshi? & ?
-* Notes: Pierre-Yves & [@Raydiation](https://github.com/Raydiation)/Henni
+* Notes: Pierre-Yves & [@Raydiation](https://github.com/Raydiation)/[@Henni](https://github.com/Henni)
 * News: Vadim? & [@Raydiation](https://github.com/Raydiation)
 * Music (Ampache streaming): Vadim/Bastien & [@MorrisJobke](https://github.com/MorrisJobke)
 * Maps (favorites, routes, searches): Jonas & ?/[@jancborchardt](https://github.com/jancborchardt)
