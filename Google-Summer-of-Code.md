@@ -26,8 +26,8 @@ Current ideas for this integration (GNOME guys & ownCloud guys):
 * Gnome Online Accounts Integration
     * Create/use a GOA-like API for ownCloud
     * Sync accounts from there directly
-* Notes: Pierre-Yves & [@Raydiation](https://github.com/Raydiation)/[@Henni](https://github.com/Henni)
-    * Already there. Bugfixing and markdown support needed according to Pierre-Yves.
+* ~~Notes: Pierre-Yves & [@Raydiation](https://github.com/Raydiation)/[@Henni](https://github.com/Henni)~~
+    * Already there. Bugfixing and markdown support needed according to Pierre-Yves. Not sure if it makes a collaborative GSoC Project.
 * News: Vadim? & [@Raydiation](https://github.com/Raydiation)
 * Music (Ampache streaming): Vadim/Bastien & [@MorrisJobke](https://github.com/MorrisJobke)
 * Maps (favorites, routes, searches): Jonas & ?/[@jancborchardt](https://github.com/jancborchardt)
