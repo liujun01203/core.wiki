@@ -13,13 +13,13 @@
 **4.0**  | 2012-05-22     | 2013-07     | 4.0.16 (2013-07-06)   | **End of Life**
 **3.0**  | 2012-01-31     | 2012-04     | 3.0.3 (2012-04-27)    | **End of Life**
 
-### ownCloud 8.2.0
+#### ownCloud 8.2.0
 
 Version                     | Date
 ----------------------------|-----------
 Feature freeze              | 2015-09-15
-8.2.0 (final packages)      | 2015-10-13
-8.2.0 (public announcement) | 2015-10-20
+Final packages              | 2015-10-13
+Public announcement         | 2015-10-20
 
 * **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
 * **Beta release** Only important bugfixes are allowed from now on.
