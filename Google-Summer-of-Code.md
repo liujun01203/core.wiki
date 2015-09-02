@@ -20,7 +20,8 @@ We talked to Lasse ([@sils1297](https://github.com/sils1297)) from GNOME about c
 Current ideas for this integration (GNOME guys & ownCloud guys):
 
 * Documents (live collaboration also from desktop): Carlos? & [@VicDeo](https://github.com/VicDeo)/ [@PVince81](https://github.com/PVince81)?
-* Bookmarks: Web & [@blizzz](https://github.com/blizzz)
+* Web | Bookmarks and History & [@blizzz](https://github.com/blizzz)
+    * See this, obviously never happened: https://wiki.gnome.org/Apps/Web/DataSync
 * ~~Mail (accounts via GOA): Debarshi? & [@DeepDiver1975](https://github.com/DeepDiver1975)/[@jancborchardt](https://github.com/jancborchardt)~~ (See GOA instead)
 * ~~Chat (accounts via GOA): Debarshi? & ?~~ (See GOA instead)
 * Gnome Online Accounts Integration
