@@ -38,9 +38,9 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 
 # Wednesday
 * 10:00
-* 11:00 Desktop and Mobile apps meeting point 
+* 11:00 Updates
 * lunch
-* 14:00
+* 14:00 Filecache++
 * 15:00
 * 16:00
 * 17:00 Retrospective: How was the conference and what can we improve?
