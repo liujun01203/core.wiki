@@ -17,24 +17,26 @@ However, students are encouraged to come up with their own project ideas and dis
 
 We talked to Lasse ([@sils1297](https://github.com/sils1297)) from GNOME about cooperate and try to propose projects that integrate GNOME and ownCloud.
 
-Current ideas for this integration (GNOME guys & ownCloud guys):
+Current ideas for this integration (GNOME & ownCloud people):
 
-* Documents (live collaboration also from desktop): Carlos? & [@VicDeo](https://github.com/VicDeo)/ [@PVince81](https://github.com/PVince81)?
-* Web | Bookmarks and History & [@blizzz](https://github.com/blizzz)
+* integrate GNOME Documents with ownCloud Documents (live collaboration also from desktop!): GNOME: Carlos? & ownCloud: [@VicDeo](https://github.com/VicDeo)/ [@PVince81](https://github.com/PVince81)?
+* integrate GNOME Web | Bookmarks and History with ownCloud GNOME ? & ownCloud: [@blizzz](https://github.com/blizzz)
     * See this, obviously never happened: https://wiki.gnome.org/Apps/Web/DataSync
 * ~~Mail (accounts via GOA): Debarshi? & [@DeepDiver1975](https://github.com/DeepDiver1975)/[@jancborchardt](https://github.com/jancborchardt)~~ (See GOA instead)
 * ~~Chat (accounts via GOA): Debarshi? & ?~~ (See GOA instead)
 * Gnome Online Accounts Integration
-    * Create/use a GOA-like API for ownCloud
-    * Sync accounts from there directly
+    * ownCloud could use a GOA like solution which lets the user enter their account details once and then sets up ownCloud Mail, Contacts, Calendar and more.
+    * Step 1: Create/use a GOA-like API for ownCloud
+    * Step 2: make some prominent ownCloud apps use this API
+    * Step 3: Sync account info between GNOME GOA and ownCloud Accounts
 * ~~Notes: Pierre-Yves & [@Raydiation](https://github.com/Raydiation)/[@Henni](https://github.com/Henni)~~
     * Already there. Bugfixing and markdown support needed according to Pierre-Yves. Not sure if it makes a collaborative GSoC Project.
-* News: Vadim? & [@Raydiation](https://github.com/Raydiation)
-* Music (Ampache streaming): Vadim/Bastien & [@MorrisJobke](https://github.com/MorrisJobke)
+* GNOME/ownCloud News: Vadim? & [@Raydiation](https://github.com/Raydiation)
+* GNOME/ownCloud Music (Ampache streaming): Vadim/Bastien & [@MorrisJobke](https://github.com/MorrisJobke)
     * Music plans to do GOA integration as per [their wiki page](https://wiki.gnome.org/Apps/Music). GOA integration to ownCloud could be a project. Contact to Vadim/Bastien needed.
-* Maps (favorites, routes, searches): Jonas & ?/[@jancborchardt](https://github.com/jancborchardt)
+* GNOME/ownCloud Maps (favorites, routes, searches): Jonas & ?/[@jancborchardt](https://github.com/jancborchardt) and [@brandje](https://github.com/brandje)
     * Project proposed on https://wiki.gnome.org/Outreach/SummerOfCode/2016/Ideas.
-* Tasks: Georges & [@raimund-schluessler](https://github.com/raimund-schluessler)/[@Henni](https://github.com/Henni)
+* GNOME/ownCloud Tasks: Georges & [@raimund-schluessler](https://github.com/raimund-schluessler)/[@Henni](https://github.com/Henni)
 
 [GNOME wiki ideas page](https://wiki.gnome.org/Outreach/SummerOfCode/2016/Ideas)
 
