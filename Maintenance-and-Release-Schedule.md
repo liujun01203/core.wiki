@@ -43,7 +43,13 @@ To get a rough estimation of the End of Life of an ownCloud version: Go to the b
 
 Example: ownCloud 8.0 was released in the beginning of February 2015. The next quarter starts in April 2015 and adding 18 months result in October 2016.
 
-## Minor releases
+## Minor releases - Maintenance releases
+
+Each ownCloud version will be **maintained for 18 months**:
+
+* months 1 to 6: minor updates, bug fixes and security fixes
+* months 7 to 12: bug fixes and security fixes
+* months 13 to 18: security fixes only
 
 Minor releases (versions that increase the third digit in the number) are planned in 4 week time slots. This means that roughly once a month a minor release is created for each supported version.
 
@@ -57,13 +63,3 @@ Minor releases (versions that increase the third digit in the number) are planne
 * Day 28 - last day of week 4
    * final release (zip files, tar balls and packages)
 * Day 29 == Day 1 of next release cycle
-
-## Maintenance
-
-Each ownCloud version will be **maintained for 18 months**:
-
-* months 1 to 6: minor updates, bug fixes and security fixes
-* months 7 to 12: bug fixes and security fixes
-* months 13 to 18: security fixes only
-
-
