@@ -38,7 +38,7 @@ Days with program: morning lightning talks and keynotes, afternoon workshops and
 
 # Wednesday
 * 10:00
-* 11:00
+* 11:00 Desktop and Mobile apps meeting point 
 * lunch
 * 14:00
 * 15:00
