@@ -33,7 +33,7 @@ Current ideas for this integration (GNOME guys & ownCloud guys):
 * Music (Ampache streaming): Vadim/Bastien & [@MorrisJobke](https://github.com/MorrisJobke)
     * Music plans to do GOA integration as per [their wiki page](https://wiki.gnome.org/Apps/Music). GOA integration to ownCloud could be a project. Contact to Vadim/Bastien needed.
 * Maps (favorites, routes, searches): Jonas & ?/[@jancborchardt](https://github.com/jancborchardt)
-    * Project proposed on https://wiki.gnome.org/Outreach/SummerOfCode/2016/Ideas .
+    * Project proposed on https://wiki.gnome.org/Outreach/SummerOfCode/2016/Ideas.
 * Tasks: Georges & [@raimund-schluessler](https://github.com/raimund-schluessler)/[@Henni](https://github.com/Henni)
 
 [GNOME wiki ideas page](https://wiki.gnome.org/Outreach/SummerOfCode/2016/Ideas)
