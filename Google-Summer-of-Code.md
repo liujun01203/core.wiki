@@ -24,6 +24,7 @@ Current ideas for this integration (GNOME guys & ownCloud guys):
 * Mail (accounts via GOA): Debarshi? & [@DeepDiver1975](https://github.com/DeepDiver1975)/[@jancborchardt](https://github.com/jancborchardt)
 * Chat (accounts via GOA): Debarshi? & ?
 * Notes: Pierre-Yves & [@Raydiation](https://github.com/Raydiation)/[@Henni](https://github.com/Henni)
+    * Already there. Bugfixing and markdown support needed according to Pierre-Yves.
 * News: Vadim? & [@Raydiation](https://github.com/Raydiation)
 * Music (Ampache streaming): Vadim/Bastien & [@MorrisJobke](https://github.com/MorrisJobke)
 * Maps (favorites, routes, searches): Jonas & ?/[@jancborchardt](https://github.com/jancborchardt)
