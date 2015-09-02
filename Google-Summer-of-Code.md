@@ -21,8 +21,10 @@ Current ideas for this integration (GNOME guys & ownCloud guys):
 
 * Documents (live collaboration also from desktop): Carlos? & [@VicDeo](https://github.com/VicDeo)/ [@PVince81](https://github.com/PVince81)?
 * Bookmarks: Web & [@blizzz](https://github.com/blizzz)
-* Mail (accounts via GOA): Debarshi? & [@DeepDiver1975](https://github.com/DeepDiver1975)/[@jancborchardt](https://github.com/jancborchardt)
-* Chat (accounts via GOA): Debarshi? & ?
+* Gnome Online Accounts Integration
+    * Create/use a GOA-like API for ownCloud
+    * Mail (accounts via GOA): Debarshi? & [@DeepDiver1975](https://github.com/DeepDiver1975)/[@jancborchardt](https://github.com/jancborchardt)
+    * Chat (accounts via GOA): Debarshi? & ?
 * Notes: Pierre-Yves & [@Raydiation](https://github.com/Raydiation)/[@Henni](https://github.com/Henni)
     * Already there. Bugfixing and markdown support needed according to Pierre-Yves.
 * News: Vadim? & [@Raydiation](https://github.com/Raydiation)
