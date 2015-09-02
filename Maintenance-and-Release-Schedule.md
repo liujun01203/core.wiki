@@ -13,6 +13,22 @@
 **4.0**  | 2012-05-22     | 2013-07     | 4.0.16 (2013-07-06)   | **End of Life**
 **3.0**  | 2012-01-31     | 2012-04     | 3.0.3 (2012-04-27)    | **End of Life**
 
+## Schedules
+
+### Major versions
+
+* **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
+* **Beta release** Only important bugfixes are allowed from now on.
+* **RC release** Only showstopper bugfixes are allowed from now on. stable branches are created.
+
+#### ownCloud 8.2
+
+Version                     | Date
+----------------------------|-----------
+Feature freeze              | 2015-09-15
+8.2.0 (final packages)      | 2015-10-13
+8.2.0 (public announcement) | 2015-10-20
+
 ## Releases
 
 With the release of ownCloud 8.0, new releases will be time based. Therefore a new **major** version of ownCloud will be released **every 3 months**. As this will result in a significant version number increase, ownCloud has moved to a dot release schedule with version numbers like this `x.y.z`. In general, the `x` version number will change once a year, `y` will change every quarter, and `z` will change when patch and security releases are necessary. 
@@ -54,19 +70,4 @@ Each ownCloud version will be **maintained for 18 months**:
 * months 7 to 12: bug fixes and security fixes
 * months 13 to 18: security fixes only
 
-## Schedules
-
-### Major versions
-
-* **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
-* **Beta release** Only important bugfixes are allowed from now on.
-* **RC release** Only showstopper bugfixes are allowed from now on. stable branches are created.
-
-#### ownCloud 8.2
-
-Version                     | Date
-----------------------------|-----------
-Feature freeze              | 2015-09-15
-8.2.0 (final packages)      | 2015-10-13
-8.2.0 (public announcement) | 2015-10-20
 
