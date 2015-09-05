@@ -20,7 +20,7 @@ There are many apps available for the web interface to be installed with only so
   * we’re working on deeper integration with GNOME Documents to allow collaborative editing from the desktop, see [the related issue](https://github.com/owncloud/documents/issues/318)
 * **[Gallery](https://github.com/owncloud/gallery)** (replaces [Pictures](https://github.com/owncloud/gallery-old)) (WebDAV)
   * can be accessed through the Files clients as well
-* **[Music](http://apps.owncloud.com/content/show.php/Music?content=160485)** (WebDAV, Shiva, Ampache) [source code](http://github.com/owncloud/music)
+* **[Music](http://github.com/owncloud/music)** (WebDAV, Shiva, Ampache)
   * can be accessed through the Files clients as well, or using Ampache apps
   * [Tomahawk (desktop)](http://www.tomahawk-player.org/) ([open source](https://github.com/tomahawk-player)) has resolvers for Ampache/ownCloud
   * [Amarok (desktop)](https://amarok.kde.org/) has Ampache support
