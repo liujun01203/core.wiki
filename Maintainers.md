@@ -70,6 +70,7 @@
 | /[shorty] | shorty_tracking | [@arkascha], **New maintainer needed**
 | [tasks](https://github.com/owncloud/tasks) | tasks | [@bartv2]
 | [updater](https://github.com/owncloud/updater) | updater | [@VicDeo]
+| [vm](https://github.com/owncloud/vm) | The community VM for ownCloud | [@enoch85], [@jnweiger]
 
 
 [owncloud]: https://github.com/owncloud
@@ -127,3 +128,5 @@
 [@cosenal]: https://github.com/cosenal
 [@ZUNbado]: https://github.com/ZUNbado
 [@nickvergessen]: https://github.com/nickvergessen
+[@enoch85]: https://github.com/enoch85
+[@jnweiger]: https://github.com/jnweiger
