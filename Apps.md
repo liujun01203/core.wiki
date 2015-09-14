@@ -22,8 +22,10 @@ There are many apps available for the web interface to be installed with only so
   * can be accessed through the Files clients as well
 * **[Music](http://github.com/owncloud/music)** (WebDAV, Shiva, Ampache)
   * can be accessed through the Files clients as well, or using Ampache apps
+  * [oMP - ownCloud MusicPlayer (desktop)](http://www.pcdimmer.de/downloads/oMP.zip) is a Windows-application to play encrypted music-content over the ampache-connection of the music-app (Screenshot: http://www.pcdimmer.de/downloads/oMP.png)
   * [Tomahawk (desktop)](http://www.tomahawk-player.org/) ([open source](https://github.com/tomahawk-player)) has resolvers for Ampache/ownCloud
   * [Amarok (desktop)](https://amarok.kde.org/) has Ampache support
+  * [Ampdroid for ownCloud (Android v4.0.3 and above)](https://github.com/xn--nding-jua/Ampdroid/blob/master/app/app-release.apk?raw=true) ([open source](https://github.com/xn--nding-jua/Ampdroid)) is an ownCloud-optimized version of the original Ampdroid ampache-client written by Daniel Schrühl. It is able to play encrypted content, too.
   * [Just Player (Android)](https://play.google.com/store/apps/details?id=jp.co.kayo.android.localplayer) ([open source](https://bitbucket.org/yokmama/just-player/wiki/Home)) is a music player which has an Ampache extension to connect to ownCloud
   * GNOME Music is about to support Ampache (related issues in their [Bugzilla](https://bugzilla.gnome.org/show_bug.cgi?id=708937) and [Github](https://github.com/gnome-prototypes-team/gnome-music/issues/204))
 * **[Videos](http://github.com/owncloud/apps)** (WebDAV)
