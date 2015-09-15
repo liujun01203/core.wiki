@@ -3,8 +3,9 @@
 
          | release date   | end of life | current version       | next version
 :-------:|---------------:|------------:|----------------------:|---------------------:
-*8.2*    | *-*            | *2017-..*   | *-*                   | *8.2.0 (2015-10-20)*
-**8.1**  | 2015-07-07     | 2017-04     | 8.1.2 (2015-09-01)    | *8.1.3 (2015-09-29)*
+*9.0*    | 2016-02-09     | *2017-..*   | *_*                   | *9.0.0 (2016-02-09)*
+*8.2*    | 2015-10-20     | *2017-..*   | *-*                   | *8.2.0 (2015-10-20)*
+**8.1**  | 2015-07-07     | 2017-04     | 8.1.2 (2015-09-01)    | *8.1.4 (2015-10-29)*
 **8.0**  | 2015-02-09     | 2016-10     | 8.0.7 (2015-09-01)    | *8.0.8 (2015-09-29)*
 **7.0**  | 2014-06-23     | 2016-01     | 7.0.9 (2015-09-01)    | *7.0.10 (2015-09-29)*
 **6.0**  | 2013-12-11     | 2015-09     | 6.0.9 (2015-07-07)    | *-*
@@ -27,15 +28,13 @@ Public announcement         | 2015-10-20
 
 ## Releases
 
-Starting with the release of ownCloud 8.0, new releases will be time based. Therefore a new **major** version of ownCloud will be released **every 3 months**. As this will result in a significant version number increase, ownCloud has moved to a dot release schedule with version numbers like this `x.y.z`. In general, the `x` version number will change once a year, `y` will change every quarter, and `z` will change when patch and security releases are necessary. 
+Starting with the release of ownCloud 8.0, new releases will be time based. Therefore a new **major** version of ownCloud will be released approximately **every 3 months**. As this will result in a significant version number increase, ownCloud has moved to a dot release schedule with version numbers like this `x.y.z`. In general, the `x` version number will change once a year, `y` will change every quarter, and `z` will change when patch and security releases are necessary. 
 
 Each year there will be four major ownCloud versions: x.0 will be released in Q1 (~ End of January), x.1 in Q2 (~ End of April), x.2 in Q3 (~ End of July) and x.3 in Q4 (~ End of October).
 
 The **feature freeze** of each version will be one month before the release dates. For example the x.1 release will have feature freeze at the end of March.
 
 In 2015 these version will be in the 8.-series, 2016 in the 9.-series, ... but keep in mind that every release is a major upgrade.
-
-
 
 ### End of Life
 
@@ -51,15 +50,15 @@ Each ownCloud version will be **maintained for 18 months**:
 * months 7 to 12: bug fixes and security fixes
 * months 13 to 18: security fixes only
 
-Minor releases (versions that increase the third digit in the number) are planned in 4 week time slots. This means that roughly once a month a minor release is created for each supported version.
+Update: Minor releases (versions that increase the third digit in the number) are now planned in 8 week time slots, with the exception of the first one following a major release (the X.Y.1 version). This means that roughly once every two months a minor release is created for each supported version.
 
-* Day 14 - last day of week 2
+* Day 14/42 - last day of week 2/6 (.1 vs any other update)
    * beta is released (zip files, tar balls and packages)
    * stable branches are locked
    * unfinished issues will go in next cycle
    * testing packages are provided from now on
-* Day 21 - last day of week 3
+* Day 21/49 - last day of week 3/7
    * rc1 is released (zip files, tar balls and packages)
-* Day 28 - last day of week 4
+* Day 28/56 - last day of week 4/8
    * final release (zip files, tar balls and packages)
-* Day 29 == Day 1 of next release cycle
+* Day 29/57 == Day 1 of next release cycle
