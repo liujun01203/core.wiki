@@ -22,6 +22,18 @@ Please add your features that are merged here. If they are not merged yet but yo
 * OCS Share API returns permissions and expire date on creation: https://github.com/owncloud/core/pull/18631
 * Admin page warning for EOL PHP version: https://github.com/owncloud/core/pull/17919
 
+### Security
+* $.get and $.post cannot be used to execute remote JavaScript anymore (https://github.com/owncloud/core/pull/19014)
+* The CSRF token is not added to cross-domain requests initiated by jQuery anymore (https://github.com/owncloud/core/pull/19014)
+* Referers are not sent anymore to prevent leaking of potential sensitive information within the URL such as the filename (https://github.com/owncloud/core/pull/18936)
+* Autoloader is now only loading files from folders that are explicitly whitelisted (https://github.com/owncloud/core/pull/18839)
+* unserialize() has been removed from several places and replaced with json_decode and json_encode (https://github.com/owncloud/core/pull/18762)
+* Password reset tokens are now expiring after 12 hours or if a user logged-in again (https://github.com/owncloud/core/pull/18491)
+* The settings page does show a warning if a PHP version that reached EOL is used (i.e. PHP 5.4) (https://github.com/owncloud/core/pull/17919)
+* The CSRF token is now displayed differently on each request to mitigate BREACH alike attacks (https://github.com/owncloud/core/pull/18254)
+* Encrypt session data to ensure that sensitive data such as remote storage passwords or encryption keys are not written on disk (https://github.com/owncloud/core/issues/18482)
+* Use PBKDF2 for encrypting the private key used by the default module of files_encryption (https://github.com/owncloud/core/pull/18121)
+
 ### Incompatible Changes
 #### Administrators
 ##### Security
@@ -33,6 +45,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 ##### Non public API
 
 ##### Security
+
 
 #### Performance
 
