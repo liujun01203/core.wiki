@@ -19,6 +19,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * File upload action is now in the "New" menu in the files app: https://github.com/owncloud/core/pull/18630
 * AppFramework now properly checks for ETags and returns 304: https://github.com/owncloud/core/pull/18730
 * OCS Share API now allows setting expire date on new shares directly: https://github.com/owncloud/core/pull/18651
+* OCS Share API returns permissions and expire date on creation: https://github.com/owncloud/core/pull/18631
 
 ### Incompatible Changes
 #### Administrators
