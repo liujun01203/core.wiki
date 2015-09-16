@@ -32,7 +32,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * The settings page does show a warning if a PHP version that reached EOL is used (i.e. PHP 5.4) (https://github.com/owncloud/core/pull/17919)
 * The CSRF token is now displayed differently on each request to mitigate BREACH alike attacks (https://github.com/owncloud/core/pull/18254)
 * Encrypt session data to ensure that sensitive data such as remote storage passwords or encryption keys are not written on disk (https://github.com/owncloud/core/issues/18482)
-* Use PBKDF2 for encrypting the private key used by the default module of files_encryption (https://github.com/owncloud/core/pull/18121)
+* Use PBKDF2'd user password for encrypting the private key used by the default module of files_encryption (https://github.com/owncloud/core/pull/18121)
 
 ### Incompatible Changes
 #### Administrators
