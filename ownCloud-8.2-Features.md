@@ -12,6 +12,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 ### Minor Features
 * OCS Share API also return url when fetching shares: https://github.com/owncloud/core/pull/16535
 * Show apps that will be updated on the DB update page: https://github.com/owncloud/core/pull/17434
+* Prevent downgrades as they are unsupported: https://github.com/owncloud/core/pull/18684
 
 ### Incompatible Changes
 #### Administrators
