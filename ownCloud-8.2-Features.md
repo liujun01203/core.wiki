@@ -8,11 +8,13 @@ Please add your features that are merged here. If they are not merged yet but yo
     * Includes Activity tab to show the activities for the selected file: https://github.com/owncloud/activity/pull/358
     * Versions dropdown now appear as a tab: https://github.com/owncloud/core/pull/18748
     * Share dialog is now also in the sidebar: https://github.com/owncloud/core/pull/18185
+* Capabilities manager is added to allow apps to expose capabilities in a more generic way: https://github.com/owncloud/core/pull/15093
 
 ### Minor Features
 * OCS Share API also return url when fetching shares: https://github.com/owncloud/core/pull/16535
 * Show apps that will be updated on the DB update page: https://github.com/owncloud/core/pull/17434
 * Prevent downgrades as they are unsupported: https://github.com/owncloud/core/pull/18684
+* Detection of mimetypes is now done in the mimetype detector: https://github.com/owncloud/core/pull/15543
 
 ### Incompatible Changes
 #### Administrators
