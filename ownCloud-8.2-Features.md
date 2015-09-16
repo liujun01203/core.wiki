@@ -9,6 +9,7 @@ Please add your features that are merged here. If they are not merged yet but yo
     * Versions dropdown now appear as a tab: https://github.com/owncloud/core/pull/18748
     * Share dialog is now also in the sidebar: https://github.com/owncloud/core/pull/18185
 * Capabilities manager is added to allow apps to expose capabilities in a more generic way: https://github.com/owncloud/core/pull/15093
+* Admins can define custom mimetype mappings and aliases: https://github.com/owncloud/core/pull/17481 https://github.com/owncloud/core/pull/17509
 
 ### Minor Features
 * OCS Share API also return url when fetching shares: https://github.com/owncloud/core/pull/16535
