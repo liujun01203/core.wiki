@@ -17,6 +17,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Prevent downgrades as they are unsupported: https://github.com/owncloud/core/pull/18684
 * Detection of mimetypes is now done in the mimetype detector: https://github.com/owncloud/core/pull/15543
 * File upload action is now in the "New" menu in the files app: https://github.com/owncloud/core/pull/18630
+* AppFramework now properly checks for ETags and returns 304: https://github.com/owncloud/core/pull/18730
 
 ### Incompatible Changes
 #### Administrators
