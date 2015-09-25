@@ -21,6 +21,9 @@ Please add your features that are merged here. If they are not merged yet but yo
 * OCS Share API now allows setting expire date on new shares directly: https://github.com/owncloud/core/pull/18651
 * OCS Share API returns permissions and expire date on creation: https://github.com/owncloud/core/pull/18631
 * Admin page warning for EOL PHP version: https://github.com/owncloud/core/pull/17919
+* Federated sharing is exposed via the capabilities endpoint: https://github.com/owncloud/core/pull/18986
+* If a default expiration date is set this is now also respected on reshare: https://github.com/owncloud/core/pull/19297
+* The user management page now remembers the display settings: https://github.com/owncloud/core/pull/19354
 
 ### Security
 * $.get and $.post cannot be used to execute remote JavaScript anymore (https://github.com/owncloud/core/pull/19014)
@@ -33,6 +36,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * The CSRF token is now displayed differently on each request to mitigate BREACH alike attacks (https://github.com/owncloud/core/pull/18254)
 * Encrypt session data to ensure that sensitive data such as remote storage passwords or encryption keys are not written on disk (https://github.com/owncloud/core/issues/18482)
 * Use PBKDF2'd user password for encrypting the private key used by the default module of files_encryption (https://github.com/owncloud/core/pull/18121)
+* If the shareAPI is disabled link shares no longer work: https://github.com/owncloud/core/pull/19262
 
 ### Incompatible Changes
 #### Administrators
