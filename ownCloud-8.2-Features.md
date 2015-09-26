@@ -32,6 +32,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * New occ commands to simplify logging configuration: https://github.com/owncloud/core/pull/18369
 * Default 'Forwarded For' headers for reverse proxies: https://github.com/owncloud/core/pull/17868
 * SMB external storage can have a domain specified, separate from the username, for use with session credentials: https://github.com/owncloud/core/pull/18473
+* Developers can now dump objects and arrays, per example, directly to the logs, without having to encode them or extract properties. See the PR for an example: https://github.com/owncloud/core/pull/12682
 
 ### Security
 * $.get and $.post cannot be used to execute remote JavaScript anymore (https://github.com/owncloud/core/pull/19014)
