@@ -35,7 +35,10 @@ Please add your features that are merged here. If they are not merged yet but yo
 * SMB external storage can have a domain specified, separate from the username, for use with session credentials: https://github.com/owncloud/core/pull/18473
 * Developers can now dump objects and arrays, per example, directly to the logs, without having to encode them or extract properties. See the PR for an example: https://github.com/owncloud/core/pull/12682
 * OCS endpoint to get a list of possible Sharees: https://github.com/owncloud/core/pull/18234
+* OCS endpoint to manager remote shares: https://github.com/owncloud/core/pull/16733
 * Console command to get/set system and app configuration values: https://github.com/owncloud/core/pull/16368
+* Allow occ app-check-code to notify about deprecated methods and classes: https://github.com/owncloud/core/pull/16935
+* Add public API for the doctrine query builder, so apps can start using it: https://github.com/owncloud/core/pull/17413
 
 ### Security
 * $.get and $.post cannot be used to execute remote JavaScript anymore (https://github.com/owncloud/core/pull/19014)
