@@ -15,6 +15,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Configurable temporary directory: https://github.com/owncloud/core/pull/18658
 * .user.ini gets updated when the upload size limit changes, for PHP-FPM: https://github.com/owncloud/core/pull/17182
 * Unavailable external storages are not rechecked every request, their failed state is saved and they are tried again after 10 minutes: https://github.com/owncloud/core/pull/13641/files
+* New notifications app that allows apps to generate notifications to inform users or require interaction. The app itself does not contain any notifications in 8.2, but apps can already start using the system to test it and allow giving feedback, before it's done: https://github.com/owncloud/notifications
 
 ### Minor Features
 * OCS Share API also return url when fetching shares: https://github.com/owncloud/core/pull/16535
@@ -33,6 +34,8 @@ Please add your features that are merged here. If they are not merged yet but yo
 * Default 'Forwarded For' headers for reverse proxies: https://github.com/owncloud/core/pull/17868
 * SMB external storage can have a domain specified, separate from the username, for use with session credentials: https://github.com/owncloud/core/pull/18473
 * Developers can now dump objects and arrays, per example, directly to the logs, without having to encode them or extract properties. See the PR for an example: https://github.com/owncloud/core/pull/12682
+* OCS endpoint to get a list of possible Sharees: https://github.com/owncloud/core/pull/18234
+* Console command to get/set system and app configuration values: https://github.com/owncloud/core/pull/16368
 
 ### Security
 * $.get and $.post cannot be used to execute remote JavaScript anymore (https://github.com/owncloud/core/pull/19014)
