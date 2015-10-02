@@ -16,6 +16,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * .user.ini gets updated when the upload size limit changes, for PHP-FPM: https://github.com/owncloud/core/pull/17182
 * Unavailable external storages are not rechecked every request, their failed state is saved and they are tried again after 10 minutes: https://github.com/owncloud/core/pull/13641/files
 * New notifications app that allows apps to generate notifications to inform users or require interaction. The app itself does not contain any notifications in 8.2, but apps can already start using the system to test it and allow giving feedback, before it's done: https://github.com/owncloud/notifications
+* Transactional file locking prevents data corruption and race conditions on concurrent access
 
 ### Minor Features
 * OCS Share API also return url when fetching shares: https://github.com/owncloud/core/pull/16535
