@@ -39,7 +39,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 * OCS endpoint to manager remote shares: https://github.com/owncloud/core/pull/16733
 * Console command to get/set system and app configuration values: https://github.com/owncloud/core/pull/16368
 * Allow occ app-check-code to notify about deprecated methods and classes: https://github.com/owncloud/core/pull/16935
-* Add public API for the doctrine query builder, so apps can start using it: https://github.com/owncloud/core/pull/17413
+* Add public API for the doctrine query builder, so apps can start using it: https://github.com/owncloud/core/pull/17413. Example of use: https://github.com/owncloud/core/pull/13278
 
 ### Security
 * $.get and $.post cannot be used to execute remote JavaScript anymore (https://github.com/owncloud/core/pull/19014)
