@@ -64,6 +64,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 ##### Public API
 
 ##### Non public API
+* Share dropdown was moved to the files sidebar, so `OC.Share.showDropDown()` should not be used any more by apps (it was never really public API). Apps that did use it should provide their own copy of "share.js". Example in the contacts app: https://github.com/owncloud/contacts/pull/1057
 
 ##### Security
 
