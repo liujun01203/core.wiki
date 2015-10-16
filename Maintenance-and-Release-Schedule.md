@@ -22,6 +22,14 @@ Feature freeze              | 2015-09-15
 Final packages              | 2015-10-13
 Public announcement         | 2015-10-20
 
+#### ownCloud 9.0.0
+
+Version                     | Date
+----------------------------|-----------
+Feature freeze              | 2016-01-12
+Final packages              | 2016-02-02
+Public announcement         | 2016-02-09
+
 * **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
 * **Beta release** Only important bugfixes are allowed from now on.
 * **RC release** Only showstopper bugfixes are allowed from now on. stable branches are created.
