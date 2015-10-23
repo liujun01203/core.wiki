@@ -6,21 +6,19 @@ We're looking for a new forums tech. Input welcome.
 * [Discourse](http://discourse.org): http://community.nethserver.org/
 
 Pro:
--Full Forum Software (with Topics,...)
--Real Time Search
--
+Full Forum Software (with Topics,...)
+Real Time Search
 
 Contra:
--
+
 
 * [StackExchange](http://stackexchange.com): http://askubuntu.com/
 
 Pro:
--Question Portal
--
+Question Portal
 
 Contra:
--Not self-hosted (by ownCloud - on the servers of StackExchange)
+Not self-hosted (by ownCloud - on the servers of StackExchange)
 
 * …
 
