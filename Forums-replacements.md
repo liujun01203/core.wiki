@@ -1,4 +1,4 @@
-We're looking for a new forums tech.
+We're looking for a new forums tech. Input welcome.
 
 ## Contestants
 * Discourse: http://community.nethserver.org/
