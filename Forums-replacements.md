@@ -1,9 +1,10 @@
 We're looking for a new forums tech.
 
-Contestants for now:
+## Contestants
 * Discourse: http://community.nethserver.org/
 * ask: http://askubuntu.com/
+* …
 
-Requirements:
+## Requirements:
 * ability to post news (eg releases)
 * focus on answering questions so we have little duplicate questions
