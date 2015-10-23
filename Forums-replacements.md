@@ -3,8 +3,8 @@ We're looking for a new forums tech. Input welcome.
 ## Contestants
 
 
-* [Discourse](http://discourse.org): [Example](http://community.nethserver.org/)
-* [StackExchange](http://stackexchange.com): [Example](http://askubuntu.com/)
+* [Discourse](http://discourse.org): http://community.nethserver.org/
+* [StackExchange](http://stackexchange.com): http://askubuntu.com/
 * …
 
 ## Requirements:
