@@ -2,8 +2,7 @@ We're looking for a new forums tech. Input welcome.
 
 ## Contestants
 
-
-**[Discourse](http://discourse.org): http://community.nethserver.org/**
+### [Discourse](http://discourse.org): http://community.nethserver.org/
 
 **Pro:**
  - Full Forum Software (with Topics,...)
@@ -12,8 +11,9 @@ We're looking for a new forums tech. Input welcome.
  - Modern design (responsive)
 
 **Contra:**
+ - 
 
-**[StackExchange](http://stackexchange.com): http://askubuntu.com/**
+### [StackExchange](http://stackexchange.com): http://askubuntu.com/
 
 **Pro:**
  - Question Portal
@@ -22,9 +22,13 @@ We're looking for a new forums tech. Input welcome.
  - Not self-hosted (by ownCloud - on the servers of StackExchange)
  - Not responsive
 
-**[WotLab Burning Board®](https://www.woltlab.com): https://community.woltlab.com/**
+### [WotLab Burning Board®](https://www.woltlab.com): https://community.woltlab.com/
   
-…
+**Pro:**
+ - 
+
+**Contra:** 
+ - 
 
 ## Requirements:
 * ability to post news (eg releases)
