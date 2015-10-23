@@ -6,6 +6,7 @@ We're looking for a new forums tech. Input welcome.
 * [Discourse](http://discourse.org): http://community.nethserver.org/
 
 Pro: Full Forum Software (with Topics,...), Real Time Search
+
 Contra:
 
 * [StackExchange](http://stackexchange.com): http://askubuntu.com/
