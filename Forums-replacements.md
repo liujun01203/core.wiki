@@ -19,6 +19,8 @@ We're looking for a new forums tech. Input welcome.
 **Contra:** 
  - Not self-hosted (by ownCloud - on the servers of StackExchange)
 
+* [Wot Lab Burning Board®](https://www.woltlab.com): https://community.woltlab.com/
+  
 * …
 
 ## Requirements:
