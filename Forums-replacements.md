@@ -8,6 +8,8 @@ We're looking for a new forums tech. Input welcome.
 **Pro:**
  - Full Forum Software (with Topics,...)
  - Real Time Search
+ - Supports GitHub Login!
+ - Modern design (responsive)
 
 **Contra:**
 
@@ -18,6 +20,7 @@ We're looking for a new forums tech. Input welcome.
 
 **Contra:** 
  - Not self-hosted (by ownCloud - on the servers of StackExchange)
+ - Not responsive
 
 **[WotLab Burning Board®](https://www.woltlab.com): https://community.woltlab.com/**
   
