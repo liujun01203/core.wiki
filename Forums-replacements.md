@@ -1,8 +1,10 @@
 We're looking for a new forums tech. Input welcome.
 
 ## Contestants
-* Discourse: http://community.nethserver.org/
-* StackExchange (ask): http://askubuntu.com/
+
+
+* [Discourse](http://discourse.org): [Example](http://community.nethserver.org/)
+* [StackExchange](http://stackexchange.com): [Example](http://askubuntu.com/)
 * …
 
 ## Requirements:
