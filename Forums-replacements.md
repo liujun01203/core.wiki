@@ -23,7 +23,9 @@ We're looking for a new forums tech. Input welcome.
  - Not responsive
 
 ### [WotLab Burning Board®](https://www.woltlab.com): https://community.woltlab.com/
-  
+
+Is there any difference to phpBB? Both are similar forum softwares, so replacing one with another doesn't make any sense?
+
 **Pro:**
  - 
 
@@ -42,3 +44,5 @@ We want to replace the forum because of
 
 * bad search-engine
 * much duplicated questions
+* no possibility to mark duplicate questions
+* no possibility to mark off-topic questions (like basic questions how to configure apache or similar)
