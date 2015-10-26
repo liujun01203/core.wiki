@@ -2,7 +2,10 @@ We're looking for a new forums tech. Input welcome.
 
 ## Contestants
 
-### [Discourse](http://discourse.org): http://community.nethserver.org/
+### Discourse
+
+URL: http://discourse.org<br \>
+Demo/Example: http://community.nethserver.org/ 
 
 **Pro:**
  - Full Forum Software (with Topics,...)
@@ -13,7 +16,10 @@ We're looking for a new forums tech. Input welcome.
 **Contra:**
  - 
 
-### [StackExchange](http://stackexchange.com): http://askubuntu.com/
+### StackExchange
+
+URL: http://stackexchange.com<br \>
+Demo/Example: http://askubuntu.com/
 
 **Pro:**
  - Question Portal
@@ -22,7 +28,23 @@ We're looking for a new forums tech. Input welcome.
  - Not self-hosted (by ownCloud - on the servers of StackExchange)
  - Not responsive
 
-### [WotLab Burning Board®](https://www.woltlab.com): https://community.woltlab.com/
+### Askbot
+
+URL: https://askbot.com/<br \>
+Demo/Example: https://ask.fedoraproject.org/
+
+**Pro:**
+ - Question Portal
+ - Self-hosting possible
+ - GPL3
+
+**Contra:** 
+ -  
+
+### WotLab Burning Board® 
+
+URL: https://www.woltlab.com<br \>
+Demo/Example: https://community.woltlab.com/
 
 Is there any difference to phpBB? Both are similar forum softwares, so replacing one with another doesn't make any sense?
 
