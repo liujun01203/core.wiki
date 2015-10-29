@@ -21,6 +21,8 @@ Demo/Example: http://community.nethserver.org/
 URL: http://stackexchange.com<br \>
 Demo/Example: http://askubuntu.com/
 
+apps.owncloud.com does already include an question portal. 
+
 **Pro:**
  - Question Portal
 
@@ -47,6 +49,8 @@ URL: https://www.woltlab.com<br \>
 Demo/Example: https://community.woltlab.com/
 
 Is there any difference to phpBB? Both are similar forum softwares, so replacing one with another doesn't make any sense?
+
+Yes. I think so. Because it looks more modern and is responsive ;)
 
 **Pro:**
  - 
