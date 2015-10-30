@@ -54,13 +54,15 @@ URL: https://askbot.com/<br \>
 Demo/Example: https://ask.fedoraproject.org/
 
 **Pro:**
- - Question Portal
- - Self-hosting possible
- - GPL3
- - helps prevent duplicate questions
- - tagging to mark questions as duplicate/off-topic/answered
- - nice points system and all that for participants answering questions
- - responsive
+* Focus on asking questions and getting answers
+* helps prevent duplicate questions
+* Self-hosting possible
+* tagging to mark questions as duplicate/off-topic/answered
+* nice points system and all that for participants answering questions
+* notifications system
+* SSO and login methods from social media (openID, google, twitter etc)
+* responsive design
+* choice between self hosting and letting askbot host (seems not expensive)
 
 **Contra:** 
  - not so nice for conversations
