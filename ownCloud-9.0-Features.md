@@ -3,6 +3,8 @@ Please add your features that are merged here. If they are not merged yet but yo
 
 ### Main Features
 ### Minor Features
+- apps can add entries to the "New file" menu in the files app: [#20051](https://github.com/owncloud/core/pull/20051)
+
 ### Security
 ### Incompatible Changes
 #### Administrators
