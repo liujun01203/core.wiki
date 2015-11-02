@@ -77,6 +77,7 @@ apps.owncloud.com includes an question portal.
  - focus on answering questions so we have little duplicate questions
 
 **Contra:** 
+ - won't solve the issue that same questions are asked over and over again
  - no ability to post news (eg releases)
  - not so great search
  - no responsive design
