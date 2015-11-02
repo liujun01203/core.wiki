@@ -69,21 +69,6 @@ Demo/Example: https://ask.fedoraproject.org/
  - not so good with announcements (would have to be tag, we might have to hack the software to show a certain tag on top)
  - no sub boards (but tags)
 
-### WotLab Burning Board® 
-
-URL: https://www.woltlab.com<br \>
-Demo/Example: https://community.woltlab.com/
-
-Is there any difference to phpBB? Both are similar forum softwares, so replacing one with another doesn't make any sense?
-
-Yes. I think so. Because it looks more modern and is responsive ;)
-
-**Pro:**
- - responsive
-
-**Contra:** 
- - not a question board
-
 ### apps.owncloud.com
 
 apps.owncloud.com includes an question portal. 
