@@ -17,6 +17,7 @@ If you found a new video on youtube, add it here below and we'll add them to one
 ### English
 
 #### Tutorials
+* [installing ownCloud in a VM on VMWare](https://www.en0ch.se/installation/)
 * [installing ownCloud using CentOS on a VPS](http://www.darvilleit.com/get-rid-dropboxboxskydrive-cloud-providers/)
 * https://www.computersnyou.com/4468/install-owncloud-8-server-ubuntu/
 * http://ubos.net/blog/2015/02/10/owncloud8-on-ubos/
