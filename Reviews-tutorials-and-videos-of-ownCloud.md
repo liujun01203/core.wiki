@@ -16,20 +16,6 @@ If you found a new video on youtube, add it here below and we'll add them to one
 
 ### English
 
-#### Reviews
-* http://news.softpedia.com/news/ownCloud-Server-8-Officially-Released-a-Self-Hosted-Dropbox-Alternative-472587.shtml
-* http://www.itworld.com/article/2881198/with-version-8-owncloud-becomes-a-viable-google-drive-replacement.html
-* http://www.wdrb.com/story/28057182/self-hosted-owncloud-server-8-offers-faster-easier-file-sync-and-share-with-federated-cloud-sharing
-* http://www.phoronix.com/scan.php?page=news_item&px=ownCloud-8-Released
-* http://www.efytimes.com/e1/fullnews.asp?edid=159948
-* http://www.linuxveda.com/2015/02/10/owncloud-server-8-released-brings-federated-cloud-sharing/
-* http://m.webupd8.org/2015/02/owncloud-8-server-released-with.html?m=1
-* http://www.linuxandubuntu.com/home/owncloud-8-released-with-improvements-and-favorites-support-download-install-in-linux
-* http://n0where.net/owncloud/
-* https://vizzick.co.uk/owncloud-server-8-0-0-open-source-sync-and-share-software/
-* http://www.zutfen.com/owncloud-controlling-your-data/
-* http://en.wikipedia.org/wiki/OwnCloud
-
 #### Tutorials
 * [installing ownCloud using CentOS on a VPS](http://www.darvilleit.com/get-rid-dropboxboxskydrive-cloud-providers/)
 * https://www.computersnyou.com/4468/install-owncloud-8-server-ubuntu/
@@ -61,6 +47,19 @@ If you found a new video on youtube, add it here below and we'll add them to one
 * [Using ownCloud to integrate Dropbox, Google Drive, and more in Gnome] (http://opensource.com/life/14/12/using-owncloud-integrate-dropbox-google-drive-gnome)
 * [How To Synchronize Dropbox and ownCloud on Linux] (https://www.linux.com/learn/tutorials/647781-how-to-synchronize-dropbox-and-owncloud-on-linux)
 
+#### Reviews
+* http://news.softpedia.com/news/ownCloud-Server-8-Officially-Released-a-Self-Hosted-Dropbox-Alternative-472587.shtml
+* http://www.itworld.com/article/2881198/with-version-8-owncloud-becomes-a-viable-google-drive-replacement.html
+* http://www.wdrb.com/story/28057182/self-hosted-owncloud-server-8-offers-faster-easier-file-sync-and-share-with-federated-cloud-sharing
+* http://www.phoronix.com/scan.php?page=news_item&px=ownCloud-8-Released
+* http://www.efytimes.com/e1/fullnews.asp?edid=159948
+* http://www.linuxveda.com/2015/02/10/owncloud-server-8-released-brings-federated-cloud-sharing/
+* http://m.webupd8.org/2015/02/owncloud-8-server-released-with.html?m=1
+* http://www.linuxandubuntu.com/home/owncloud-8-released-with-improvements-and-favorites-support-download-install-in-linux
+* http://n0where.net/owncloud/
+* https://vizzick.co.uk/owncloud-server-8-0-0-open-source-sync-and-share-software/
+* http://www.zutfen.com/owncloud-controlling-your-data/
+* http://en.wikipedia.org/wiki/OwnCloud
 
 ### Other languages
 * [Synchroniser ses contacts et calendrier d’Ubuntu Phone](http://influence-pc.fr/03-07-2015-synchroniser-ses-contacts-et-calendrier-dubuntu-phone-via-owncloud-cosy-cloud)
