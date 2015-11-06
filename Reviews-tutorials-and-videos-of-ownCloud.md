@@ -17,6 +17,7 @@ If you found a new video on youtube, add it here below and we'll add them to one
 ### English
 
 #### Tutorials
+* [How to install owncloud-8.2 Server on CentOS-6/7/Fedora21/Ubuntu-14.04/12.04](http://www.techs2resolve.in/2015/10/how-to-install-owncloud-82-server-on.html)
 * [installing ownCloud in a VM on VMWare](https://www.en0ch.se/installation/)
 * [installing ownCloud using CentOS on a VPS](http://www.darvilleit.com/get-rid-dropboxboxskydrive-cloud-providers/)
 * https://www.computersnyou.com/4468/install-owncloud-8-server-ubuntu/
