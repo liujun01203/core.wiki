@@ -29,6 +29,7 @@ Demo/Example: http://community.nethserver.org/
  * tagging to mark questions as duplicate/off-topic/answered
  * Full Forum Software (with Topics,...)
  * Supports GitHub Login!
+ * Shows You Similar Topics before You post a new one 
 
 **Contra:**
  * not focused on asking/answering questions
