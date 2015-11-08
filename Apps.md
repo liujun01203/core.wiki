@@ -43,7 +43,7 @@ There are many apps available for the web interface to be installed with only so
   * works with native Calendar apps on iOS, Sailfish OS (Jolla), Firefox OS and GNOME
   * Thunderbird needs the [Lightning calendar addon](https://addons.mozilla.org/en-US/thunderbird/addon/lightning/)
   * [CalDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.caldav.lib), proprietary
-  * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://github.com/rfc2822/davdroid)
+  * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://davdroid.bitfire.at)
   * [Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
 * **[Tasks](http://github.com/owncloud/tasks)** (CalDAV)
   * works with the native iOS Reminders app
