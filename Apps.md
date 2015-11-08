@@ -37,7 +37,7 @@ There are many apps available for the web interface to be installed with only so
   * works with native Contacts app on iOS and GNOME
   * Thunderbird needs [SoGo connector](http://www.sogo.nu/english/downloads/frontends.html), follow the [manual](http://doc.owncloud.org/server/6.0/user_manual/pim/sync_thunderbird.html)
   * [CardDAV-Sync (Android)](https://play.google.com/store/apps/details?id=org.dmfs.carddav.Sync), proprietary
-  * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://github.com/rfc2822/davdroid)
+  * [DAVdroid (Android)](https://play.google.com/store/apps/details?id=at.bitfire.davdroid), [open source](https://davdroid.bitfire.at)
   * [Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
 * **[Calendar](http://github.com/owncloud/calendar)** (CalDAV)
   * works with native Calendar apps on iOS, Sailfish OS (Jolla), Firefox OS and GNOME
