@@ -1,6 +1,7 @@
 * [Maintenance and Release Schedule](https://github.com/owncloud/core/wiki/Maintenance-and-Release-Schedule)
 
 ##Features
+* [ownCloud 9.0 Features](https://github.com/owncloud/core/wiki/ownCloud-9.0-Features)
 * [ownCloud 8.2 Features](https://github.com/owncloud/core/wiki/ownCloud-8.2-Features)
 * [ownCloud 8.1 Features](https://github.com/owncloud/core/wiki/ownCloud-8.1-Features)
 * [ownCloud 8.0 Features](https://github.com/owncloud/core/wiki/ownCloud-8.0-Features)
