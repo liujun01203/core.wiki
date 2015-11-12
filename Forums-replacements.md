@@ -48,6 +48,7 @@ Demo/Example of integrated version: http://askubuntu.com/
 **Contra:** 
  - Not self-hosted (by ownCloud - on the servers of StackExchange)
  - Not responsive
+ - Questions about setting up or using owncloud would be [off topic](http://stackoverflow.com/help/on-topic) at stackoverflow.
 
 ### Askbot
 
