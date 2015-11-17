@@ -59,7 +59,7 @@
 | [files_pdfviewer](https://github.com/owncloud/files_pdfviewer) | files_pdfviewer | [@LukasReschke]
 | /[files_texteditor] | files_texteditor | [@tomneedham]
 | [gallery](https://github.com/owncloud/gallery) | gallery | [@oparoz]
-| /[mail] | mail | *Jakob, Bart, Tom* [@DeepDiver1975]
+| /[mail] | mail | [@ChristophWurst], [@Gomez], [@jancborchardt]
 | /[mozilla_sync] | mozilla_sync | [@ogasser]
 | /[music] | music | [@MorrisJobke]
 | /[news] | news | [@cosenal], [@Raydiation], [@jancborchardt]
