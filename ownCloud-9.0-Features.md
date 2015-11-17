@@ -4,6 +4,8 @@ Please add your features that are merged here. If they are not merged yet but yo
 ### Main Features
 ### Minor Features
 - apps can add entries to the "New file" menu in the files app: [#20051](https://github.com/owncloud/core/pull/20051)
+- enable api getUsers for subadmins: [#18399](https://github.com/owncloud/core/pull/18399)
+- enable api addUser for subadmins: [#18605](https://github.com/owncloud/core/pull/18605)
 
 ### Security
 ### Incompatible Changes
