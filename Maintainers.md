@@ -59,7 +59,7 @@
 | [files_pdfviewer](https://github.com/owncloud/files_pdfviewer) | files_pdfviewer | [@LukasReschke]
 | /[files_texteditor] | files_texteditor | [@tomneedham]
 | /[gallery] | gallery | [@oparoz]
-| /[mail] | mail | [@christophwurst], [@gomez], [@jancborchardt]
+| /[mail] | mail | [@ChristophWurst], [@Gomez], [@jancborchardt]
 | /[mozilla_sync] | mozilla_sync | [@ogasser]
 | /[music] | music | [@MorrisJobke]
 | /[news] | news | [@cosenal], [@Raydiation], [@jancborchardt]
@@ -98,12 +98,14 @@
 [@butonic]: https://github.com/butonic
 [@caco3]: https://github.com/caco3
 [@CBiX]: https://github.com/CBiX
+[@ChristophWurst]: https://github.com/christophwurst
 [@DeepDiver1975]: https://github.com/DeepDiver1975
 [@dschmidt]: https://github.com/dschmidt
 [@eMerzh]: https://github.com/eMerzh
 [@florianjacob]: https://github.com/florianjacob
 [@flreinhard]: https://github.com/flreinhard
 [@georgehrke]: https://github.com/georgehrke
+[@Gomez]: https://github.com/gomez
 [@icewind1991]: https://github.com/icewind1991
 [@jancborchardt]: https://github.com/jancborchardt
 [@MorrisJobke]: https://github.com/MorrisJobke
