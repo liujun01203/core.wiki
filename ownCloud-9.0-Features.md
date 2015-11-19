@@ -7,6 +7,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 - enable api getUsers for subadmins: [#18399](https://github.com/owncloud/core/pull/18399)
 - enable api addUser for subadmins: [#18605](https://github.com/owncloud/core/pull/18605)
 - new read-only Webdav properties "oc:owner-id" and "oc:owner-display-name" [#20188](https://github.com/owncloud/core/pull/20188)
+- new read-only Webdav property "oc:fileid" containing the internal file id [#20657](https://github.com/owncloud/core/pull/20567)
 
 ### Security
 ### Incompatible Changes
