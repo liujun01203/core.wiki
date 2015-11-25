@@ -6,6 +6,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 - apps can add entries to the "New file" menu in the files app: [#20051](https://github.com/owncloud/core/pull/20051)
 - enable api getUsers for subadmins: [#18399](https://github.com/owncloud/core/pull/18399)
 - enable api addUser for subadmins: [#18605](https://github.com/owncloud/core/pull/18605)
+- files web UI is now using Webdav for most file operations (except upload) [16902](https://github.com/owncloud/core/pull/16902)
 
 ### Security
 ### Incompatible Changes
@@ -20,6 +21,7 @@ Please add your features that are merged here. If they are not merged yet but yo
     - new read-only property "oc:fileid" containing the internal file id [#20657](https://github.com/owncloud/core/pull/20567)
 
 ##### Non public API
+- Removed many of the private endpoints in "apps/files/ajax/" due to the move to Webdav for the files UI. [16902](https://github.com/owncloud/core/pull/16902)
 
 ##### Security
 
