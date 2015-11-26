@@ -28,11 +28,9 @@ Public announcement         | 2016-02-09
 
 ## Releases
 
-Starting with the release of ownCloud 8.0, new releases will be time based. Therefore a new **major** version of ownCloud will be released approximately **every 3 months**. As this will result in a significant version number increase, ownCloud has moved to a dot release schedule with version numbers like this `x.y.z`. In general, the `x` version number will change once a year, `y` will change every quarter, and `z` will change when patch and security releases are necessary. 
+Starting with the release of ownCloud 8.0, new releases will be time based. Therefore a new **major** version of ownCloud will be released approximately **every 4 months**. As this will result in a significant version number increase, ownCloud has moved to a dot release schedule with version numbers like this `x.y.z`. In general, the `x` version number will change once a year, `y` will change every quarter, and `z` will change when patch and security releases are necessary. 
 
-Each year there will be four major ownCloud versions: x.0 will be released in Q1 (~ End of January), x.1 in Q2 (~ End of April), x.2 in Q3 (~ End of July) and x.3 in Q4 (~ End of October).
-
-The **feature freeze** of each version will be one month before the release dates. For example the x.1 release will have feature freeze at the end of March.
+The **feature freeze** of each version will be one month before the release dates.
 
 In 2015 these version will be in the 8.-series, 2016 in the 9.-series, ... but keep in mind that every release is a major upgrade.
 
@@ -50,9 +48,9 @@ Each ownCloud version will be **maintained for 18 months**:
 * months 7 to 12: bug fixes and security fixes
 * months 13 to 18: security fixes only
 
-Update: Minor releases (versions that increase the third digit in the number) are now planned in 8 week time slots, with the exception of the first one following a major release (the X.Y.1 version). This means that roughly once every two months a minor release is created for each supported version.
+Update: Minor releases (versions that increase the third digit in the number) are now planned in 8 week time slots, with the exception of the first two following a major release (the X.Y.1 and X.Y.2 version). This means that roughly once every two months a minor release is created for each supported version.
 
-* Day 14/42 - last day of week 2/6 (.1 vs any other update)
+* Day 14/42 - last day of week 2/6 (.1/.2 vs any other update)
    * beta is released (zip files, tar balls and packages)
    * stable branches are locked
    * unfinished issues will go in next cycle
