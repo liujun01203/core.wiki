@@ -2,6 +2,17 @@
 
 Bring this to owncloud/core: https://github.com/owncloud/core/pull/19842
 
+## Examples
+
+[ownCloud Mail](github.com/owncloud/mail/readme.md)
+
+## Created by
+
+Was designed by the **ownCloud Mail** Team first. The following people helped to create the README.md of ownCloud Mail:
+@jancborchardt @Gomez @DeepDiver1975 @enoch85 @ChristophWurst @AndyScherzinger @jakobsack @karlitschek @Xenopathic @jas4711 @aspdye
+
+In addition to this, I (@aspdye) had the idea to bring this nice README.md to all other ownCloud Projects. Main Reason for this is, that other README.md's (example: core) does not look verry nice ;)
+
 ## Template
 
 # ownCloud Core
@@ -46,17 +57,5 @@ https://www.transifex.com/projects/p/owncloud/
 
 For more detailed information about translations:
 http://doc.owncloud.org/server/8.2/developer_manual/core/translation.html
-
-
-## Examples
-
-[ownCloud Mail](github.com/owncloud/mail/readme.md)
-
-## Created by
-
-Was designed by the **ownCloud Mail** Team first. The following people helped to create the README.md of ownCloud Mail:
-@jancborchardt @Gomez @DeepDiver1975 @enoch85 @ChristophWurst @AndyScherzinger @jakobsack @karlitschek @Xenopathic @jas4711 @aspdye
-
-In addition to this, I (@aspdye) had the idea to bring this nice README.md to all other ownCloud Projects. Main Reason for this is, that other README.md's (example: core) does not look verry nice ;)
 
 
