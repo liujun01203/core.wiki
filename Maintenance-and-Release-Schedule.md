@@ -18,9 +18,9 @@
 
 Version                     | Date
 ----------------------------|-----------
-Feature freeze              | 2016-01-12
-Final packages              | 2016-02-02
-Public announcement         | 2016-02-09
+Feature freeze              | 2016-12-16
+Final packages              | 2016-02-09
+Public announcement         | 2016-02-16
 
 * **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
 * **Beta release** Only important bugfixes are allowed from now on.
