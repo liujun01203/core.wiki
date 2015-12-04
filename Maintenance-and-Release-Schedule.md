@@ -22,6 +22,14 @@ Feature freeze              | 2016-02-09
 Final packages              | 2016-03-01
 Public announcement         | 2016-03-08
 
+#### Upcoming Maintenance Releases
+
+Versions                                     | Date
+---------------------------------------------|-----------
+9.0.**0**, 8.2.**3**, 8.1.**6**, 8.0.**11**  | 2016-03-08
+9.0.**1**                                    | 2016-04-05
+9.0.**2**, 8.2.**4**, 8.1.**7**, 8.0.**12**  | 2016-05-03
+
 * **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
 * **Beta release** Only important bugfixes are allowed from now on.
 * **RC release** Only showstopper bugfixes are allowed from now on. stable branches are created.
