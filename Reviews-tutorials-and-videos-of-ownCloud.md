@@ -90,6 +90,8 @@ If you found a new video on youtube, add it here below and we'll add them to one
 * http://www.linuxadictos.com/owncloud-8-con-mejoras-en-la-usabilidad.html
 * https://el.opensuse.org/SDB:OwnCloud#.CE.95.CE.B3.CE.BA.CE.B1.CF.84.CE.AC.CF.83.CF.84.CE.B1.CF.83.CE.B7_.CF.84.CE.BF.CF.85_.CF.80.CE.B1.CE.BA.CE.AD.CF.84.CE.BF.CF.85_ownCloud
 * http://www.com-magazin.de/praxis/test/owncloud-8-enterprise-edition-im-test-928259.html
+* [ownCloud auf Ubuntu Server mit nginx, MariaDB und PHP](http://decatec.de/home-server/owncloud-auf-ubuntu-server-mit-nginx-mariadb-und-php/)
+* [ownCloud Updates richtig durchführen](http://decatec.de/home-server/owncloud-updates-richtig-durchfuehren/)
 
 ## ownCloud 7 and older
 
