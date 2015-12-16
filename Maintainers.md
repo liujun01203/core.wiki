@@ -34,7 +34,7 @@ Repository: https://github.com/owncloud/core
 | Federated Cloud Sharing |  [@schiesbn] | [feature:federated-cloud-sharing](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Afederated-cloud-sharing) | [federation] |
 | Deleted files / trashbin |  [@schiesbn] | [app:files_trashbin](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_trashbin) | [files_trashbin] |
 | Versions |  [@schiesbn] | [app:files_versions](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_versions) | [files_versions] |
-| Thumbnails / Previews |  [@icewind1991] [@oparoz] [@georgehrke] | [feature:previews](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Apreviews) | [core] |
+| Thumbnails / Previews |  [@icewind1991], [@oparoz], [@georgehrke] | [feature:previews](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Apreviews) | [core] |
 | Quota |  [@PVince81] | [feature:quota](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Aquota) | [core] |
 | File chunking |  [@DeepDiver1975] | [app:dav](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Adav) | [dav] |
 | Webdav/Sabredav interface |  [@DeepDiver1975] | [app:dav](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Adav) | [dav] |
