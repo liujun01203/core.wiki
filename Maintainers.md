@@ -8,14 +8,16 @@
     - [Web servers](#web-servers)
     - [Databases](#databases)
 - [Apps repo](#apps-repo)
-- [Other repos](#other-repos)
+- [Other app repos](#other-app-repos)
+- [Testing repos](#testing-repos)
+- [Libraries / SDK](#libraries-sdk)
 
 ## Core
 
 Repository: https://github.com/owncloud/core
 
-| Component | Contact person | Github label |
-|-----------|-----------------|--------|
+| Component | Contact person | Github label | Link |
+|-----------|-----------------|--------|---|
 | Base/core, routing, etc... |  [@icewind1991] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
 | Hook/proxy/event system |  [@icewind1991] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
 | Authentication |  [@LukasReschke] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
@@ -31,10 +33,14 @@ Repository: https://github.com/owncloud/core
 | Localization |  [@DeepDiver1975] | [l10n](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Al10n) |
 | Comments |  [@blizzz] | [feature:comments](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Acomments) |
 | Tags |  [@PVince81] | [feature:tags](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Atags) |
+| Notifications backend |  [@nickvergessen] | [feature:notifications](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Anotifications) |
+| Activities backend |  [@nickvergessen] | [feature:activity](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Aactivity) |
+| Search backend |  [@VicDeo] | [app:search](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Asearch) |
+| Provisioning API |  [@tomneedham] | [app:provisioning-api](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Aprovisioning-api) | [provisioning_api]
 | Convert DB script |  **needs maintainer** |  |
 
 ### Files
-| Component | Contact person | Github label | URL |
+| Component | Contact person | Github label | Link |
 |-----------|-----------------|--------|----|
 | Files GUI |  [@PVince81] | [app:files](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles) | [files] |
 | Filesystem (backend, cache, scanner, etags) |  [@icewind1991] | [comp:filesystem](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Afilesystem) | [core] |
@@ -51,13 +57,13 @@ Repository: https://github.com/owncloud/core
 | Avatars |  [@rullzer] | [feature:avatars](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Aavatars) | [core] |
 
 ### User management
-| Component | Contact person | Github label | URL |
+| Component | Contact person | Github label | Link |
 |-----------|-----------------|--------|----|
 | User/groups GUI |  [@blizzz] | [settings:users](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Ausers) | [settings] |
 | LDAP |  [@blizzz] | [app:user_ldap](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Auser_ldap) | [user_ldap] |
 
 ### Settings
-| Component | Contact person | Github label | URL |
+| Component | Contact person | Github label | Link |
 |-----------|-----------------|--------|----|
 | Admin page |  [@jancborchardt] | [settings:admin](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Aadmin) | [settings] |
 | Personal page |  [@jancborchardt] | [settings:personal](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Apersonal) | [settings] |
@@ -99,7 +105,7 @@ URL: [files_external]
 | Oracle |  [@DeepDiver1975] | [db:oracle](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adb%3Aoracle) |
 
 
-# Apps repo
+## Apps repo
 
 URL: https://github.com/owncloud/apps
 
@@ -133,40 +139,50 @@ URL: https://github.com/owncloud/apps
 | user_webfinger | [@michielbdejong], [@CBiX]
 
 
-# Other repos
+## Other app repos
 
-
-| Location | App | Maintainer |
+| Repository | App | Maintainer |
 |----------|-----|------------|
-| /[core] | files | [@icewind1991], [@PVince81]
-| /[core] | files_encryption | [@schiesbn]
-| /[core] | files_external | [@icewind1991], [@PVince81]
-| /[core] | files_sharing | [@schiesbn]
-| /[core] | files_trashbin | [@schiesbn]
-| /[core] | files_versions | [@karlitschek], [@schiesbn]
-| /[core] | user_ldap | [@blizzz], [@dschmidt]
-| /[core] | user_webdavauth | [@karlitschek]
-| /[activity] | activity | [@nickvergessen]
-| /[appframework] | appframework | [@Raydiation]
-| [bookmarks](https://github.com/owncloud/bookmarks) | bookmarks | [@eMerzh]
-| /[calendar] | calendar | [@georgehrke]
-| /[contacts] | contacts | **New maintainer needed**
+| [activity] | activity | [@nickvergessen]
+| [bookmarks](https://github.com/owncloud/bookmarks) | bookmarks | [@blizzz] [@eMerzh]
+| [calendar] | calendar | [@georgehrke]
+| [contacts] | contacts | **New maintainer needed** [@Henni]
+| [chat](https://github.com/owncloud/chat) | chat | [@jancborchardt]
+| [documents] | documents | [@VicDeo]
+| [firstrunwizard] | firstrunwizard | [@jancborchardt]
 | [files_antivirus](https://github.com/owncloud/files_antivirus) | files_antivirus | [@valarauco], [@bartv2], [@VicDeo]
 | [files_pdfviewer](https://github.com/owncloud/files_pdfviewer) | files_pdfviewer | [@LukasReschke]
-| /[files_texteditor] | files_texteditor | [@tomneedham]
-| /[gallery] | gallery | [@oparoz]
-| /[mail] | mail | [@ChristophWurst], [@Gomez], [@jancborchardt]
-| /[mozilla_sync] | mozilla_sync | [@ogasser]
-| /[music] | music | [@MorrisJobke]
-| /[news] | news | [@cosenal], [@Raydiation], [@jancborchardt]
-| /[notes] | notes | [@icewind1991], [@jancborchardt], [@caco3]
-| /[apps-playground] | movies | [@karlitschek]
-| [search_lucene](https://github.com/owncloud/search_lucene) | search_lucene | [@butonic]
-| /[shorty] | shorty | [@arkascha], **New maintainer needed**
-| /[shorty] | shorty_tracking | [@arkascha], **New maintainer needed**
-| [tasks](https://github.com/owncloud/tasks) | tasks | [@bartv2]
+| [files_texteditor] | files_texteditor | [@tomneedham]
+| [gallery] | gallery | [@oparoz]
+| [mail] | mail | [@ChristophWurst], [@Gomez], [@jancborchardt]
+| [maps](https://github.com/owncloud/maps) | maps | [@jancborchardt]
+| [mozilla_sync] | mozilla_sync | [@ogasser]
+| [music] | music | [@MorrisJobke]
+| [notifications] | notifications | [@nickvergessen]
+| [news] | news | [@cosenal], [@BernhardPosselt], [@jancborchardt]
+| [notes] | notes | [@icewind1991], [@jancborchardt], [@caco3], [@Henni]
+| [proxy] | proxy | [@LukasReschke]
+| [apps-playground] | movies | [@karlitschek]
+| [search_lucene](https://github.com/owncloud/search_lucene) | search_lucene | [@VicDeo] [@butonic]
+| [shorty] | shorty | [@arkascha], **New maintainer needed**
+| [shorty] | shorty_tracking | [@arkascha], **New maintainer needed**
+| [tasks](https://github.com/owncloud/tasks) | tasks | [@raimund-schluessler], [@Henni]
+| [templateeditor](https://github.com/owncloud/templateeditor) | templateeditor | [@PVince81]
 | [updater](https://github.com/owncloud/updater) | updater | [@VicDeo]
 | [vm](https://github.com/owncloud/vm) | The community VM for ownCloud | [@enoch85], [@jnweiger]
+
+## Testing repos
+
+| Repository | Description | Maintainer |
+|----------|-----|------------|
+| [qa](https://github.com/owncloud/qa) | Test plans | [@rperezb]
+| [smashbox](https://github.com/owncloud/smashbox) | Smashbox tests | [@nickvergessen]
+
+## Libraries / SDK
+
+| Repository | Description | Maintainer |
+|----------|-----|------------|
+| [pyocclient](https://github.com/owncloud/pyocclient) | Python library to connect to ownCloud | [@PVince81]
 
 
 [owncloud]: https://github.com/owncloud
@@ -178,6 +194,7 @@ URL: https://github.com/owncloud/apps
 [files_sharing]: https://github.com/owncloud/core/tree/master/apps/files_sharing
 [files_trashbin]: https://github.com/owncloud/core/tree/master/apps/files_trashbin
 [files_versions]: https://github.com/owncloud/core/tree/master/apps/files_versions
+[provisioning_api]: https://github.com/owncloud/core/tree/master/apps/provisioning_api
 [user_ldap]: https://github.com/owncloud/core/tree/master/apps/user_ldap
 [encryption]: https://github.com/owncloud/core/tree/master/apps/encryption
 [federation]: https://github.com/owncloud/core/tree/master/apps/federation
@@ -186,15 +203,20 @@ URL: https://github.com/owncloud/apps
 [apptemplateadvanced]: https://github.com/owncloud/apptemplateadvanced
 [calendar]: https://github.com/owncloud/calendar
 [contacts]: https://github.com/owncloud/contacts
+[documents]: https://github.com/owncloud/documents
 [documentation]: https://github.com/owncloud/documentation
 [files_texteditor]: https://github.com/owncloud/files_texteditor
+[firstrunwizard]: https://github.com/owncloud/firstrunwizard
+[gallery]: https://github.com/owncloud/gallery
 [mail]: https://github.com/owncloud/mail
 [mozilla_sync]: https://github.com/owncloud/mozilla_sync
 [music]: https://github.com/owncloud/music
 [news]: https://github.com/owncloud/news
 [notes]: https://github.com/owncloud/notes
+[notifications]: https://github.com/owncloud/notifications
 [apps-playground]: https://github.com/owncloud/apps-playground
 [shorty]: https://github.com/owncloud/shorty
+[proxy]: https://github.com/owncloud/proxy
 
 
 
@@ -232,6 +254,8 @@ URL: https://github.com/owncloud/apps
 [@raghunayyar]: https://github.com/raghunayyar
 [@Raydiation]: https://github.com/BernhardPosselt
 [@BernhardPosselt]: https://github.com/BernhardPosselt
+[@raimund-schluessler]: https://github.com/raimund-schluessler
+[@rperezb]: https://github.com/rperezb
 [@rullzer]: https://github.com/rullzer
 [@samtuke]: https://github.com/samtuke
 [@schiesbn]: https://github.com/schiesbn
