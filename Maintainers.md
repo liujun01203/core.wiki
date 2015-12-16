@@ -1,6 +1,12 @@
 # Maintainers
 
 - [Core](#Core)
+    - [Files](#Files)
+    - [User management](#user-management)
+    - [Settings](#Settings)
+    - [External storage](#external-storage)
+    - [Web servers](#web-servers)
+    - [Databases](#Databases)
 - [Apps repo](#apps-repo)
 - [Other repos](#other-repos)
 
@@ -75,6 +81,22 @@ URL: [files_external]
 | Openstack/Swift |  [@icewind1991], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
 | Dropbox |  [@PVince81], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
 | Google Drive |  [@PVince81], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
+| Home object store (SWIFT) |  [@icewind1991], [@butonic] | [app:objectstore](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Aobjectstore) | [core] |
+
+### Web servers
+| Web server | Contact person | Github label |
+|-----------|-----------------|--------|
+| Apache |  [@DeepDiver1975] | |
+| nginx |  [@icewind1991] | [nginx](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Anginx) |
+
+### Databases
+| Database | Contact person | Github label |
+|-----------|-----------------|--------|
+| SQLite |  [@icewind1991] | [db:sqlite](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adb%3Asqlite) |
+| MySQL |  [@icewind1991] | [db:mysql](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adb%3Amysql) |
+| MariaDB |  [@icewind1991] | [db:mariadb](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adb%3Amariadb) |
+| PostgreSQL |  [@icewind1991] | [db:postgresql](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adb%3Apostgresql) |
+| Oracle |  [@DeepDiver1975] | [db:oracle](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adb%3Aoracle) |
 
 
 # Apps repo
