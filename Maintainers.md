@@ -237,6 +237,7 @@ URL: https://github.com/owncloud/apps
 [@flreinhard]: https://github.com/flreinhard
 [@georgehrke]: https://github.com/georgehrke
 [@Gomez]: https://github.com/gomez
+[@Henni]: https://github.com/Henni
 [@icewind1991]: https://github.com/icewind1991
 [@jancborchardt]: https://github.com/jancborchardt
 [@MorrisJobke]: https://github.com/MorrisJobke
