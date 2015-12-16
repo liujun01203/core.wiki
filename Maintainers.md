@@ -4,17 +4,16 @@
 
 Repository: https://github.com/owncloud/core
 
-| Component | Maintainer / contact person | Github label |
+| Component | Contact person | Github label |
 |-----------|-----------------|--------|
 | Base/core, routing, etc... |  [@icewind1991] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
 | Hook/proxy/event system |  [@icewind1991] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
 | Authentication |  [@LukasReschke] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
 | Background jobs / cron |  [@icewind1991] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
-| Authentication |  [@LukasReschke] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
 | JS unit test framework |  [@PVince81] | [dev:js-tests](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adev%3Ajs-tests) |
 | PHP unit test framework |  [@DeepDiver1975] | [dev:phpunit-tests](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adev%3Aphpunit-tests) |
-| App loading |  [@icewind1991] | [settings:apps](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Aapps) |
-| App framework |  [@LukasReschke] | [dev:appframework](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adev%3Aappframework) |
+| App loading |  [@icewind1991] | [comp:apps](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Aapps) |
+| App framework |  [@LukasReschke] [@BernhardPosselt] | [dev:appframework](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adev%3Aappframework) |
 | Security |  [@LukasReschke] | [security](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asecurity) |
 | Themeing |  [@jancborchardt] | [feature:themeing](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Athemeing) |
 | Setup process |  [@jancborchardt] | [settings:installation](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Ainstallation) |
@@ -35,7 +34,7 @@ Repository: https://github.com/owncloud/core
 | Federated Cloud Sharing |  [@schiesbn] | [feature:federated-cloud-sharing](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Afederated-cloud-sharing) | [federation] |
 | Deleted files / trashbin |  [@schiesbn] | [app:files_trashbin](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_trashbin) | [files_trashbin] |
 | Versions |  [@schiesbn] | [app:files_versions](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_versions) | [files_versions] |
-| Thumbnails / Previews |  [@icewind1991] | [feature:previews](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Apreviews) | [core] |
+| Thumbnails / Previews |  [@icewind1991] [@oparoz] [@georgehrke] | [feature:previews](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Apreviews) | [core] |
 | Quota |  [@PVince81] | [feature:quota](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Aquota) | [core] |
 | File chunking |  [@DeepDiver1975] | [app:dav](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Adav) | [dav] |
 | Webdav/Sabredav interface |  [@DeepDiver1975] | [app:dav](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Adav) | [dav] |
@@ -166,7 +165,8 @@ URL: https://github.com/owncloud/apps
 [@priyanka-m]: https://github.com/priyanka-m
 [@PVince81]: https://github.com/PVince81
 [@raghunayyar]: https://github.com/raghunayyar
-[@Raydiation]: https://github.com/Raydiation
+[@Raydiation]: https://github.com/BernhardPosselt
+[@BernhardPosselt]: https://github.com/BernhardPosselt
 [@rullzer]: https://github.com/rullzer
 [@samtuke]: https://github.com/samtuke
 [@schiesbn]: https://github.com/schiesbn
