@@ -36,7 +36,7 @@ Repository: https://github.com/owncloud/core
 | Notifications backend |  [@nickvergessen] | [feature:notifications](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Anotifications) |
 | Activities backend |  [@nickvergessen] | [feature:activity](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Aactivity) |
 | Search backend |  [@VicDeo] | [app:search](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Asearch) |
-| Provisioning API |  [@tomneedham] | [app:provisioning-api](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Aprovisioning-api) | [provisioning_api]
+| Provisioning API |  [@rullzer], [@tomneedham] | [app:provisioning-api](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Aprovisioning-api) | [provisioning_api]
 | Convert DB script |  **needs maintainer** |  |
 
 ### Files
