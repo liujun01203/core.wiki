@@ -144,6 +144,7 @@ URL: https://github.com/owncloud/apps
 | Repository | App | Maintainer |
 |----------|-----|------------|
 | [activity] | activity | [@nickvergessen]
+| [announcementcenter] | announcementcenter | [@nickvergessen]
 | [bookmarks](https://github.com/owncloud/bookmarks) | bookmarks | [@blizzz] [@eMerzh]
 | [calendar] | calendar | [@georgehrke]
 | [contacts] | contacts | **New maintainer needed** [@Henni]
@@ -199,6 +200,7 @@ URL: https://github.com/owncloud/apps
 [encryption]: https://github.com/owncloud/core/tree/master/apps/encryption
 [federation]: https://github.com/owncloud/core/tree/master/apps/federation
 [activity]: https://github.com/owncloud/activity
+[announcementcenter]: https://github.com/owncloud/announcementcenter
 [appframework]: https://github.com/owncloud/appframework
 [apptemplateadvanced]: https://github.com/owncloud/apptemplateadvanced
 [calendar]: https://github.com/owncloud/calendar
