@@ -24,7 +24,7 @@ Repository: https://github.com/owncloud/core
 | Convert DB script |  **needs maintainer** |  |
 
 ## Files
-| Component | Maintainer / contact person | Github label | URL |
+| Component | Contact person | Github label | URL |
 |-----------|-----------------|--------|----|
 | Files GUI |  [@PVince81] | [app:files](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles) | [files] |
 | Filesystem (backend, cache, scanner, etags) |  [@icewind1991] | [comp:filesystem](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Afilesystem) | [core] |
@@ -39,6 +39,39 @@ Repository: https://github.com/owncloud/core
 | File chunking |  [@DeepDiver1975] | [app:dav](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Adav) | [dav] |
 | Webdav/Sabredav interface |  [@DeepDiver1975] | [app:dav](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Adav) | [dav] |
 | Avatars |  [@rullzer] | [feature:avatars](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Aavatars) | [core] |
+
+## User management
+| Component | Contact person | Github label | URL |
+|-----------|-----------------|--------|----|
+| User/groups GUI |  [@blizzz] | [settings:users](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Ausers) | [settings] |
+| LDAP |  [@blizzz] | [app:user_ldap](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Auser_ldap) | [user_ldap] |
+
+## Settings
+| Component | Contact person | Github label | URL |
+|-----------|-----------------|--------|----|
+| Admin page |  [@jancborchardt] | [settings:admin](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Aadmin) | [settings] |
+| Personal page |  [@jancborchardt] | [settings:personal](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Apersonal) | [settings] |
+| Apps page |  [@jancborchardt] | [settings:apps](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Aapps) | [settings] |
+| Login page |  [@jancborchardt] | [settings:login](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Alogin) | [settings] |
+| Help page |  [@carlaschroeder] | [documentation](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adocumentation) | [documentation] |
+
+## External storage
+
+URL: [files_external]
+
+| Component | Contact person | Github label |
+|-----------|-----------------|--------|
+| Base/architecture |  [@icewind1991], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
+| Configuration |  [@icewind1991], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
+| SMB |  [@icewind1991], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
+| Webdav/ownCloud |  [@icewind1991], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
+| SFTP |  [@PVince81], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
+| FTP |  [@icewind1991], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
+| Amazon S3 |  [@icewind1991], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
+| Openstack/Swift |  [@icewind1991], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
+| Dropbox |  [@PVince81], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
+| Google Drive |  [@PVince81], [@Xenopathic] | [app:files_external](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_external) |
+
 
 # Apps repo
 
@@ -113,10 +146,13 @@ URL: https://github.com/owncloud/apps
 [owncloud]: https://github.com/owncloud
 [core]: https://github.com/owncloud/core/tree/master/apps
 [dav]: https://github.com/owncloud/core/tree/master/apps/dav
+[settings]: https://github.com/owncloud/core/tree/master/settings
 [files]: https://github.com/owncloud/core/tree/master/apps/files
+[files_external]: https://github.com/owncloud/core/tree/master/apps/files_external
 [files_sharing]: https://github.com/owncloud/core/tree/master/apps/files_sharing
 [files_trashbin]: https://github.com/owncloud/core/tree/master/apps/files_trashbin
 [files_versions]: https://github.com/owncloud/core/tree/master/apps/files_versions
+[user_ldap]: https://github.com/owncloud/core/tree/master/apps/user_ldap
 [encryption]: https://github.com/owncloud/core/tree/master/apps/encryption
 [federation]: https://github.com/owncloud/core/tree/master/apps/federation
 [activity]: https://github.com/owncloud/activity
@@ -124,6 +160,7 @@ URL: https://github.com/owncloud/apps
 [apptemplateadvanced]: https://github.com/owncloud/apptemplateadvanced
 [calendar]: https://github.com/owncloud/calendar
 [contacts]: https://github.com/owncloud/contacts
+[documentation]: https://github.com/owncloud/documentation
 [files_texteditor]: https://github.com/owncloud/files_texteditor
 [mail]: https://github.com/owncloud/mail
 [mozilla_sync]: https://github.com/owncloud/mozilla_sync
@@ -134,6 +171,7 @@ URL: https://github.com/owncloud/apps
 [shorty]: https://github.com/owncloud/shorty
 
 
+
 [@alysisLeonis]: https://github.com/alysisLeonis
 [@andrewsbrown]: https://github.com/andrewsbrown
 [@arkascha]: https://github.com/arkascha
@@ -141,6 +179,7 @@ URL: https://github.com/owncloud/apps
 [@blizzz]: https://github.com/blizzz
 [@butonic]: https://github.com/butonic
 [@caco3]: https://github.com/caco3
+[@carlaschroeder]: https://github.com/carlaschroeder
 [@CBiX]: https://github.com/CBiX
 [@ChristophWurst]: https://github.com/christophwurst
 [@DeepDiver1975]: https://github.com/DeepDiver1975
@@ -178,3 +217,4 @@ URL: https://github.com/owncloud/apps
 [@nickvergessen]: https://github.com/nickvergessen
 [@enoch85]: https://github.com/enoch85
 [@jnweiger]: https://github.com/jnweiger
+[@Xenopathic]: https://github.com/Xenopathic
