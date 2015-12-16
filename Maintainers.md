@@ -10,7 +10,7 @@
 - [Apps repo](#apps-repo)
 - [Other app repos](#other-app-repos)
 - [Testing repos](#testing-repos)
-- [Libraries / SDK](#libraries-sdk)
+- [Libraries / SDK](#libraries--sdk)
 
 ## Core
 
