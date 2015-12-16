@@ -1,11 +1,49 @@
-# Core contact persons
+# ownCloud server maintainers
 
-| Subfolder | Contact persons |
-|-----------|-----------------|
-| /.... |  ... |
+## Core
 
+Repository: https://github.com/owncloud/core
+
+| Component | Maintainer / contact person | Github label |
+|-----------|-----------------|--------|
+| Base/core, routing, etc... |  [@icewind1991] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
+| Hook/proxy/event system |  [@icewind1991] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
+| Authentication |  [@LukasReschke] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
+| Background jobs / cron |  [@icewind1991] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
+| Authentication |  [@LukasReschke] | [comp:core](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acore) |
+| JS unit test framework |  [@PVince81] | [dev:js-tests](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adev%3Ajs-tests) |
+| PHP unit test framework |  [@DeepDiver1975] | [dev:phpunit-tests](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adev%3Aphpunit-tests) |
+| App loading |  [@icewind1991] | [settings:apps](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Aapps) |
+| App framework |  [@LukasReschke] | [dev:appframework](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adev%3Aappframework) |
+| Security |  [@LukasReschke] | [security](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asecurity) |
+| Themeing |  [@jancborchardt] | [feature:themeing](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Athemeing) |
+| Setup process |  [@jancborchardt] | [settings:installation](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Ainstallation) |
+| Update process |  [@VicDeo] | [feature:update](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Aupdate) |
+| Localization |  [@DeepDiver1975] | [l10n](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Al10n) |
+| Comments |  [@blizzz] | [feature:comments](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Acomments) |
+| Tags |  [@PVince81] | [feature:tags](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Atags) |
+| Convert DB script |  **needs maintainer** |  |
+
+## Files
+| Component | Maintainer / contact person | Github label | URL |
+|-----------|-----------------|--------|----|
+| Files GUI |  [@PVince81] | [app:files](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles) | [files] |
+| Filesystem (backend, cache, scanner, etags) |  [@icewind1991] | [comp:filesystem](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Afilesystem) | [core] |
+| Transactional file locking |  [@icewind1991] | [feature:locking](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Alocking) | [core] |
+| Encryption |  [@schiesbn] | [app:encryption](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Aencryption) | [encryption] |
+| Sharing |  [@rullzer] | [feature:sharing](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Asharing) | [core], [files_sharing] |
+| Federated Cloud Sharing |  [@schiesbn] | [feature:federated-cloud-sharing](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Afederated-cloud-sharing) | [federation] |
+| Deleted files / trashbin |  [@schiesbn] | [app:files_trashbin](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_trashbin) | [files_trashbin] |
+| Versions |  [@schiesbn] | [app:files_versions](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles_versions) | [files_versions] |
+| Thumbnails / Previews |  [@icewind1991] | [feature:previews](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Apreviews) | [core] |
+| Quota |  [@PVince81] | [feature:quota](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Aquota) | [core] |
+| File chunking |  [@DeepDiver1975] | [app:dav](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Adav) | [dav] |
+| Webdav/Sabredav interface |  [@DeepDiver1975] | [app:dav](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Adav) | [dav] |
+| Avatars |  [@rullzer] | [feature:avatars](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Aavatars) | [core] |
 
 # Apps repo
+
+URL: https://github.com/owncloud/apps
 
 | App | Maintainer |
 |-----|------------|
@@ -75,6 +113,13 @@
 
 [owncloud]: https://github.com/owncloud
 [core]: https://github.com/owncloud/core/tree/master/apps
+[dav]: https://github.com/owncloud/core/tree/master/apps/dav
+[files]: https://github.com/owncloud/core/tree/master/apps/files
+[files_sharing]: https://github.com/owncloud/core/tree/master/apps/files_sharing
+[files_trashbin]: https://github.com/owncloud/core/tree/master/apps/files_trashbin
+[files_versions]: https://github.com/owncloud/core/tree/master/apps/files_versions
+[encryption]: https://github.com/owncloud/core/tree/master/apps/encryption
+[federation]: https://github.com/owncloud/core/tree/master/apps/federation
 [activity]: https://github.com/owncloud/activity
 [appframework]: https://github.com/owncloud/appframework
 [apptemplateadvanced]: https://github.com/owncloud/apptemplateadvanced
@@ -122,6 +167,7 @@
 [@PVince81]: https://github.com/PVince81
 [@raghunayyar]: https://github.com/raghunayyar
 [@Raydiation]: https://github.com/Raydiation
+[@rullzer]: https://github.com/rullzer
 [@samtuke]: https://github.com/samtuke
 [@schiesbn]: https://github.com/schiesbn
 [@tomneedham]: https://github.com/tomneedham
