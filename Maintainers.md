@@ -1,4 +1,8 @@
-# ownCloud server maintainers
+# Maintainers
+
+- [Core](#Core)
+- [Apps repo](#apps-repo)
+- [Other repos](#other-repos)
 
 ## Core
 
@@ -23,7 +27,7 @@ Repository: https://github.com/owncloud/core
 | Tags |  [@PVince81] | [feature:tags](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Atags) |
 | Convert DB script |  **needs maintainer** |  |
 
-## Files
+### Files
 | Component | Contact person | Github label | URL |
 |-----------|-----------------|--------|----|
 | Files GUI |  [@PVince81] | [app:files](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Afiles) | [files] |
@@ -40,13 +44,13 @@ Repository: https://github.com/owncloud/core
 | Webdav/Sabredav interface |  [@DeepDiver1975] | [app:dav](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Adav) | [dav] |
 | Avatars |  [@rullzer] | [feature:avatars](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Afeature%3Aavatars) | [core] |
 
-## User management
+### User management
 | Component | Contact person | Github label | URL |
 |-----------|-----------------|--------|----|
 | User/groups GUI |  [@blizzz] | [settings:users](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Ausers) | [settings] |
 | LDAP |  [@blizzz] | [app:user_ldap](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Auser_ldap) | [user_ldap] |
 
-## Settings
+### Settings
 | Component | Contact person | Github label | URL |
 |-----------|-----------------|--------|----|
 | Admin page |  [@jancborchardt] | [settings:admin](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Aadmin) | [settings] |
@@ -55,7 +59,7 @@ Repository: https://github.com/owncloud/core
 | Login page |  [@jancborchardt] | [settings:login](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Asettings%3Alogin) | [settings] |
 | Help page |  [@carlaschroeder] | [documentation](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Adocumentation) | [documentation] |
 
-## External storage
+### External storage
 
 URL: [files_external]
 
