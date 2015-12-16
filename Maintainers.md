@@ -1,12 +1,12 @@
 # Maintainers
 
 - [Core](#Core)
-    - [Files](#Files)
+    - [Files](#files)
     - [User management](#user-management)
-    - [Settings](#Settings)
+    - [Settings](#settings)
     - [External storage](#external-storage)
     - [Web servers](#web-servers)
-    - [Databases](#Databases)
+    - [Databases](#databases)
 - [Apps repo](#apps-repo)
 - [Other repos](#other-repos)
 
