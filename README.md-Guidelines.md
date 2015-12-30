@@ -1,21 +1,11 @@
-## Current work
-
-Bring this to owncloud/core: https://github.com/owncloud/core/pull/19842
-
 ## Examples
 
 [ownCloud Mail](github.com/owncloud/mail/readme.md)
-
-## Created by
-
-Was designed by the **ownCloud Mail** Team first. The following people helped to create the README.md of ownCloud Mail:
-@jancborchardt @Gomez @DeepDiver1975 @enoch85 @ChristophWurst @AndyScherzinger @jakobsack @karlitschek @Xenopathic @jas4711 @aspdye
-
-In addition to this, I (@aspdye) had the idea to bring this nice README.md to all other ownCloud Projects. Main Reason for this is, that other README.md's (example: core) does not look verry nice ;)
+[ownCloud Core](github.com/owncloud/core/readme.md)
 
 ## Template
 
-# ownCloud Core
+# ownCloud [AppName]
 
 [![Build Status](https://ci.owncloud.org/job/server-master-linux/badge/icon)](https://ci.owncloud.org/job/server-master-linux/)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/owncloud/core/badges/quality-score.png?s=ce2f5ded03d4ac628e9ee5c767243fa7412e644f)](https://scrutinizer-ci.com/g/owncloud/core/)
@@ -23,8 +13,7 @@ In addition to this, I (@aspdye) had the idea to bring this nice README.md to al
 [![Dependency Status](https://www.versioneye.com/user/projects/54f4a2384f3108959a000a16/badge.svg?style=flat)](https://www.versioneye.com/user/projects/54f4a2384f3108959a000a16)
 [![Dependency Status](https://www.versioneye.com/user/projects/54d1f76f3ca0840b190000c0/badge.svg?style=flat)](https://www.versioneye.com/user/projects/54d1f76f3ca0840b190000c0)
 
-**[ownCloud](http://ownCloud.org) gives you freedom and control over your own data.
-A personal cloud which runs on your own server.**
+**Short App Description**
 
 ![](https://github.com/owncloud/screenshots/blob/master/files/sidebar_1.png)
 
@@ -57,5 +46,21 @@ https://www.transifex.com/projects/p/owncloud/
 
 For more detailed information about translations:
 http://doc.owncloud.org/server/8.2/developer_manual/core/translation.html
+
+## Created by
+
+This nice new README.md's were designed by the **ownCloud Mail** Team first. 
+The following people helped to create the README.md of ownCloud Mail:
+jancborchardt 
+Gomez 
+DeepDiver1975 
+enoch85 
+ChristophWurst 
+AndyScherzinger 
+jakobsack 
+karlitschek 
+Xenopathic 
+jas4711 
+aspdye
 
 
