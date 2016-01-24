@@ -76,7 +76,7 @@ There are many apps available for the web interface to be installed with only so
   * [fastReader (Windows Phone)](http://www.windowsphone.com/en-us/store/app/fastreader/e55e696d-aa45-4a49-bb1c-a1fc7fdabec1), closed source
   * [OwnCloud News Reader (WebOS)](http://www.webosnation.com/owncloud-news-reader), [open source](https://bitbucket.org/andpeters/webos-owncloud-news-reader)
   * a Windows 8 app is in development
-  * [FeedReader (Linux desktop)](http://jangernert.github.io/feedreader/), [open source](https://code.launchpad.net/feedreader)
+  * [FeedReader (Linux desktop)](http://jangernert.github.io/FeedReader/), [open source](https://github.com/jangernert/FeedReader)
 * **[Bookmarks](http://github.com/owncloud/bookmarks)** (API?)
   * [ownCloud Bookmarks (Android)](https://play.google.com/store/apps/details?id=cz.nethar.owncloudbookmarks) – unfortunately closed source as of now
   * [ownCloud Bookmarks (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-bookmarks/eomolhpeokmbnincelpkagpapjpeeckc), [open source](https://github.com/qBicon/ChromeExt)
