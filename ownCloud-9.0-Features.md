@@ -7,6 +7,7 @@ Please add your features that are merged here. If they are not merged yet but yo
 - enable api getUsers for subadmins: [#18399](https://github.com/owncloud/core/pull/18399)
 - enable api addUser for subadmins: [#18605](https://github.com/owncloud/core/pull/18605)
 - files web UI is now using Webdav for most file operations (except upload) [16902](https://github.com/owncloud/core/pull/16902)
+- Extended output/details for occ scan:files [#21701](https://github.com/owncloud/core/pull/21701)
 
 ### Security
 ### Incompatible Changes
