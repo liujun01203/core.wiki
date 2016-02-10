@@ -41,6 +41,9 @@ Current ideas for this integration (GNOME & ownCloud people):
 
 [GNOME wiki ideas page](https://wiki.gnome.org/Outreach/SummerOfCode/2016/Ideas)
 
+Other ideas are, of course, also very much welcome:
+* [implement incremental file sync in the desktop client](https://github.com/owncloud/client/issues/179)
+
 ### 2014 (*under openSUSE*)
 * [Volkan Gezer](http://volkangezerr.scienceontheweb.net/?dil=en)
   * Playlist Functionality for ownCloud Music App.
