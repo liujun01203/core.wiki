@@ -43,6 +43,15 @@ Current ideas for this integration (GNOME & ownCloud people):
 
 Other ideas are, of course, also very much welcome:
 * [implement incremental file sync in the desktop client](https://github.com/owncloud/client/issues/179)
+* Analyse and transcode videos so that they can be played in the Gallery app
+* Rewrite the Gallery app's frontend in ES6
+* Analyse multimedia files at upload time and save meta data to the database
+* Make it possible to use different slideshow engines in Files and Gallery. Include Photoswipe as an alternative to the current Bigshot
+* Create a picture editor app which would integrate with Gallery
+* Make it possible to embed ownCloud galleries in another HTML page
+* Show 3D pictures in 3D in Gallery
+* Add a grid view to Files
+
 
 ### 2014 (*under openSUSE*)
 * [Volkan Gezer](http://volkangezerr.scienceontheweb.net/?dil=en)
