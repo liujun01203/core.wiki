@@ -88,10 +88,57 @@ ownCloud is not installed - only a limited number of commands are available
 ownCloud was successfully installed
 ```
 
-What this does - deep down in the guts of doctrine - is, it creates an EasyConnectstring like this:
+What this does - deep down [in the guts of doctrine](https://github.com/owncloud/3rdparty/blob/master/doctrine/dbal/lib/Doctrine/DBAL/Driver/AbstractOracleDriver.php#L114) - is, it creates an EasyConnectstring like this:
 ```
 (DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=192.168.99.100)(PORT=1521))(CONNECT_DATA=(SID=orcl)))
 ```
 
 *Easy* connect string ... well, on to some more oracle specific fun. The tnsnames.ora because we will need it for oracle wallet. Remember that is what we are trying to debug in the first place.
 
+Ultimately [this code](https://github.com/owncloud/3rdparty/blob/master/doctrine/dbal/lib/Doctrine/DBAL/Driver/OCI8/OCI8Connection.php#L61) creates the connection:
+```php
+$this->dbh = $persistent
+      ? @oci_pconnect($username, $password, $db, $charset, $sessionMode)
+      : @oci_connect($username, $password, $db, $charset, $sessionMode);
+```
+With our current code we have the following variables:
+```php
+$charset = "AL32UTF8"
+$db = "(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=192.168.99.100)(PORT=1521))(CONNECT_DATA=(SID=orcl)))"
+$password = "owncloud"
+$persistent = false
+$sessionMode = 0
+$username = "autotest"
+```
+
+Looking at the [AbstractOracleDriver](https://github.com/owncloud/3rdparty/blob/master/doctrine/dbal/lib/Doctrine/DBAL/Driver/AbstractOracleDriver.php#L116) again we see that the other codepath is taken if the database `host` is empty. Let's see how the connection works with a tnsnames.ora.
+
+Basically, the tnsnames.ora containes named easy connection strings. The driver searches in various places. Ultimately, `/etc/tnsnames.ora` should always work. The linebreaks may look weird. A line starting with anything but whitespace starts a new connection string:
+```
+$ cat /opt/tnsnames.ora 
+ORCL =
+  (DESCRIPTION =
+      (ADDRESS = (PROTOCOL = TCP)(HOST = 192.168.99.100)(PORT = 1521))
+          (CONNECT_DATA =
+                      (SERVICE_NAME = ORCL)
+                          )
+            )
+```
+
+If you ignore the whitespace you get the same easy connection string that doctrine generated on the fly. To use it we just set the dbhost to '' in our config.php, eg:
+```php
+  'dbname' => 'orcl',
+  'dbhost' => '',
+  'dbuser' => 'autotest',
+  'dbpassword' => 'owncloud',
+```
+
+This leads to the following variables for the connection:
+```php
+$charset = "AL32UTF8"
+$db = "orcl"
+$password = "owncloud"
+$persistent = false
+$sessionMode = 0
+$username = "autotest"
+```
