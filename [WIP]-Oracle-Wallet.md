@@ -115,8 +115,8 @@ $username = "autotest"
 Looking at the [AbstractOracleDriver](https://github.com/owncloud/3rdparty/blob/master/doctrine/dbal/lib/Doctrine/DBAL/Driver/AbstractOracleDriver.php#L116) again we see that the other codepath is taken if the database `host` is empty. Let's see how the connection works with a tnsnames.ora.
 
 Basically, the tnsnames.ora containes named easy connection strings. The driver searches in various places. Ultimately, `/etc/tnsnames.ora` should always work. The linebreaks may look weird. A line starting with anything but whitespace starts a new connection string:
-```
-$ cat /opt/tnsnames.ora 
+```scm
+# cat /opt/tnsnames.ora 
 ORCL =
   (DESCRIPTION =
       (ADDRESS = (PROTOCOL = TCP)(HOST = 192.168.99.100)(PORT = 1521))
@@ -153,7 +153,7 @@ The OCI8 driver will look op the easy connection string named 'orcl' and use it 
 ```
 and our /etc/tnsnames.ora:
 ```lisp
-$ cat /etc/tnsnames.ora 
+# cat /etc/tnsnames.ora 
 VIA_TNS =
   (DESCRIPTION =
       (ADDRESS = (PROTOCOL = TCP)(HOST = 192.168.99.100)(PORT = 1521))
