@@ -1,6 +1,7 @@
 Connecting to an Oracle Database can be done by using an oracle wallet to prevent having the credentials in the config.php.
 
 It currently requires two patches:
+
 1. https://github.com/owncloud/core/pull/16266 - allow configuring oracle session mode, needed when using oracle wallet 
 2. doctrines [getListTableColumnsSQL](https://github.com/owncloud/3rdparty/blob/master/doctrine/dbal/lib/Doctrine/DBAL/Platforms/OraclePlatform.php#L629) needs to be patched:
 ```diff
