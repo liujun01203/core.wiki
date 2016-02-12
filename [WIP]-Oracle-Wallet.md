@@ -204,4 +204,53 @@ CONTAINER ID        IMAGE                 COMMAND                  CREATED      
 $ docker cp 94423a3819ad:/wallet C:\Users\jfd\
 ```
 
-To get them into the oc server I used the shared VirtualBox foldet. You might need to go another way.
+To get them into the oc server I used the shared VirtualBox foldet. You might need to take different steps.
+
+Once you have the wallet on the server you need to add a few environment variables, otherwise the wallet connection may fail with `ORA-01017: invalid username/password; logon denied`. In my case I had to make sure, not only ORACLE_HOME and TNS_ADMIN were set but also LD_LIBRARY_PATH:
+```
+grep env /etc/php5/fpm/pool.d/www.conf | grep opt
+env[TNS_ADMIN] = /opt/wallet
+env[ORACLE_HOME] = /opt/instantclient_11_2
+env[LD_LIBRARY_PATH] = /opt/instantclient_11_2
+```
+
+Wait, what is that TNS_ADMIN thing there? It basicall tells OCI where to find configuraton files, such as tnsnames.ora and the sqlnet.ora, which we need to change to use oracle wallet. Furthermore, I will use that folder as the new wallet folder. It now looks like this:
+```$ ls -l /opt/wallet/
+total 24
+-rwxrwxr-- 1 www-data www-data 5077 Feb 12 15:14 cwallet.sso*
+-rwxrwxr-- 1 www-data www-data 5000 Feb 12 15:14 ewallet.p12*
+-rwxrwxr-- 1 www-data www-data  162 Feb 12 15:19 sqlnet.ora*
+-rwxrwxr-- 1 www-data www-data  261 Feb 12 15:22 tnsnames.ora*
+```
+
+Currently, I couldn't care less about the permissions. But we should narrow them down later.
+
+So our /opt/wallet now contains the wallet files (cwallet.sso and ewallet.p12) as well as the sqlnet.ora and the tnsnames.ora. You should actually remove the /etc/tnsnames.ora. /etc is the last location the instant client checks and we don't want sideeffects that stem from an old tnsnames.ora lying around.
+
+While the tnsnames.ora only changed its location we also have the new sqlnet.ora:
+```
+$ cat /opt/wallet/sqlnet.ora 
+SQLNET.WALLET_OVERRIDE=TRUE
+WALLET_LOCATION=(SOURCE=(METHOD=FILE)(METHOD_DATA=(DIRECTORY = /opt/wallet)))
+``` 
+
+The first line tells oci to replace host based authentication with oracle wallet based authenticaton. The second line tells it where to find the wallet directory.
+
+Host based authentication? Yes. Going back to actual connection establishing to use oraclo wallet in php you need to use "/" as the username and an empty password (and host). The database name will be used as the connect string. Config.php looks like this:
+```php
+  'dbname' => 'VIA_TNS',
+  'dbhost' => '',
+  'dbuser' => '/',
+  'dbpassword' => '',
+```
+Leading to the following variables when connecting to doctrine:
+```php
+$charset = "AL32UTF8"
+$db = "VIA_TNS"
+$password = ""
+$persistent = false
+$sessionMode = -2147483648
+$username = "/"
+```
+
+If you are here but don't get a connection debug this, set a breakpoint [in the connection class](https://github.com/owncloud/3rdparty/blob/master/doctrine/dbal/lib/Doctrine/DBAL/Driver/OCI8/OCI8Connection.php#L66) and compare the $sessionMode. The above value reflects `OCI_CRED_EXT`, which is what the first patch mentioned above is about.
