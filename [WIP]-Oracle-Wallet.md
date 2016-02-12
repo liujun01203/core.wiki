@@ -162,3 +162,46 @@ VIA_TNS =
                           )
             )
 ```
+
+## Creating the wallet
+After logging into our oracle server / docker we can follow https://docs.oracle.com/middleware/1213/wls/JDBCA/oraclewallet.htm#JDBCA600
+```
+# go to tho bin dir of yor oracle install, eg:
+$ pwd
+/opt/oracle/app/product/11.2.0/dbhome_1/bin
+# create a wallet, will ask for a new password (MUST be alphanumeric and at least 8 char long, eg password1)
+$ ./mkstore -wrl /wallet -create
+Oracle Secret Store Tool : Version 11.2.0.1.0 - Production
+Copyright (c) 2004, 2009, Oracle and/or its affiliates. All rights reserved.
+
+Enter password:
+
+Enter password again:
+
+# add credentials for a connect string. We will use VIA_TNS from above
+$ ./mkstore -wrl /wallet -createCredential VIA_TNS autotest owncloud
+Oracle Secret Store Tool : Version 11.2.0.1.0 - Production
+Copyright (c) 2004, 2009, Oracle and/or its affiliates. All rights reserved.
+
+Enter wallet password:
+
+Create credential oracle.security.client.connect_string1
+
+```
+
+What deas this wallet look like?
+TODO ls
+
+Now we need to copy these files to our onwcloud server.
+
+Getting them out of the docker container works like this:
+```console
+# on the host machine
+$ .\docker.exe ps
+CONTAINER ID        IMAGE                 COMMAND                  CREATED             STATUS              PORTS                              NAMES
+94423a3819ad        oracle11g-installed   "/assets/entrypoint.s"   10 days ago         Up 3 hours          8080/tcp, 0.0.0.0:1521->1521/tcp   oracle11g
+# I just copied the folder to my home dir
+$ docker cp 94423a3819ad:/wallet C:\Users\jfd\
+```
+
+To get them into the oc server I used the shared VirtualBox foldet. You might need to go another way.
