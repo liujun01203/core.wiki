@@ -121,7 +121,7 @@ ORCL =
   (DESCRIPTION =
       (ADDRESS = (PROTOCOL = TCP)(HOST = 192.168.99.100)(PORT = 1521))
           (CONNECT_DATA =
-                      (SERVICE_NAME = ORCL)
+                      (SID = ORCL)
                           )
             )
 ```
@@ -142,4 +142,23 @@ $password = "owncloud"
 $persistent = false
 $sessionMode = 0
 $username = "autotest"
+```
+
+The OCI8 driver will look op the easy connection string named 'orcl' and use it to establish the connection. We can demonstrate that by changing it to something else, eg. `VIA_TNS`. The config.php now contains:
+```php
+  'dbname' => 'VIA_TNS',
+  'dbhost' => '',
+  'dbuser' => 'autotest',
+  'dbpassword' => 'owncloud',
+```
+and our /etc/tnsnames.ora:
+```lisp
+$ cat /etc/tnsnames.ora 
+VIA_TNS =
+  (DESCRIPTION =
+      (ADDRESS = (PROTOCOL = TCP)(HOST = 192.168.99.100)(PORT = 1521))
+          (CONNECT_DATA =
+                      (SID = ORCL)
+                          )
+            )
 ```
