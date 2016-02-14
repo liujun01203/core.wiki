@@ -50,6 +50,7 @@ There are many apps available for the web interface to be installed with only so
   * [Task Sync - To-Do List (Android)](https://play.google.com/store/apps/details?id=de.luhmer.tasksync)
   * [Tasks (Android)](https://play.google.com/store/apps/details?id=org.dmfs.tasks) (works with CalDAV-Sync)
   * [Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
+  * [QOwnNotes (Linux, OS X, Windows)](http://www.qownnotes.org), plain-text file notepad and todo-list manager with markdown support and ownCloud integration, [open source](https://github.com/pbek/QOwnNotes)
 * **[Notes](http://github.com/owncloud/notes)** (WebDAV, [API](https://github.com/owncloud/notes/wiki/API-0.2))
   * Notes are stored in the »Notes« subfolder, so you can simply use the sync apps to access and edit them on mobile and desktop
   * [CloudNotes (OS X)](http://peterandlinda.com/cloudnotes/), [open source](https://github.com/owncloud/notes-OSX-App)
@@ -60,7 +61,7 @@ There are many apps available for the web interface to be installed with only so
   * [Sticky Notes View (GNOME)](https://extensions.gnome.org/extension/568/notes/)
   * [ownNotes (Sailfish OS)](https://openrepos.net/content/khertan/ownnotes), [open source](https://github.com/khertan/ownNotes)
   * App for Windows 8 in development.
-  * [QOwnNotes (Linux, OS X, Windows)](http://www.bekerle.com/QOwnNotes), [QOwnNotes on GitHub](https://github.com/pbek/QOwnNotes)
+  * [QOwnNotes (Linux, OS X, Windows)](http://www.qownnotes.org), plain-text file notepad and todo-list manager with markdown support and ownCloud integration, [open source](https://github.com/pbek/QOwnNotes)
 * **[Maps](http://github.com/owncloud/maps)** (geojson?)
   * sync favorites, history
   * we’re trying to collaborate with GNOME Maps, Marble, OsmAnd – see [Collaboration of open source maps apps](https://github.com/owncloud/maps/issues)
