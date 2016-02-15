@@ -260,40 +260,5 @@ If you are here but don't get a connection debug this, set a breakpoint [in the 
 While using an oracle wallet to connect to an oracle database works during normal operations (after jumping through the above hoops), trying to do a migration fails with the following error:
 
 ```
-$ sudo -u www-data ./occ maintenance:update
-An unhandled exception has been thrown:
-exception 'Doctrine\DBAL\DBALException' with message 'Failed to connect to the database: An exception occured in driver: ORA-12154: TNS:could not resolve the connect identifier specified' in /var/www/owncloud/lib/private/db/connection.php:53
-Stack trace:
-#0 /var/www/owncloud/3rdparty/doctrine/dbal/lib/Doctrine/DBAL/Connection.php(973): OC\DB\Connection->connect()
-#1 /var/www/owncloud/lib/private/db/connection.php(204): Doctrine\DBAL\Connection->executeUpdate('SET TRANSACTION...', Array, Array)
-#2 /var/www/owncloud/3rdparty/doctrine/dbal/lib/Doctrine/DBAL/Connection.php(621): OC\DB\Connection->executeUpdate('SET TRANSACTION...')
-#3 /var/www/owncloud/lib/private/db/connection.php(136): Doctrine\DBAL\Connection->setTransactionIsolation(2)
-#4 /var/www/owncloud/3rdparty/doctrine/dbal/lib/Doctrine/DBAL/DriverManager.php(172): OC\DB\Connection->__construct(Array, Object(Doctrine\DBAL\Driver\OCI8\Driver), Object(Doctrine\DBAL\Configuration), Object(Doctrine\Common\EventManager))
-#5 /var/www/owncloud/lib/private/db/connectionfactory.php(124): Doctrine\DBAL\DriverManager::getConnection(Array, Object(Doctrine\DBAL\Configuration), Object(Doctrine\Common\EventManager))
-#6 /var/www/owncloud/lib/private/server.php(369): OC\DB\ConnectionFactory->getConnection('oci', Array)
-#7 /var/www/owncloud/3rdparty/pimple/pimple/src/Pimple/Container.php(113): OC\Server->OC\{closure}(Object(OC\Server))
-#8 /var/www/owncloud/lib/private/appframework/utility/simplecontainer.php(102): Pimple\Container->offsetGet('DatabaseConnect...')
-#9 /var/www/owncloud/lib/private/servercontainer.php(87): OC\AppFramework\Utility\SimpleContainer->query('DatabaseConnect...')
-#10 /var/www/owncloud/lib/private/server.php(887): OC\ServerContainer->query('DatabaseConnect...')
-#11 /var/www/owncloud/lib/private/server.php(265): OC\Server->getDatabaseConnection()
-#12 /var/www/owncloud/3rdparty/pimple/pimple/src/Pimple/Container.php(113): OC\Server->OC\{closure}(Object(OC\Server))
-#13 /var/www/owncloud/lib/private/appframework/utility/simplecontainer.php(102): Pimple\Container->offsetGet('AppConfig')
-#14 /var/www/owncloud/lib/private/servercontainer.php(87): OC\AppFramework\Utility\SimpleContainer->query('AppConfig')
-#15 /var/www/owncloud/lib/private/server.php(826): OC\ServerContainer->query('AppConfig')
-#16 /var/www/owncloud/lib/private/server.php(414): OC\Server->getAppConfig()
-#17 /var/www/owncloud/3rdparty/pimple/pimple/src/Pimple/Container.php(113): OC\Server->OC\{closure}(Object(OC\Server))
-#18 /var/www/owncloud/lib/private/appframework/utility/simplecontainer.php(102): Pimple\Container->offsetGet('AppManager')
-#19 /var/www/owncloud/lib/private/servercontainer.php(87): OC\AppFramework\Utility\SimpleContainer->query('AppManager')
-#20 /var/www/owncloud/lib/private/server.php(1064): OC\ServerContainer->query('AppManager')
-#21 /var/www/owncloud/lib/private/app.php(248): OC\Server->getAppManager()
-#22 /var/www/owncloud/lib/private/app.php(104): OC_App::getEnabledApps()
-#23 /var/www/owncloud/lib/base.php(571): OC_App::loadApps(Array)
-#24 /var/www/owncloud/lib/base.php(1086): OC::init()
-#25 /var/www/owncloud/console.php(43): require_once('/var/www/ownclo...')
-#26 /var/www/owncloud/occ(11): require_once('/var/www/ownclo...')
-#27 {main}
-```
-
-```
 Doctrine\DBAL\Exception\DriverException: An exception occurred while executing 'ALTER TABLE "oc_appconfig" ADD ("appid" VARCHAR2(32) DEFAULT '' NOT NULL, "configkey" VARCHAR2(64) DEFAULT '' NOT NULL, "configvalue" CLOB DEFAULT NULL NULL)': ORA-01430: column being added already exists in table
 ```
