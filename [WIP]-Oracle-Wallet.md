@@ -215,7 +215,8 @@ env[LD_LIBRARY_PATH] = /opt/instantclient_11_2
 ```
 
 Wait, what is that TNS_ADMIN thing there? It basicall tells OCI where to find configuraton files, such as tnsnames.ora and the sqlnet.ora, which we need to change to use oracle wallet. Furthermore, I will use that folder as the new wallet folder. It now looks like this:
-```$ ls -l /opt/wallet/
+```
+$ ls -l /opt/wallet/
 total 24
 -rwxrwxr-- 1 www-data www-data 5077 Feb 12 15:14 cwallet.sso*
 -rwxrwxr-- 1 www-data www-data 5000 Feb 12 15:14 ewallet.p12*
