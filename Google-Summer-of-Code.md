@@ -13,7 +13,21 @@ However, students are encouraged to come up with their own project ideas and dis
 * Jos Poortvliet ([@jospoortvliet](https://github.com/jospoortvliet))
 * Raghu Nayyar ([@raghunayyar](https://github.com/raghunayyar))
 
-### 2016 GNOME & ownCloud (current)
+### 2016  (current)
+We will attempt to join GSOC 2016 as ownCloud again.
+
+Some ideas which have mentors:
+* [implement incremental file sync in the desktop client](https://github.com/owncloud/client/issues/179)
+* Analyse and transcode videos so that they can be played in the Gallery app
+* Rewrite the Gallery app's frontend in ES6
+* Analyse multimedia files at upload time and save meta data to the database
+* Make it possible to use different slideshow engines in Files and Gallery. Include Photoswipe as an alternative to the current Bigshot
+* Create a picture editor app which would integrate with Gallery
+* Make it possible to embed ownCloud galleries in another HTML page
+* Show 3D pictures in 3D in Gallery
+* Add a grid view to Files
+
+#### GNOME & ownCloud
 
 We talked to Lasse ([@sils1297](https://github.com/sils1297)) from GNOME about cooperate and try to propose projects that integrate GNOME and ownCloud.
 
@@ -40,18 +54,6 @@ Current ideas for this integration (GNOME & ownCloud people):
 * Use ownCloud key-value storage to store various settings from the GNOME desktop (GOA, desktop settings,...) [@schiesbn](https://github.com/schiesbn)
 
 [GNOME wiki ideas page](https://wiki.gnome.org/Outreach/SummerOfCode/2016/Ideas)
-
-Other ideas are, of course, also very much welcome:
-* [implement incremental file sync in the desktop client](https://github.com/owncloud/client/issues/179)
-* Analyse and transcode videos so that they can be played in the Gallery app
-* Rewrite the Gallery app's frontend in ES6
-* Analyse multimedia files at upload time and save meta data to the database
-* Make it possible to use different slideshow engines in Files and Gallery. Include Photoswipe as an alternative to the current Bigshot
-* Create a picture editor app which would integrate with Gallery
-* Make it possible to embed ownCloud galleries in another HTML page
-* Show 3D pictures in 3D in Gallery
-* Add a grid view to Files
-
 
 ### 2014 (*under openSUSE*)
 * [Volkan Gezer](http://volkangezerr.scienceontheweb.net/?dil=en)
