@@ -1,7 +1,7 @@
 ## Examples
 
-[ownCloud Mail](github.com/owncloud/mail/readme.md)
-[ownCloud Core](github.com/owncloud/core/readme.md)
+* [ownCloud Mail](github.com/owncloud/mail/readme.md)
+* [ownCloud Core](github.com/owncloud/core/readme.md)
 
 ## Template
 
@@ -62,5 +62,4 @@ karlitschek
 Xenopathic 
 jas4711 
 aspdye
-
 
