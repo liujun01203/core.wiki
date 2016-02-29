@@ -28,10 +28,10 @@ Some ideas which have mentors:
 |Make it possible to embed ownCloud galleries in another HTML page|  |  |  |
 |Show 3D pictures in 3D in Gallery|  |  |  |
 |Add grid view to files|  |  |  |
-|Security: Get globally rid of inline CSS allowance in Content-Security-Policy (CSP) and harden the policy more (e.g. also `unsafe-eval`). (https://github.com/owncloud/core/issues/13458)|  |  |  |
-|Security / Integration: Add support for CORS on useful endpoints (https://github.com/owncloud/core/issues/10415)|  |  |  |
-| Security: Add support for HSTS and Public Key Pinning to Desktop client (https://github.com/owncloud/client/issues/2156)|  |  |  |
-|ownCloud Demo upgrade to one instance per user dynamically spun up in containers| |  |  |
+|Inline CSS and CSP|ownCloud is using a very strict Content-Security-Policy to prevent XSS vulnerabilities. To make ownCloud even more secure we would need to forbid the execution of inline CSS. This would include adjusting the CSP policy, porting existing code etc.|PHP / Javascript / CSS|[@LukasReschke](https://github.com/LukasReschke)|
+|Add support for CORS on useful endpoints|To make it possible for external web services to integrate with us in adding CORS on useful endpoints is required.|PHP / Javascript|[@LukasReschke](https://github.com/LukasReschke)|
+|Add support for HSTS and Public Key Pinning to Desktop client|HSTS and Public Key Pinning harden the existing TLS layer. Our desktop client (and mobile clients) are however not supporting it.|C++|[@LukasReschke](https://github.com/LukasReschke)|
+|ownCloud Demo upgrade to one instance per user dynamically spun up in containers|The demo of ownCloud should be containerized in a way that each user gets their own installation to try out ownCloud.||[@LukasReschke](https://github.com/LukasReschke)|
 
 #### GNOME & ownCloud
 
