@@ -26,6 +26,9 @@ Some ideas which have mentors:
 * Make it possible to embed ownCloud galleries in another HTML page
 * Show 3D pictures in 3D in Gallery
 * Add a grid view to Files
+* Security: Get globally rid of inline CSS allowance in Content-Security-Policy (CSP) and harden the policy more (e.g. also `unsafe-eval`). (https://github.com/owncloud/core/issues/13458)
+* Security / Integration: Add support for CORS on useful endpoints (https://github.com/owncloud/core/issues/10415)
+* Security: Add support for HSTS and Public Key Pinning to Desktop client (https://github.com/owncloud/client/issues/2156)
 
 #### GNOME & ownCloud
 
