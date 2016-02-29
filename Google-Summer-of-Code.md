@@ -17,18 +17,21 @@ However, students are encouraged to come up with their own project ideas and dis
 We will attempt to join GSOC 2016 as ownCloud again.
 
 Some ideas which have mentors:
-* [implement incremental file sync in the desktop client](https://github.com/owncloud/client/issues/179)
-* Analyse and transcode videos so that they can be played in the Gallery app
-* Rewrite the Gallery app's frontend in ES6
-* Analyse multimedia files at upload time and save meta data to the database
-* Make it possible to use different slideshow engines in Files and Gallery. Include Photoswipe as an alternative to the current Bigshot
-* Create a picture editor app which would integrate with Gallery
-* Make it possible to embed ownCloud galleries in another HTML page
-* Show 3D pictures in 3D in Gallery
-* Add a grid view to Files
-* Security: Get globally rid of inline CSS allowance in Content-Security-Policy (CSP) and harden the policy more (e.g. also `unsafe-eval`). (https://github.com/owncloud/core/issues/13458)
-* Security / Integration: Add support for CORS on useful endpoints (https://github.com/owncloud/core/issues/10415)
-* Security: Add support for HSTS and Public Key Pinning to Desktop client (https://github.com/owncloud/client/issues/2156)
+
+| Title | Description | Required knowledge | Potential mentors |
+|-------|-------------|--------------------|-------------------|
+|[implement incremental file sync in the desktop client](https://github.com/owncloud/client/issues/179)|  |  |  |
+|Rewrite the Gallery app's frontend in ES6|  |  |  |
+|Analyse multimedia files at upload time and save meta data to the database|  |  |  |
+|Make it possible to use different slideshow engines in Files and Gallery. Include Photoswipe as an alternative to the current Bigshot|  |  |  |
+|Create a picture editor app which would integrate with Gallery|  |  |  |
+|Make it possible to embed ownCloud galleries in another HTML page|  |  |  |
+|Show 3D pictures in 3D in Gallery|  |  |  |
+|Add grid view to files|  |  |  |
+|Security: Get globally rid of inline CSS allowance in Content-Security-Policy (CSP) and harden the policy more (e.g. also `unsafe-eval`). (https://github.com/owncloud/core/issues/13458)|  |  |  |
+|Security / Integration: Add support for CORS on useful endpoints (https://github.com/owncloud/core/issues/10415)|  |  |  |
+| Security: Add support for HSTS and Public Key Pinning to Desktop client (https://github.com/owncloud/client/issues/2156)|  |  |  |
+|ownCloud Demo upgrade to one instance per user dynamically spun up in containers| |  |  |
 
 #### GNOME & ownCloud
 
