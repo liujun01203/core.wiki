@@ -1,4 +1,4 @@
-Check the [offical GSoC](https://www.google-melange.com/gsoc/homepage/google/gsoc2015) page for general information such as schedule and requirement to participate in the program.
+Check the [offical GSoC](https://summerofcode.withgoogle.com/) page for general information such as schedule and requirement to participate in the program.
 
 ## Project Ideas
 Here is a list of projects we suggest (GSoC projects are restricted to coding): 
