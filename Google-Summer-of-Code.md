@@ -4,7 +4,7 @@ Check the [offical GSoC](https://summerofcode.withgoogle.com/) page for general 
 Here is a list of projects we suggest (GSoC projects are restricted to coding): 
 [**Project ideas**](Project-ideas#wiki-coding)
 
-However, students are encouraged to come up with their own project ideas and discuss them with potential mentors.
+However, students are encouraged to come up with their own project ideas and discuss them with potential mentors. Please join us in IRC or on our mailing list to discuss ideas.
 
 ## ownCloud coordinators
 * Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
@@ -14,9 +14,7 @@ However, students are encouraged to come up with their own project ideas and dis
 * Raghu Nayyar ([@raghunayyar](https://github.com/raghunayyar))
 
 ### 2016  (current)
-We will attempt to join GSOC 2016 as ownCloud again.
-
-Some ideas which have mentors:
+ownCloud has been accepted as project in GSOC 2016, some ideas which have mentors are:
 
 | Title | Description | Required knowledge | Potential mentors |
 |-------|-------------|--------------------|-------------------|
