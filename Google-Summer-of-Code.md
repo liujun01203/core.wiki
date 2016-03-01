@@ -19,7 +19,7 @@ ownCloud has been accepted as project in GSOC 2016, some ideas which have mentor
 | Title | Description | Required knowledge | Potential mentors |
 |-------|-------------|--------------------|-------------------|
 |[implement incremental file sync in the desktop client](https://github.com/owncloud/client/issues/179)|  |  |  |
-|Rewrite the Gallery app's frontend in ES6|  |  |  |
+|Rewrite the Gallery app's frontend in ES6| The application's Javascript could do with a rewrite using proper Object Oriented technique and using ES6 and a polyfill is the best way to succeed. See https://github.com/owncloud/gallery/issues/173 for details | OOP, Javascript, ES6 | @oparoz |
 |Analyse multimedia files at upload time and save meta data to the database|  |  |  |
 |Make it possible to use different slideshow engines in Files and Gallery. Include Photoswipe as an alternative to the current Bigshot|  |  |  |
 |Create a picture editor app which would integrate with Gallery|  |  |  |
