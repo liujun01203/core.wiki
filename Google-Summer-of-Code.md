@@ -26,6 +26,7 @@ ownCloud has been accepted as project in GSOC 2016, some ideas which have mentor
 |Make it possible to embed ownCloud galleries in another HTML page|  |  |  |
 |Show 3D pictures in 3D in Gallery|  |  |  |
 |Add grid view to files|  |  |  |
+|Write Swagger API clients|ownCloud uses some different APIs such as OCS for sharing, WebDAV for file access, etc. This task consist of using Swagger to write an API definition that can be used to generate clients for the supported programming languages.|–|[@LukasReschke](https://github.com/LukasReschke)|
 |Inline CSS and CSP|ownCloud is using a very strict Content-Security-Policy to prevent XSS vulnerabilities. To make ownCloud even more secure we would need to forbid the execution of inline CSS. This would include adjusting the CSP policy, porting existing code etc.|PHP / Javascript / CSS|[@LukasReschke](https://github.com/LukasReschke)|
 |Add support for CORS on useful endpoints|To make it possible for external web services to integrate with us in adding CORS on useful endpoints is required. Securely implementing this also involves sorting out and implementing a secure authentication mechanism so that not the regular user credentials are given to third-parties as well as ways to manage the credentials.|PHP / Javascript|[@LukasReschke](https://github.com/LukasReschke)|
 |Add support for HSTS and Public Key Pinning to Desktop client|HSTS and Public Key Pinning harden the existing TLS layer. Our desktop client (and mobile clients) are however not supporting it.|C++|[@LukasReschke](https://github.com/LukasReschke)|
