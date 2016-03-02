@@ -12,8 +12,8 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Make undo delete work again](#make-undo-deletion-work-again)
 * [Add ActiveSync support](#Add-ActiveSync-functionality)
 * [Add support for Instantbird's and Thunderbird's file sharing feature](#thunderbird-and-instantbird-file-sharing-feature)
-* [Multi Account feature for the Desktop Client](https://github.com/owncloud/core/wiki/Project-ideas#multi-account-feature-for-the-desktop-client)
 
+* ~~[Multi Account feature for the Desktop Client](https://github.com/owncloud/core/wiki/Project-ideas#multi-account-feature-for-the-desktop-client)~~ 
 * ~~[Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)~~ **(accepted as OPW 2014 project)**
 * ~~[Music app: playlist functionality](#wiki-music-app-playlist-functionality)~~ **(accepted as GSoC 2014 project)**
 * ~~[Camera Backup Mobile App](#wiki-camera-backup-mobile-app)~~ **(accepted as OPW 2014 project)**
@@ -168,6 +168,8 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 
 * **Mentors**: ??
 
+# Old Projects
+
 # Multi Account feature for the Desktop Client
 * **Brief description**: Support of more than one ownCloud server connections for the Desktop Client to sync e.g. a private and a company account at one time. 
 Today, only one connection is possible; there are already several workarounds but no regular solution so far, even if it is an often requested and very useful feature. In addition to that, this feature would align the Desktop Client to the Mobile Clients that support multiple connections for a long time already. 
@@ -180,8 +182,6 @@ More: https://github.com/owncloud/client/issues/43
 * **Skill level:** TBD
 
 * **Mentors**: TBD
-
-# Old Projects
 
 ## Read later app (similar to [Pocket](http://getpocket.com)/[Instapaper](http://instapaper.com))
 
