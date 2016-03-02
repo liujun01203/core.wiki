@@ -1,9 +1,7 @@
 Check the [offical GSoC](https://summerofcode.withgoogle.com/) page for general information such as schedule and requirement to participate in the program.
 
 ## Tips
-In general, we will pick students who have a proven track record. That means - if you've successfully managed to do a junior job, bugfix or other minor change to ownCloud and have gone through the process of integrating this at least once, we will know you've got a development setup and are capable of working with our process.
-
-You can find junior jobs labeled in the repositories such as for example in "[core]( https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3A%22junior+job%22)".
+We will prefer students who have shown to have the skills needed to contribute to ownCloud. That means - if you've successfully managed to do a junior job, bugfix or other minor change to ownCloud and have gone through the process of integrating this at least once, we will know you've got a development setup and are capable of working with our process. We thus suggest to get started at https://owncloud.org/contribute/
 
 ## Project Ideas
 Here is a list of projects we suggest (GSoC projects are restricted to coding): 
