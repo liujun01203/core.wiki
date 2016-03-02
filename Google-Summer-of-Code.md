@@ -2,9 +2,10 @@ Check the [offical GSoC](https://summerofcode.withgoogle.com/) page for general 
 
 ## Project Ideas
 Here is a list of projects we suggest (GSoC projects are restricted to coding): 
-[**Project ideas from last year**](Project-ideas#wiki-coding) / [**Project ideas from current year**](https://github.com/owncloud/core/wiki/Google-Summer-of-Code#2016--current).
 
-However, students are encouraged to come up with their own project ideas and discuss them with potential mentors. Please join us in IRC or on our mailing list to discuss ideas.
+[**Ideas list for 2016**](https://github.com/owncloud/core/wiki/Google-Summer-of-Code#2016--current) (or you can pick a project from the list of [**ideas from previous years**](Project-ideas#wiki-coding))
+
+However, students are encouraged to come up with their own project ideas and discuss them with potential mentors. Please join us on IRC or on our [mailing list](https://mailman.owncloud.org/mailman/listinfo/devel) to discuss ideas.
 
 ## ownCloud coordinators
 * Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
