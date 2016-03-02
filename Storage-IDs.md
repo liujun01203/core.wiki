@@ -20,8 +20,6 @@ There was a bug in previous version of ownCloud 6 and 7 that lead to a `local::`
 
 Remote shared folders are represented as a `shared::` storage since ownCloud 7. Theses are named like this: `shared::md5(TOKEN@REMOTE)` from the table `oc_share_external`.
 
-There are also local shares stored as `shared::` entries.
-
 ### Random number/string
 
 If one of the above storages would result in an ID that is longer than 64 characters the MD5 sum is computed and stored instead. The storage ID `local::/a/very/long/path/to/the/ownclouds/data/directory/to/show/md5/sum/creation/someRandomUserName/` would result in the MD5 sum `d12cbffed869a22c311cb51317ee8a60` which is then stored instead in the database.
