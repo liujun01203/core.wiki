@@ -13,6 +13,8 @@ Note: you are welcome to email the mentors of the projects for more information,
 * [Add ActiveSync support](#Add-ActiveSync-functionality)
 * [Add support for Instantbird's and Thunderbird's file sharing feature](#thunderbird-and-instantbird-file-sharing-feature)
 
+### Completed
+
 * ~~[Multi Account feature for the Desktop Client](https://github.com/owncloud/core/wiki/Project-ideas#multi-account-feature-for-the-desktop-client)~~ 
 * ~~[Read later app](#wiki-read-later-app-similar-to-pocketinstapaper)~~ **(accepted as OPW 2014 project)**
 * ~~[Music app: playlist functionality](#wiki-music-app-playlist-functionality)~~ **(accepted as GSoC 2014 project)**
