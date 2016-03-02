@@ -1,11 +1,16 @@
 Check the [offical GSoC](https://summerofcode.withgoogle.com/) page for general information such as schedule and requirement to participate in the program.
 
+## How to improve your changes
+In general, we will pick students who have a proven track record. That means - if you've successfully managed to do a junior job, bugfix or other minor change to ownCloud and have gone through the process of integrating this at least once, we will know you've got a development setup and are capable of working with our process.
+
+You can find junior jobs labeled in the repositories such as for example here at https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3A%22junior+job%22
+
 ## Project Ideas
 Here is a list of projects we suggest (GSoC projects are restricted to coding): 
 
 [**Ideas list for 2016**](https://github.com/owncloud/core/wiki/Google-Summer-of-Code#2016--current) (or you can pick a project from the list of [**ideas from previous years**](Project-ideas#wiki-coding))
 
-However, students are encouraged to come up with their own project ideas and discuss them with potential mentors. Please join us on IRC or on our [mailing list](https://mailman.owncloud.org/mailman/listinfo/devel) to discuss ideas.
+**__However, students are encouraged to come up with their own project ideas and discuss them with potential mentors. Please join us on IRC or on our [mailing list](https://mailman.owncloud.org/mailman/listinfo/devel) to discuss ideas.__**
 
 ## ownCloud coordinators
 * Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
@@ -28,8 +33,6 @@ ownCloud has been accepted as project in GSOC 2016, some ideas which have mentor
 |Show 3D pictures in 3D in Gallery| 3D pictures are currently being shown in 2D, but it's possible to display them in anaglyph 3D and users would be able to easily switch mode. See [gallery#104](https://github.com/owncloud/gallery/issues/104) for details | Javascript, (PHP), CSS | [Olivier Paroz (@oparoz)](https://github.com/oparoz) |
 |Add grid view to files| Every file manager has a grid view which shows files using thumbnails. It's great for folders containing multimedia files. The rest of the UI (detailed view, navigation) doesn't change. The same actions are available. See [core#17357](https://github.com/owncloud/gallery/issues/17357) for details | Javascript, CSS, (PHP) | ??? |
 |Write Swagger API clients|ownCloud uses some different APIs such as OCS for sharing, WebDAV for file access, etc. This task consist of using Swagger to write an API definition that can be used to generate clients for the supported programming languages.|–|[@LukasReschke](https://github.com/LukasReschke)|
-|Inline CSS and CSP|ownCloud is using a very strict Content-Security-Policy to prevent XSS vulnerabilities. To make ownCloud even more secure we would need to forbid the execution of inline CSS. This would include adjusting the CSP policy, porting existing code etc.|PHP / Javascript / CSS|[@LukasReschke](https://github.com/LukasReschke)|
-|Add support for CORS on useful endpoints|To make it possible for external web services to integrate with us in adding CORS on useful endpoints is required. Securely implementing this also involves sorting out and implementing a secure authentication mechanism so that not the regular user credentials are given to third-parties as well as ways to manage the credentials.|PHP / Javascript|[@LukasReschke](https://github.com/LukasReschke)|
 |Add support for HSTS and Public Key Pinning to Desktop client|HSTS and Public Key Pinning harden the existing TLS layer. Our desktop client (and mobile clients) are however not supporting it.|C++|[@LukasReschke](https://github.com/LukasReschke)|
 |ownCloud Demo upgrade to one instance per user dynamically spun up in containers|The demo of ownCloud should be containerized in a way that each user gets their own installation to try out ownCloud.||[@LukasReschke](https://github.com/LukasReschke)|
 
