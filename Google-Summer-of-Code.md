@@ -12,7 +12,6 @@ Here is a list of projects we suggest (GSoC projects are restricted to coding):
 
 ## ownCloud coordinators
 * Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
-* Alessandro Cosentino ([@cosenal](https://github.com/cosenal))
 * Thomas Müller ([@DeepDiver](https://github.com/DeepDiver1975))
 * Jos Poortvliet ([@jospoortvliet](https://github.com/jospoortvliet))
 * Raghu Nayyar ([@raghunayyar](https://github.com/raghunayyar))
