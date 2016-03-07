@@ -31,7 +31,7 @@ ownCloud has been accepted as project in GSOC 2016, some ideas which have mentor
 |Add support for HSTS and Public Key Pinning to Desktop client|HSTS and Public Key Pinning harden the existing TLS layer. Our desktop client (and mobile clients) are however not supporting it.| C++ |  |[@LukasReschke](https://github.com/LukasReschke)|
 |ownCloud Demo upgrade to one instance per user dynamically spun up in containers|The demo of ownCloud should be containerized in a way that each user gets their own installation to try out ownCloud.|  |  |[@LukasReschke](https://github.com/LukasReschke)|
 
-**Appframework is the tool on which ownCloud apps are built. It's not necessary to have used it before to take part in the project, but you will have to learn how it works.*
+**Appframework is the tool on which ownCloud apps are built. It's not necessary to have used it before, but you will have to learn how it works, preferably by building a simple app before the GSoC starts.*
 
 The difficulty level rises as the project requires more technologies to master, because it makes it more complex, not necessarily because it's harder to write code.
 
