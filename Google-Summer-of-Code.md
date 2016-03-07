@@ -11,10 +11,11 @@ Here is a list of projects we suggest (GSoC projects are restricted to coding):
 **__However, students are encouraged to come up with their own project ideas and discuss them with potential mentors. Please join us on IRC or on our [mailing list](https://mailman.owncloud.org/mailman/listinfo/devel) to discuss ideas.__**
 
 ## ownCloud coordinators
-* Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
-* Thomas Müller ([@DeepDiver](https://github.com/DeepDiver1975))
 * Jos Poortvliet ([@jospoortvliet](https://github.com/jospoortvliet))
+* Lukas Reschke ([@LukasReschke](https://github.com/LukasReschke))
+* Thomas Müller ([@DeepDiver1975](https://github.com/DeepDiver1975))
 * Raghu Nayyar ([@raghunayyar](https://github.com/raghunayyar))
+* Jan-Christoph Borchardt ([@jancborchardt](https://github.com/jancborchardt/))
 
 ### 2016  (current)
 ownCloud has been accepted as project in GSOC 2016, some ideas which have mentors are:
