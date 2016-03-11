@@ -147,14 +147,14 @@ To get an idea of what this would look like, check out the JavaScript libraries 
 * **Mentors**: TBD
 
 # Add ActiveSync functionality
-* **Brief description**: It would be great if ownCloud Calendar and Contacts could sync over ActiveSync. This funtionality could be either in one or both of the apps, or in core. More: https://github.com/owncloud/core/issues/3410
+* **Brief description**: Syncing calendar, tasks and contacts is not efficient via DAV, so it would be great if an app could be built which implements an ActiveSync endpoint and collects information from calendar, tasks, contacts and even email. See [horde.org](horde.org) for an example implementation
 
 * **Expected results**: 
   * TBD
 
-* **Knowledge Prerequisite**: TBD
+* **Knowledge Prerequisite**: DB, PHP, REST, composer
 
-* **Skill level:** TBD
+* **Skill level:** Advanced
 
 * **Mentors**: TBD
 
