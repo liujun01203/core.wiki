@@ -2,6 +2,8 @@
 
 * [ownCloud Mail](github.com/owncloud/mail/readme.md)
 * [ownCloud Core](github.com/owncloud/core/readme.md)
+* [ownCloud Calendar](github.com/owncloud/calendar/readme.md)
+* [ownCloud Contacts](github.com/owncloud/contacts/readme.md)
 
 ## Template
 
