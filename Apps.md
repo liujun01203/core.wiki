@@ -18,8 +18,8 @@ There are many apps available for the web interface to be installed with only so
 * **[Documents](https://github.com/owncloud/documents)** (WebDAV)
   * can be accessed through the Files clients as well
   * we’re working on deeper integration with GNOME Documents to allow collaborative editing from the desktop, see [the related issue](https://github.com/owncloud/documents/issues/318)
-* **[Gallery](https://github.com/owncloud/gallery)** (replaces [Pictures](https://github.com/owncloud/gallery-old)) (WebDAV)
-  * can be accessed through the Files clients as well
+* **[Gallery](https://github.com/owncloud/gallery)** (replaces [Pictures](https://github.com/owncloud/gallery-old)) ([API](https://github.com/owncloud/gallery/wiki/RESTful-API))
+  * offers a slideshow which can be accessed through the Files app as well
 * **[Music](http://github.com/owncloud/music)** (WebDAV, Shiva, Ampache)
   * can be accessed through the Files clients as well, or using Ampache apps
   * [oMP - ownCloud MusicPlayer (desktop)](http://www.pcdimmer.de/downloads/oMP.zip) is a Windows-application to play encrypted music-content over the ampache-connection of the music-app (Screenshot: http://www.pcdimmer.de/downloads/oMP.png)
