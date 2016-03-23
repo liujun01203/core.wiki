@@ -36,7 +36,7 @@ ownCloud has been accepted as project in GSOC 2016, some ideas which have mentor
 | Calendar/Contact/Mail integration | add invitations and contacts if received in mail; use mail to send out invitations & contacts; create appointments from mail with ppl in CC, autodetect subject and date/time etc |  | :five: | [@georgehrke](https://github.com/georgehrke) and [@Henni](https://github.com/Henni) |
 | import in Contacts app | supporting importing contacts in a variety of formats [246](https://github.com/owncloud/contacts/issues/246) |  | :six: | [@Henni](https://github.com/Henni) |
 | Integrate Tasks with Notifications and Activity| integrate with Activity and Notifications [288](https://github.com/owncloud/tasks/issues/288) |  | :five: | [@raimund-schluessler](https://github.com/raimund-schluessler) |
-| Public Calendar | Allow public calendar, with settings like show details or only busy [411](https://github.com/owncloud/tasks/issues/411)  and [22735](https://github.com/owncloud/core/issues/22735)|  | :seven: | [@georgehrke](https://github.com/georgehrke) |
+| Create a public calendar | Allow public calendar, with settings like show details or only busy [411](https://github.com/owncloud/tasks/issues/411)  and [22735](https://github.com/owncloud/core/issues/22735)|  | :seven: | [@georgehrke](https://github.com/georgehrke) |
 | Improve Spreed integration | Improve the integration with notifications and Activity and more |  | :eight: | [@longsleep](https://github.com/longsleep) |
 **Appframework is the tool on which ownCloud apps are built. It's not necessary to have used it before, but you will have to learn how it works, preferably by building a simple app before the GSoC starts.*
 
