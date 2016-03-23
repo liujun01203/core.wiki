@@ -36,6 +36,8 @@ ownCloud has been accepted as project in GSOC 2016, some ideas which have mentor
 | Calendar/Contact/Mail integration | add invitations and contacts if received in mail; use mail to send out invitations & contacts; create appointments from mail with ppl in CC, autodetect subject and date/time etc |  | :five: | [@TODO](https://github.com/TODO) and [@TODO](https://github.com/TODO) |
 | import in Contacts app | supporting importing contacts in a variety of formats [246](https://github.com/owncloud/contacts/issues/246) |  | :five: | [@TODO](https://github.com/TODO) |
 | Integrate Tasks with Calendar and Activity| integrate with Activity and Notifications [288](https://github.com/owncloud/tasks/issues/288) |  | :five: | [@TODO](https://github.com/TODO) |
+| Public Calendar | Allow public calendar, with settings like show details or only busy [411](https://github.com/owncloud/tasks/issues/411)  and [22735](https://github.com/owncloud/core/issues/22735)|  | :five: | [@TODO](https://github.com/TODO) |
+| Improve Spreed integration | Improve the integration like with the Collabora app |  | :five: | [@Spreed-team](https://github.com/TODO) |
 **Appframework is the tool on which ownCloud apps are built. It's not necessary to have used it before, but you will have to learn how it works, preferably by building a simple app before the GSoC starts.*
 
 The difficulty level rises as the project requires more technologies to master, because it makes it more complex, not necessarily because it's harder to write code.
