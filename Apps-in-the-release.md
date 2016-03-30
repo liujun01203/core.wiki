@@ -1,4 +1,31 @@
-# Currently in ownCloud 8.2.2
+# Currently in ownCloud 9.0.0
+
+* activity
+* comments
+* dav
+* encryption
+* external
+* federatedfilesharing
+* federation
+* files
+* files_external
+* files_pdfviewer
+* files_sharing
+* files_texteditor
+* files_trashbin
+* files_versions
+* files_videoplayer
+* firstrunwizard
+* gallery
+* notifications
+* provisioning_api
+* systemtags
+* templateeditor
+* updatenotification
+* user_external
+* user_ldap
+
+# Currently in ownCloud 8.2.3
 
 * activity
 * encryption
