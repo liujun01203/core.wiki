@@ -68,6 +68,7 @@ There are many apps available for the web interface to be installed with only so
 * **[News](http://github.com/owncloud/news)** ([API](https://github.com/owncloud/news/wiki/API-1.2))
   * [RSS Guard (Windows, Linux, OS/2, Mac OS)](https://bitbucket.org/skunkos/rssguard), [open source](https://bitbucket.org/skunkos/rssguard/src)
   * [ownCloud News Reader (Android)](https://play.google.com/store/apps/details?id=de.luhmer.owncloudnewsreader), [open source](https://github.com/owncloud/news-android-app)
+  * [OCReader (Android)](https://f-droid.org/repository/browse/?fdid=email.schaal.ocreader), [open source](https://github.com/schaal/ocreader)
   * [CloudNews (iOS)](https://itunes.apple.com/app/cloudnews-owncloud-news-reader/id683859706), [open source](https://github.com/owncloud/news-ios-app)
   * [News Checker (Chrome extension)](https://chrome.google.com/webstore/detail/owncloud-news-checker/hnmagnmdnfdhabdlicankfbfhcdgbfhe)
   * [own News (BlackBerry)](http://appworld.blackberry.com/webstore/content/32767887/)
