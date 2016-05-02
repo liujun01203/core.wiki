@@ -38,6 +38,9 @@ Repository: https://github.com/owncloud/core
 | Search backend |  [@VicDeo] | [app:search](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Asearch) |
 | Provisioning API |  [@rullzer], [@tomneedham] | [app:provisioning-api](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Aapp%3Aprovisioning-api) | [provisioning_api]
 | Convert DB script |  **needs maintainer** |  |
+| Caldav endpoint |  [@DeepDiver1975] | [comp:caldav](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acaldav) |
+| Carddav endpoint |  [@DeepDiver1975] | [comp:carddav](https://github.com/owncloud/core/issues?q=is%3Aopen+is%3Aissue+label%3Acomp%3Acarddav) |
+
 
 ### Files
 | Component | Contact person | Github label | Link |
