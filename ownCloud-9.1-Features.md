@@ -6,8 +6,9 @@ A partial list:
 * Internal 2 Factor - After creating a more modular authentication mechanism, this will allow an admin to use email to provide a second factor for ownCloud logins. Note: this has mobile and desktop implications for it to be completed. #1211
 * Federated Sharing Meta Data - Share meta data (e.g. comments, tags) and file sharing permissions along with the file when sharing using federated cloud sharing. #1207 Flat federation reshares only in 9.1
 * Externally renaming a file/folder in a files_external storage breaks the contained shares [owncloud/core/#11533](https://github.com/owncloud/core/issues/11533)
-* Updated Background Jobs - enable background jobs in parallel, required for workflow and search [owncloud/core#23544](https://github.com/owncloud/core/issues/23544) (partially completed, but multiple jobs can be run in the background)
+* Improve Background Jobs - enable background jobs in parallel, required for workflow and search [owncloud/core#23544](https://github.com/owncloud/core/issues/23544) (partially completed, but multiple jobs can be run in the background)
 * Invalidate Sessions - When a desktop sync client is authenticated with the server, and a user in LDAP / AD behind the scenes is removed, the desktop client keeps syncing even though the account is removed from LDAP / AD. [owncloud/core#23558](https://github.com/owncloud/core/issues/23558)
+* Update notifications in client via API - You can now be notified in your desktop client about available updates for core and apps. The notifications are made available via the notifications API. [owncloud/core#24444](https://github.com/owncloud/core/pull/24444)
 
 ### Files app
 
