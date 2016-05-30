@@ -13,6 +13,7 @@ A partial list:
 ### Files app
 
 * Ability to toggle displaying hidden files: https://github.com/owncloud/core/issues/2589
+* Remember sort  order: https://github.com/owncloud/core/issues/10788
 
 ### Technical debt
 
