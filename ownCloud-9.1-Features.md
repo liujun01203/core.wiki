@@ -14,3 +14,5 @@ A partial list:
 * Ability to toggle displaying hidden files: https://github.com/owncloud/core/issues/2589
 
 ### Technical debt
+
+* PSR-4 autoloading forced for `OC\` and `OCP\`, optional for `OCA\` [owncloud/core#13241](https://github.com/owncloud/core/issues/13241) docs at https://doc.owncloud.org/server/9.1/developer_manual/app/classloader.html
