@@ -15,6 +15,7 @@ A partial list:
 
 * Ability to toggle displaying hidden files: https://github.com/owncloud/core/issues/2589
 * Remember sort  order: https://github.com/owncloud/core/issues/10788
+* Permalinks for internal shares: https://github.com/owncloud/core/issues/11732
 
 ### Technical debt
 
