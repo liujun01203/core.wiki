@@ -8,3 +8,9 @@ A partial list:
 * Externally renaming a file/folder in a files_external storage breaks the contained shares [owncloud/core/#11533](https://github.com/owncloud/core/issues/11533)
 * Updated Background Jobs - enable background jobs in parallel, required for workflow and search [owncloud/core#23544](https://github.com/owncloud/core/issues/23544) (partially completed, but multiple jobs can be run in the background)
 * Invalidate Sessions - When a desktop sync client is authenticated with the server, and a user in LDAP / AD behind the scenes is removed, the desktop client keeps syncing even though the account is removed from LDAP / AD. [owncloud/core#23558](https://github.com/owncloud/core/issues/23558)
+
+### Files app
+
+* Ability to toggle displaying hidden files: https://github.com/owncloud/core/issues/2589
+
+### Technical debt
