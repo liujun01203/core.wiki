@@ -20,7 +20,7 @@
 * Log in with email address: [owncloud/core#24389](https://github.com/owncloud/core/pull/24389)
 * Config option to enforce token-based login outside the web UI: [owncloud/core#24779](https://github.com/owncloud/core/issues/24779)
 * Two Factor authentication plugins system: [owncloud/core#24559](https://github.com/owncloud/core/pull/24559)
-* Config option to disallow basic auth with passwords on API endpoints when two-factor auth is enabled: [owncloud/core#24768](https://github.com/owncloud/core/issues/24768)
+* OCC command added to (temporarily) disable/enable two-factor auth for single users [owncloud/core#24559](https://github.com/owncloud/core/pull/24559)
 
 Note: the current desktop and mobile client versions do not support two-factor yet, this will be added later.
 It is already possible to generate a device specific password and enter that in the current client versions.
