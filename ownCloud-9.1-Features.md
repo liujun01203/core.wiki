@@ -1,6 +1,5 @@
 ### General
 
-* List connected browsers/devices in the personal settings page. Allows the user to disconnect browsers/devices. [owncloud/core#24703](https://github.com/owncloud/core/pull/24703)
 * Background jobs (cron) can now run in parallel [owncloud/core#23944](https://github.com/owncloud/core/issues/23944)
 
 ### Federated sharing
@@ -14,6 +13,7 @@
 * Pluggable authentication: plugin system that supports different authentication schemes: [owncloud/core#23456](https://github.com/owncloud/core/issues/23458)
 * Token-based authentication
 * Ability to invalidate sessions: [owncloud/core#24703](https://github.com/owncloud/core/pull/24703)
+* List connected browsers/devices in the personal settings page. Allows the user to disconnect browsers/devices. [owncloud/core#24703](https://github.com/owncloud/core/pull/24703)
 * Device-specific passwords/tokens, can be generated in the personal page and revoked: [owncloud/core#24703](https://github.com/owncloud/core/pull/24703)
 * Disable users and automatically revoke their sessions: [owncloud/core#23844](https://github.com/owncloud/core/pull/23844)
 * Detect disabled LDAP users or password changes and revoke their sessions
