@@ -14,7 +14,7 @@ The `home::` storages are the prefered way to reference a users home folder insi
 
 #### Two storages for one user
 
-There was a bug in previous version of ownCloud 6 and 7 that lead to a `local::` and a `home::` storage for a users home directory. In this case the `local::` one is prefered.
+There was a bug in previous version of ownCloud 6 and 7 that lead to a `local::` and a `home::` storage for a users home directory. In this case the `local::` one takes precedence. With a manual database investigation it may be possible to analyze which storage is more up to date and get rid of the duplicate storage situation. Only the `home::` storage should be left.
 
 ### shared::
 
