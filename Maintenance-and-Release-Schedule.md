@@ -3,7 +3,7 @@
          | release date   | end of life | current version         | next version
 :-------:|---------------:|------------:|------------------------:|---------------------:
 **9.2**  | November 2016  | *-*         | *-*                     | *-*
-**9.1**  | 2016-07-12     | 2018-02     | *-*                     | *9.1.0 (2016-07-12)*
+**9.1**  | 2016-07-21     | 2018-02     | *-*                     | *9.1.0 (2016-07-12)*
 **9.0**  | 2016-03-08     | 2017-10     | **9.0.2** (2016-05-03)  | *9.0.3 (2016-06-28)*
 **8.2**  | 2015-10-20     | 2017-05     | **8.2.5** (2016-05-12)  | *8.2.6 (2016-06-28)*
 **8.1**  | 2015-07-07     | 2017-02     | **8.1.8** (2016-05-12)  | *8.1.9 (2016-07-05)*
@@ -24,9 +24,9 @@ Version                     | Date
 Feature freeze              | 2016-05-24
 beta1                       | 2016-05-25
 beta2                       | 2016-06-08
-rc1                         | 2016-06-22
-Final packages              | 2016-07-05
-Public announcement         | 2016-07-12
+rc1                         | 2016-06-29
+Final packages              | 2016-07-13
+Public announcement         | 2016-07-21
 9.1.1                       | 2016-08-09
 
 * **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
