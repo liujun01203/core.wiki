@@ -48,7 +48,7 @@ There are many apps available for the web interface to be installed with only so
 * **[Tasks](http://github.com/owncloud/tasks)** (CalDAV)
   * works with the native iOS Reminders app
   * [Task Sync - To-Do List (Android)](https://play.google.com/store/apps/details?id=de.luhmer.tasksync)
-  * [Tasks (Android)](https://play.google.com/store/apps/details?id=org.dmfs.tasks) (works with CalDAV-Sync)
+  * [Tasks (Android)](https://play.google.com/store/apps/details?id=org.dmfs.tasks) (works with CalDAV-Sync and DAVdroid)
   * [Outlook DAV Client (Windows)](http://www.outlookdav.com/), proprietary
   * [QOwnNotes (Linux, OS X, Windows)](http://www.qownnotes.org), plain-text file notepad and todo-list manager with markdown support and ownCloud integration, [open source](https://github.com/pbek/QOwnNotes)
 * **[Notes](http://github.com/owncloud/notes)** (WebDAV, [API](https://github.com/owncloud/notes/wiki/API-0.2))
