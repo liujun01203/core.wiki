@@ -1,6 +1,6 @@
 ### General
 
-* Background jobs (cron) can now run in parallel [owncloud/core#23944](https://github.com/owncloud/core/issues/23944)
+* Background jobs (cron) can now run in parallel [owncloud/core#24696](https://github.com/owncloud/core/issues/24696)
 * Update notifications in client via API - You can now be notified in your desktop client about available updates for core and apps. The notifications are made available via the notifications API. [owncloud/core#24444](https://github.com/owncloud/core/pull/24444)
 
 ### Authentication
