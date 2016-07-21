@@ -1,0 +1,1 @@
+* Share Link can be copied to the clipboard
