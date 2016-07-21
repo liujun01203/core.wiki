@@ -5,42 +5,42 @@ If you'd like to discuss something, just add it here. And: all meetings are open
 # Friday
 Many will arrive that morning.
 
-* 10:00 QA - test plans location, automation plans (upgrade
-* 14:00 mobile apps/privacy handling
+* 10:00 
+* 14:00 
 * 15:00
 * 16:00
 * 17:00 
-* 18:00 Acceptance, api, integration and unit testing apps with Codeception
+* 18:00 
 
 # Saturday/Sunday
 Days with program: morning lightning talks and keynotes, afternoon workshops and open hacking rooms.
 
 # Monday
-* 10:00 Server-client API's: Sharing
-* 11:00 Server-client API's: Favorite and other metadata
+* 10:00 
+* 11:00 
 * lunch
-* 14:00 Server-client API's: Synchronization
-* 15:00 Gallery: Roadmap
-* 16:00 Sharing: near and far future
-* 17:00 ownCloud Proxy (Frank)
-* 18:00 Firewall: next steps
+* 14:00 
+* 15:00 
+* 16:00 
+* 17:00 
+* 18:00 
 
 
 # Tuesday
-* 10:00 Mobile clients: Roadmap
-* 11:00 Mobile clients: Roadmap
+* 10:00 
+* 11:00 
 * lunch
-* 14:00 apps community management - integrating company and community workflow 
+* 14:00  
 * 15:00 
-* 16:00 Smashbox locking tests
+* 16:00 
 * 17:00
 * 18:00
 
 # Wednesday
 * 10:00
-* 11:00 Updates
+* 11:00 
 * lunch
-* 14:00 Filecache++
+* 14:00 
 * 15:00
 * 16:00
 * 17:00 Retrospective: How was the conference and what can we improve?
