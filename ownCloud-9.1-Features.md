@@ -53,7 +53,6 @@ It is already possible to generate a device specific password and enter that in 
 * Chunk cache TTL can now be configured: [owncloud/core#24812](https://github.com/owncloud/core/pull/24812)
 * Added warning for wrongly configured database transactions, helps prevent "database is locked" issues [owncloud/core#24889](https://github.com/owncloud/core/pull/24889)
 * Use a capped memory cache to reduce memory usage especially in background jobs and the file scanner [owncloud/core#24351](https://github.com/owncloud/core/pull/24351) [owncloud/core#24869](https://github.com/owncloud/core/pull/24869) [owncloud/core#24405](https://github.com/owncloud/core/pull/24405) [owncloud/core#24403](https://github.com/owncloud/core/issues/24403)
-* Allow login by email [owncloud/core#24389](https://github.com/owncloud/core/issues/24389)
 * Respect CLASS property in calendar events [owncloud/core#24080](https://github.com/owncloud/core/issues/24080)
 * Allow addressbook export using VCFExportPlugin [owncloud/core#23893](https://github.com/owncloud/core/issues/23893)
 * Birthdays are also generated based on shared addressbooks [owncloud/core#23510](https://github.com/owncloud/core/issues/23510)
