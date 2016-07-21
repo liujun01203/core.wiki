@@ -2,12 +2,12 @@
 
          | release date   | end of life | current version         | next version
 :-------:|---------------:|------------:|------------------------:|---------------------:
-**9.2**  | November 2016  | *-*         | *-*                     | *-*
-**9.1**  | 2016-07-21     | 2018-02     | *-*                     | *9.1.0 (2016-07-21)*
-**9.0**  | 2016-03-08     | 2017-10     | **9.0.3** (2016-06-30)  | *9.0.4 (2016-07-19)*
-**8.2**  | 2015-10-20     | 2017-05     | **8.2.6** (2016-06-30)  | *8.2.7 (2016-07-19)*
-**8.1**  | 2015-07-07     | 2017-02     | **8.1.8** (2016-05-12)  | *8.1.9 (2016-07-19)*
-**8.0**  | 2015-02-09     | 2016-10     | **8.0.13** (2016-05-12) | *8.0.14 (2016-07-19)*
+**9.2**  | December 2016  | *-*         | *-*                     | *-*
+**9.1**  | 2016-07-21     | 2018-02     | **9.1.0** (2016-07-21)  | *9.1.1 (2016-08-21)*
+**9.0**  | 2016-03-08     | 2017-10     | **9.0.4** (2016-07-19)  | *9.0.5 (2016-08-19)*
+**8.2**  | 2015-10-20     | 2017-05     | **8.2.7** (2016-07-19)  | *8.2.8 (2016-08-19)*
+**8.1**  | 2015-07-07     | 2017-02     | **8.1.9** (2016-07-19)  | *8.1.10 (2016-08-19)*
+**8.0**  | 2015-02-09     | 2016-10     | **8.0.14** (2016-07-19) | *8.0.15 (2016-08-19)*
 **7.0**  | 2014-06-23     | 2016-05     | 7.0.15 (2016-05-12)     | **End of Life**
 **6.0**  | 2013-12-11     | 2015-09     | 6.0.9 (2015-07-07)      | **End of Life**
 **5.0**  | 2013-03-14     | 2015-03     | 5.0.19 (2015-03-11)     | **End of Life**
@@ -16,6 +16,18 @@
 **3.0**  | 2012-01-31     | 2012-04     | 3.0.3 (2012-04-27)      | **End of Life**
 **2.0**  | 2011-10-11     | 2012-01     | *-*                     | **End of Life**
 **1.0**  | 2010-06-24     | 2011-10     | *-*                     | **End of Life**
+
+#### ownCloud 9.2.0
+
+Version                     | Date
+----------------------------|-----------
+Feature freeze              | 2016-12-08
+beta1                       | 2016-12-09
+beta2                       | 2016-01-12
+rc1                         | 2016-02-02
+Final packages              | 2016-02-16
+Public announcement         | 2016-02-23
+9.2.1                       | 2016-03-23
 
 #### ownCloud 9.1.0
 
@@ -27,9 +39,9 @@ beta2                       | 2016-06-08
 rc1                         | 2016-06-29
 Final packages              | 2016-07-13
 Public announcement         | 2016-07-21
-9.1.1                       | 2016-08-09
+9.1.1                       | 2016-08-21
 
-* **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. If you are working on bigger features please inform Frank as soon as possible.
+* **Feature freeze** All new features have to be merged by then. Please submit your pull requests as soon as possible so that the reviewers have time to review and to give you feedback. I
 * **Beta release** Only important bugfixes are allowed from now on.
 * **RC release** Only showstopper bugfixes are allowed from now on. stable branches are created.
 
